@@ -7,5 +7,6 @@ authors:
 version: 0.1.0
 date-released: 2026-12-06
 license: MIT
+doi: "10.5281/zenodo.24891273"
 repository-code: "https://github.com/Gabbarte/linear-a-decipherment-simulator"
 keywords: [Linear A, Linear B, Minoan, decipherment, simulation, computational linguistics]

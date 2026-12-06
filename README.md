@@ -1,5 +1,7 @@
 # What would it take to decipher Linear A?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24891273.svg)](https://doi.org/10.5281/zenodo.24891273)
+
 *A decipherment simulator built on Linear B (Mycenaean Greek), with a syllabic substitution decipherer.*
 
 The simulator treats Linear B as if it were still undeciphered, cuts it down to the size of the Linear A corpus, and measures when standard methods can still "see" the Greek language behind it. It answers questions like: *if new tablets were found tomorrow, how close would we get? How much more text, of what kind, or how large a bilingual would be needed?*
@@ -64,4 +66,6 @@ python3 src/dose_sed.py          # quick test of the decipherer (~2 s)
 - Data sources keep their own licences and none is redistributed here: lineara.xyz (public-domain dedication by its author), linearb.xyz (no explicit licence found), Perseus LSJ (CC BY-SA 4.0), LGPN (© LGPN, Oxford).
 
 ## How to cite
-See `CITATION.cff`. A DOI will be added after archiving on Zenodo.
+Goi, G. (2026). *What would it take to decipher Linear A? A decipherment simulator on Linear B* (software). Zenodo. https://doi.org/10.5281/zenodo.24891273
+
+This DOI always points to the latest version; version 0.1.0 is https://doi.org/10.5281/zenodo.24891274. See also `CITATION.cff`.
