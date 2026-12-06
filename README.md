@@ -1,0 +1,67 @@
+# What would it take to decipher Linear A?
+
+*A decipherment simulator built on Linear B (Mycenaean Greek), with a syllabic substitution decipherer.*
+
+The simulator treats Linear B as if it were still undeciphered, cuts it down to the size of the Linear A corpus, and measures when standard methods can still "see" the Greek language behind it. It answers questions like: *if new tablets were found tomorrow, how close would we get? How much more text, of what kind, or how large a bilingual would be needed?*
+
+Author: **Gabriele Goi** (independent researcher). The code and analyses were developed with the help of Claude (Anthropic), an AI assistant. Status: working paper. The numbers are preliminary and come from few replicates.
+
+## Main results (December 2026)
+
+| # | Question | Result |
+|---|---|---|
+| 88 | Can a Linear-A-sized corpus of Greek be matched against Greek personal names (LGPN)? | Yes: 72-78% of the time at p < 0.01. Real Linear A, through the same pipeline, gives 27 matches against 28.5 expected by chance (p = 0.64). |
+| 89 | And if the language is only *related* to the target? | 10% of syllables changed: about 2× the current text is needed. 20%: about 4×. 30% or more: even 8× the text does not help. |
+| 90 | Which kind of document is worth most? | At equal word counts, varied inventories and texts reach a power of 0.87-0.98; repetitive livestock and commodity series only 0.12-0.13. Most of Linear A is of the second kind. |
+| 91 | Can a decipherer recover a distant relative? | Not without a bilingual, whatever the amount of text. With 10 known word pairs it recovers 22-49% of the changed words; with 50 pairs, 50-73%. |
+| 92 | Can a decipherer tell that it has succeeded? | No. Once decoded, invented word lists land in the Greek lexicon as often as real ones (25-35%). Real Linear A gives 24.8%, invented lists 20-30%. Reducing the lexicon to 10% or 2% of its size does not fix this. |
+| 93 | What does work as a check? | Holding out part of the bilingual. With 20 pairs (5 held out), 1.5-3.2 of the 5 are recovered. With 50 pairs (10 held out), 2.8-7 of the 10. Chance gives roughly 0. |
+
+**In short:** with Linear A's corpus, lexical tests only detect a language that is almost identical to the target. For a distant relative the limiting factor is the external anchor, not the amount of text. About 20-50 bilingual word pairs are needed, and a few of them must be kept aside to verify the result. Any claimed decipherment of Linear A that rests on a high share of "dictionary words" should be checked against invented word lists of the same shape.
+
+## Repository layout
+
+```
+src/        code (Python 3, numpy only)
+results/    aggregated results (JSON) of the experiments above
+data/       (not included) corpora and lexica, downloaded as described below
+```
+
+Main modules:
+- `corpora.py`: loads Linear A and Linear B
+- `sim_core.py`: syllable keys, Markov null model, exact Poisson-binomial p-values, corpus sampler
+- `subdec.py`: **the decipherer**, a hard-EM syllabic substitution model in the Knight/Snyder tradition
+- `roles_lb.py`: positional role rule (personal name vs entity)
+
+The experiment scripts are named after the points above: `dose_lgpn.py` (88), `dose_dist.py` (89), `dose_roles_tipi.py` (90), `grid_sed.py` (91), `succ.py` (92) and `cv_dens.py` (93). Comments in the code are in Italian.
+
+## Data and how to reproduce
+
+Set `LA_DATA` to a data folder (default `./data`) and fill it as follows:
+
+```bash
+export LA_DATA=$PWD/data
+git clone --depth 1 https://github.com/mwenge/lineara.xyz $LA_DATA/lineara.xyz          # Linear A (public domain)
+git clone --depth 1 https://github.com/mwenge/linearb.xyz $LA_DATA/ext/linearb.xyz      # Linear B
+git clone --depth 1 --filter=blob:none --sparse https://github.com/PerseusDL/lexica $LA_DATA/lex/lexica
+git -C $LA_DATA/lex/lexica sparse-checkout set CTS_XML_TEI/perseus/pdllex/grc/lsj        # LSJ, CC BY-SA 4.0
+python3 src/build_la_corpus.py   # -> data/la/corpus.json
+python3 src/lsj_keys.py          # -> src/lsj_keys.pkl
+python3 src/dose_sed.py          # quick test of the decipherer (~2 s)
+```
+
+**What is not included:** experiments 88-90 match against personal names from the *Lexicon of Greek Personal Names* (LGPN). They used syllable keys extracted from scans of the printed volumes. Those volumes are under copyright, so neither the scans nor the keys are published here; only the aggregated results are. To reproduce those experiments, build an equivalent list of names, for example from the LGPN online database, and save it as `src/lgpn_keys.pkl` in the format written by `lgpn_targets.py`. The decipherer (91-93) runs without LGPN, using LSJ only; its results then change slightly.
+
+## Limits (read before citing)
+- Simulated sound changes are regular and either uniform (each syllable changed with probability μ) or structured (whole consonant or vowel classes). Real languages change in more complex ways.
+- The simulated bilingual pairs words with the *correct* related language (Greek). A real Minoan bilingual would give meanings, and the related language would still have to be found.
+- Each cell has only 3-4 replicates, so individual figures vary by about ±0.1.
+- The decipherer does not handle inserted or deleted syllables.
+
+## Licences
+- Code: MIT (see `LICENSE`).
+- Aggregated results in `results/`: CC BY 4.0.
+- Data sources keep their own licences and none is redistributed here: lineara.xyz (public-domain dedication by its author), linearb.xyz (no explicit licence found), Perseus LSJ (CC BY-SA 4.0), LGPN (© LGPN, Oxford).
+
+## How to cite
+See `CITATION.cff`. A DOI will be added after archiving on Zenodo.

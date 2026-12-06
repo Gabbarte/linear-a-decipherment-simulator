@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "What would it take to decipher Linear A? A decipherment simulator on Linear B"
+authors:
+  - family-names: Goi
+    given-names: Gabriele
+version: 0.1.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/Gabbarte/linear-a-decipherment-simulator"
+keywords: [Linear A, Linear B, Minoan, decipherment, simulation, computational linguistics]

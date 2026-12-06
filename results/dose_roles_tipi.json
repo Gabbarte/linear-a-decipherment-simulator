@@ -1,0 +1,427 @@
+{
+ "dose|0.5": {
+  "tutte": {
+   "n": 309.3,
+   "hits": 35.7,
+   "exp": 25.6,
+   "pow01": 0.33,
+   "pow05": 0.62
+  },
+  "oracolo": {
+   "n": 93.6,
+   "hits": 17.0,
+   "exp": 7.8,
+   "pow01": 0.75,
+   "pow05": 0.97
+  },
+  "ruoli A": {
+   "n": 13.0,
+   "hits": 2.0,
+   "exp": 1.0,
+   "pow01": 0.03,
+   "pow05": 0.18
+  },
+  "ruoli B": {
+   "n": 21.2,
+   "hits": 3.0,
+   "exp": 1.7,
+   "pow01": 0.05,
+   "pow05": 0.2
+  }
+ },
+ "dose|1": {
+  "tutte": {
+   "n": 568.8,
+   "hits": 64.6,
+   "exp": 45.9,
+   "pow01": 0.67,
+   "pow05": 0.9
+  },
+  "oracolo": {
+   "n": 175.4,
+   "hits": 30.6,
+   "exp": 14.7,
+   "pow01": 0.97,
+   "pow05": 0.97
+  },
+  "ruoli A": {
+   "n": 26.9,
+   "hits": 4.1,
+   "exp": 2.1,
+   "pow01": 0.13,
+   "pow05": 0.3
+  },
+  "ruoli B": {
+   "n": 42.5,
+   "hits": 5.7,
+   "exp": 3.5,
+   "pow01": 0.22,
+   "pow05": 0.32
+  }
+ },
+ "dose|2": {
+  "tutte": {
+   "n": 1013.4,
+   "hits": 111.4,
+   "exp": 80.7,
+   "pow01": 0.87,
+   "pow05": 0.98
+  },
+  "oracolo": {
+   "n": 322.0,
+   "hits": 53.9,
+   "exp": 26.7,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 58.4,
+   "hits": 9.2,
+   "exp": 4.6,
+   "pow01": 0.37,
+   "pow05": 0.63
+  },
+  "ruoli B": {
+   "n": 87.1,
+   "hits": 12.6,
+   "exp": 7.1,
+   "pow01": 0.33,
+   "pow05": 0.58
+  }
+ },
+ "dose|4": {
+  "tutte": {
+   "n": 1791.2,
+   "hits": 192.5,
+   "exp": 140.1,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "oracolo": {
+   "n": 571.6,
+   "hits": 93.6,
+   "exp": 46.9,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 112.6,
+   "hits": 18.1,
+   "exp": 8.7,
+   "pow01": 0.72,
+   "pow05": 0.93
+  },
+  "ruoli B": {
+   "n": 179.2,
+   "hits": 25.0,
+   "exp": 14.3,
+   "pow01": 0.65,
+   "pow05": 0.83
+  }
+ },
+ "dose|8": {
+  "tutte": {
+   "n": 3050.5,
+   "hits": 306.4,
+   "exp": 235.4,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "oracolo": {
+   "n": 946.6,
+   "hits": 143.3,
+   "exp": 77.2,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 210.4,
+   "hits": 33.3,
+   "exp": 16.3,
+   "pow01": 0.98,
+   "pow05": 1.0
+  },
+  "ruoli B": {
+   "n": 330.0,
+   "hits": 44.9,
+   "exp": 26.6,
+   "pow01": 0.93,
+   "pow05": 1.0
+  }
+ },
+ "tipo|persone (A,B)|1": {
+  "tutte": {
+   "n": 551.3,
+   "hits": 57.5,
+   "exp": 42.5,
+   "pow01": 0.55,
+   "pow05": 0.77
+  },
+  "oracolo": {
+   "n": 203.9,
+   "hits": 34.0,
+   "exp": 17.0,
+   "pow01": 0.95,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 16.5,
+   "hits": 3.1,
+   "exp": 1.6,
+   "pow01": 0.03,
+   "pow05": 0.27
+  },
+  "ruoli B": {
+   "n": 114.7,
+   "hits": 13.7,
+   "exp": 10.2,
+   "pow01": 0.03,
+   "pow05": 0.25
+  }
+ },
+ "tipo|bestiame (C,D)|1": {
+  "tutte": {
+   "n": 442.2,
+   "hits": 50.2,
+   "exp": 39.8,
+   "pow01": 0.13,
+   "pow05": 0.52
+  },
+  "oracolo": {
+   "n": 251.4,
+   "hits": 36.6,
+   "exp": 23.2,
+   "pow01": 0.75,
+   "pow05": 0.9
+  },
+  "ruoli A": {
+   "n": 0.0,
+   "hits": 0.0,
+   "exp": 0.0,
+   "pow01": 0.0,
+   "pow05": 0.0
+  },
+  "ruoli B": {
+   "n": 0.3,
+   "hits": 0.0,
+   "exp": 0.0,
+   "pow01": 0.0,
+   "pow05": 0.0
+  }
+ },
+ "tipo|terre (E)|1": {
+  "tutte": {
+   "n": 211.1,
+   "hits": 27.8,
+   "exp": 15.5,
+   "pow01": 0.87,
+   "pow05": 1.0
+  },
+  "oracolo": {
+   "n": 67.4,
+   "hits": 16.1,
+   "exp": 4.8,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 0.0,
+   "hits": 0.0,
+   "exp": 0.0,
+   "pow01": 0.0,
+   "pow05": 0.0
+  },
+  "ruoli B": {
+   "n": 0.0,
+   "hits": 0.0,
+   "exp": 0.0,
+   "pow01": 0.0,
+   "pow05": 0.0
+  }
+ },
+ "tipo|derrate e tributi (F,G,M,N)|1": {
+  "tutte": {
+   "n": 543.8,
+   "hits": 52.5,
+   "exp": 41.4,
+   "pow01": 0.12,
+   "pow05": 0.67
+  },
+  "oracolo": {
+   "n": 119.4,
+   "hits": 12.6,
+   "exp": 9.5,
+   "pow01": 0.0,
+   "pow05": 0.02
+  },
+  "ruoli A": {
+   "n": 0.7,
+   "hits": 0.0,
+   "exp": 0.0,
+   "pow01": 0.0,
+   "pow05": 0.0
+  },
+  "ruoli B": {
+   "n": 0.7,
+   "hits": 0.0,
+   "exp": 0.0,
+   "pow01": 0.0,
+   "pow05": 0.0
+  }
+ },
+ "tipo|oggetti (J,K,L,R,S)|1": {
+  "tutte": {
+   "n": 523.9,
+   "hits": 65.5,
+   "exp": 41.4,
+   "pow01": 0.97,
+   "pow05": 1.0
+  },
+  "oracolo": {
+   "n": 175.1,
+   "hits": 37.8,
+   "exp": 14.2,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 83.3,
+   "hits": 13.5,
+   "exp": 6.7,
+   "pow01": 0.58,
+   "pow05": 0.88
+  },
+  "ruoli B": {
+   "n": 83.3,
+   "hits": 13.5,
+   "exp": 6.7,
+   "pow01": 0.58,
+   "pow05": 0.88
+  }
+ },
+ "tipo|vari e testi (O,P,Q,T,U,V)|1": {
+  "tutte": {
+   "n": 670.2,
+   "hits": 73.6,
+   "exp": 47.2,
+   "pow01": 0.98,
+   "pow05": 1.0
+  },
+  "oracolo": {
+   "n": 177.4,
+   "hits": 31.7,
+   "exp": 14.1,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 103.2,
+   "hits": 15.4,
+   "exp": 7.4,
+   "pow01": 0.77,
+   "pow05": 0.93
+  },
+  "ruoli B": {
+   "n": 103.2,
+   "hits": 15.4,
+   "exp": 7.4,
+   "pow01": 0.77,
+   "pow05": 0.93
+  }
+ },
+ "tipo|tutto (riferimento)|1": {
+  "tutte": {
+   "n": 572.7,
+   "hits": 63.8,
+   "exp": 46.1,
+   "pow01": 0.63,
+   "pow05": 0.87
+  },
+  "oracolo": {
+   "n": 181.4,
+   "hits": 30.5,
+   "exp": 15.0,
+   "pow01": 0.98,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 29.0,
+   "hits": 4.2,
+   "exp": 2.1,
+   "pow01": 0.13,
+   "pow05": 0.28
+  },
+  "ruoli B": {
+   "n": 45.6,
+   "hits": 6.1,
+   "exp": 3.6,
+   "pow01": 0.13,
+   "pow05": 0.28
+  }
+ },
+ "tipo|persone (A,B)|2": "testo insufficiente (2175 occorrenze)",
+ "tipo|bestiame (C,D)|2": "testo insufficiente (2074 occorrenze)",
+ "tipo|terre (E)|2": {
+  "tutte": {
+   "n": 332.4,
+   "hits": 42.0,
+   "exp": 24.6,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "oracolo": {
+   "n": 101.7,
+   "hits": 22.7,
+   "exp": 7.1,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 0.0,
+   "hits": 0.0,
+   "exp": 0.0,
+   "pow01": 0.0,
+   "pow05": 0.0
+  },
+  "ruoli B": {
+   "n": 0.0,
+   "hits": 0.0,
+   "exp": 0.0,
+   "pow01": 0.0,
+   "pow05": 0.0
+  }
+ },
+ "tipo|derrate e tributi (F,G,M,N)|2": "testo insufficiente (1736 occorrenze)",
+ "tipo|oggetti (J,K,L,R,S)|2": "testo insufficiente (1672 occorrenze)",
+ "tipo|vari e testi (O,P,Q,T,U,V)|2": "testo insufficiente (1721 occorrenze)",
+ "tipo|tutto (riferimento)|2": {
+  "tutte": {
+   "n": 1027.0,
+   "hits": 113.7,
+   "exp": 81.5,
+   "pow01": 0.93,
+   "pow05": 0.98
+  },
+  "oracolo": {
+   "n": 327.5,
+   "hits": 55.2,
+   "exp": 27.3,
+   "pow01": 1.0,
+   "pow05": 1.0
+  },
+  "ruoli A": {
+   "n": 57.2,
+   "hits": 8.9,
+   "exp": 4.5,
+   "pow01": 0.33,
+   "pow05": 0.58
+  },
+  "ruoli B": {
+   "n": 90.9,
+   "hits": 12.6,
+   "exp": 7.4,
+   "pow01": 0.3,
+   "pow05": 0.55
+  }
+ }
+}
