@@ -10,3 +10,12 @@ license: MIT
 doi: "10.5281/zenodo.24891273"
 repository-code: "https://github.com/Gabbarte/linear-a-decipherment-simulator"
 keywords: [Linear A, Linear B, Minoan, decipherment, simulation, computational linguistics]
+references:
+  - type: article
+    title: "What would it take to decipher Linear A? A simulation on Linear B"
+    authors:
+      - family-names: Goi
+        given-names: Gabriele
+    year: 2026
+    doi: "10.5281/zenodo.24895701"
+    notes: "Preprint, not peer reviewed"

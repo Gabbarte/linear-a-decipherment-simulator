@@ -1,0 +1,28 @@
+{
+  "title": "What would it take to decipher Linear A? A decipherment simulator on Linear B",
+  "upload_type": "software",
+  "description": "Simulator that cuts Linear B down to the size of the Linear A corpus and measures how much text, of what kind, or how large a bilingual would be needed to decipher Linear A. Code for points 88-93 of the accompanying preprint.",
+  "creators": [
+    {
+      "name": "Goi, Gabriele",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Linear A",
+    "Linear B",
+    "Minoan",
+    "decipherment",
+    "simulation",
+    "computational linguistics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24895701",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}

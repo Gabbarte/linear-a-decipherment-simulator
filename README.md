@@ -8,6 +8,8 @@ The simulator treats Linear B as if it were still undeciphered, cuts it down to 
 
 Author: **Gabriele Goi** (independent researcher). The code and analyses were developed with the help of Claude (Anthropic), an AI assistant. Status: working paper. The numbers are preliminary and come from few replicates.
 
+**Paper:** Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint, Zenodo. https://doi.org/10.5281/zenodo.24895701
+
 ## Main results (December 2026)
 
 | # | Question | Result |
@@ -66,6 +68,8 @@ python3 src/dose_sed.py          # quick test of the decipherer (~2 s)
 - Data sources keep their own licences and none is redistributed here: lineara.xyz (public-domain dedication by its author), linearb.xyz (no explicit licence found), Perseus LSJ (CC BY-SA 4.0), LGPN (© LGPN, Oxford).
 
 ## How to cite
-Goi, G. (2026). *What would it take to decipher Linear A? A decipherment simulator on Linear B* (software). Zenodo. https://doi.org/10.5281/zenodo.24891273
+Paper: Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint. Zenodo. https://doi.org/10.5281/zenodo.24895701
+
+Software: Goi, G. (2026). *What would it take to decipher Linear A? A decipherment simulator on Linear B* (software). Zenodo. https://doi.org/10.5281/zenodo.24891273
 
 This DOI always points to the latest version; version 0.1.0 is https://doi.org/10.5281/zenodo.24891274. See also `CITATION.cff`.
