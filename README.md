@@ -10,6 +10,8 @@ Author: **Gabriele Goi** (independent researcher). The code and analyses were de
 
 **Paper:** Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint, Zenodo. https://doi.org/10.5281/zenodo.24895701
 
+**Companion note:** Goi, G. (2026). *How rarely does Linear A name places? A quantitative comparison with Linear B archives*. Preprint, Zenodo. https://doi.org/10.5281/zenodo.25024937 (code in `toponyms/`)
+
 ## Main results (December 2026)
 
 | # | Question | Result |
@@ -27,6 +29,7 @@ Author: **Gabriele Goi** (independent researcher). The code and analyses were de
 
 ```
 src/        code (Python 3, numpy only)
+toponyms/   code of the companion note on place names (same scripts as deposited on Zenodo)
 results/    aggregated results (JSON) of the experiments above
 data/       (not included) corpora and lexica, downloaded as described below
 ```
@@ -72,4 +75,6 @@ Paper: Goi, G. (2026). *What would it take to decipher Linear A? A simulation on
 
 Software: Goi, G. (2026). *What would it take to decipher Linear A? A decipherment simulator on Linear B* (software). Zenodo. https://doi.org/10.5281/zenodo.24891273
 
-This DOI always points to the latest version; version 0.1.0 is https://doi.org/10.5281/zenodo.24891274. See also `CITATION.cff`.
+Companion note on place names: Goi, G. (2026). *How rarely does Linear A name places? A quantitative comparison with Linear B archives*. Preprint. Zenodo. https://doi.org/10.5281/zenodo.25024937
+
+The software DOI always points to the latest version; version 0.1.0 is https://doi.org/10.5281/zenodo.24891274. See also `CITATION.cff`.
