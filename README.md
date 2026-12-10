@@ -10,7 +10,7 @@ Author: **Gabriele Goi** (independent researcher). The code and analyses were de
 
 **Paper:** Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint, Zenodo. Version 2 (10 December 2026): https://doi.org/10.5281/zenodo.25041758 (version 1: https://doi.org/10.5281/zenodo.24895701)
 
-**Companion note:** Goi, G. (2026). *How rarely does Linear A name places? A quantitative comparison with Linear B archives*. Preprint, Zenodo. https://doi.org/10.5281/zenodo.25024937 (code in `toponyms/`)
+**Companion note:** Goi, G. (2026). *How rarely does Linear A name places? A quantitative comparison with Linear B archives*. Preprint, Zenodo. Version 2, https://doi.org/10.5281/zenodo.25055744 (version 1: 10.5281/zenodo.25024937; code in `toponyms/`)
 
 ## Main results (December 2026)
 
@@ -29,7 +29,7 @@ Author: **Gabriele Goi** (independent researcher). The code and analyses were de
 
 ```
 src/        code (Python 3, numpy only)
-toponyms/   code of the companion note on place names (same scripts as deposited on Zenodo)
+toponyms/   code of the companion note on place names, versions 1 and 2 (same scripts as deposited on Zenodo)
 internal_routes/  working scripts of section 8 of version 2 (five routes from inside the corpus)
 wrong_languages/  check of the section-10 limit: Greek against 24 wrong-language lexicons (10 Dec 2026)
 results/    aggregated results (JSON) of the experiments above
@@ -78,6 +78,6 @@ Paper: Goi, G. (2026). *What would it take to decipher Linear A? A simulation on
 
 Software: Goi, G. (2026). *What would it take to decipher Linear A? A decipherment simulator on Linear B* (software). Zenodo. https://doi.org/10.5281/zenodo.24891273
 
-Companion note on place names: Goi, G. (2026). *How rarely does Linear A name places? A quantitative comparison with Linear B archives*. Preprint. Zenodo. https://doi.org/10.5281/zenodo.25024937
+Companion note on place names: Goi, G. (2026). *How rarely does Linear A name places? A quantitative comparison with Linear B archives*. Preprint, version 2. Zenodo. https://doi.org/10.5281/zenodo.25055744
 
 The software DOI always points to the latest version; version 0.1.0 is https://doi.org/10.5281/zenodo.24891274. See also `CITATION.cff`.
