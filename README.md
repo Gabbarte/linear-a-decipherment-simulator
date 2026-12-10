@@ -31,6 +31,7 @@ Author: **Gabriele Goi** (independent researcher). The code and analyses were de
 src/        code (Python 3, numpy only)
 toponyms/   code of the companion note on place names (same scripts as deposited on Zenodo)
 internal_routes/  working scripts of section 8 of version 2 (five routes from inside the corpus)
+wrong_languages/  check of the section-10 limit: Greek against 24 wrong-language lexicons (10 Dec 2026)
 results/    aggregated results (JSON) of the experiments above
 data/       (not included) corpora and lexica, downloaded as described below
 ```
@@ -61,6 +62,7 @@ python3 src/dose_sed.py          # quick test of the decipherer (~2 s)
 **What is not included:** experiments 88-90 match against personal names from the *Lexicon of Greek Personal Names* (LGPN). They used syllable keys extracted from scans of the printed volumes. Those volumes are under copyright, so neither the scans nor the keys are published here; only the aggregated results are. To reproduce those experiments, build an equivalent list of names, for example from the LGPN online database, and save it as `src/lgpn_keys.pkl` in the format written by `lgpn_targets.py`. The decipherer (91-93) runs without LGPN, using LSJ only; its results then change slightly.
 
 ## Limits (read before citing)
+- Experiment 88 was checked against 24 wrong-language lexicons on 10 December 2026 (`wrong_languages/`): at the size of Linear A, Greek passes and no wrong language passes in 70-71% of samples, false positives 0-3%. The margin in z is narrow at 1×.
 - Simulated sound changes are regular and either uniform (each syllable changed with probability μ) or structured (whole consonant or vowel classes). Real languages change in more complex ways.
 - The simulated bilingual pairs words with the *correct* related language (Greek). A real Minoan bilingual would give meanings, and the related language would still have to be found.
 - Each cell has only 3-4 replicates, so individual figures vary by about ±0.1.
