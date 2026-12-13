@@ -1,0 +1,1085 @@
+{
+ "1.0|3": {
+  "n": 100,
+  "tipi": 568.07,
+  "greco_solo": 0.73,
+  "a": 0.7,
+  "fp": {
+   "Zgusta (nomi Asia Minore)": 0.0,
+   "accadico nomi persone": 0.0,
+   "sumerico nomi persone": 0.0,
+   "accadico nomi luoghi": 0.0,
+   "sumerico nomi luoghi": 0.0,
+   "accadico nomi divinità": 0.0,
+   "sumerico nomi divinità": 0.0,
+   "sanscrito": 0.0,
+   "accadico CDLI": 0.0,
+   "sumerico CDLI": 0.0,
+   "NEL Italian": 0.03,
+   "NEL Finnish": 0.0,
+   "NEL Kazakh": 0.0,
+   "NEL Dargwa": 0.0,
+   "NEL Malayalam": 0.0,
+   "NEL Buryat": 0.0,
+   "NEL Evenki": 0.0,
+   "NEL Kalaallisut": 0.0,
+   "NEL Chukchi": 0.0,
+   "NEL Abkhaz": 0.0,
+   "NEL Japanese": 0.0,
+   "NEL Georgian": 0.0,
+   "NEL Basque": 0.0,
+   "NEL Standard Arabic": 0.0
+  },
+  "colpi_attesi_greco": [
+   64.57,
+   45.598859999999995
+  ],
+  "z_greco_med": 3.093584866104008,
+  "lead_med": 1.1084935737191635,
+  "lead_min": -1.9234239437743792,
+  "lead_max": 3.545123104416449,
+  "lead_ge2": 0.2,
+  "lead_nomi_med": 1.542330342947954,
+  "lead_nomi_ge2": 0.35,
+  "lead_parole_med": 1.4805326520061581,
+  "lead_parole_ge2": 0.34,
+  "miglior_sbagliato": {
+   "sumerico nomi persone": 3,
+   "NEL Abkhaz": 2,
+   "NEL Chukchi": 3,
+   "sumerico nomi luoghi": 2,
+   "sumerico nomi divinità": 1,
+   "NEL Italian": 33,
+   "Zgusta (nomi Asia Minore)": 18,
+   "NEL Basque": 13,
+   "NEL Georgian": 3,
+   "accadico nomi persone": 20,
+   "sanscrito": 2
+  },
+  "z_med": {
+   "Zgusta (nomi Asia Minore)": 0.7477741322133588,
+   "accadico nomi persone": 0.8136004018492364,
+   "sumerico nomi persone": -0.4906203557674776,
+   "accadico nomi luoghi": -0.4822301089447414,
+   "sumerico nomi luoghi": -0.39675805252344776,
+   "accadico nomi divinità": -0.7888764103129697,
+   "sumerico nomi divinità": -0.011489186365634743,
+   "sanscrito": -0.3173464501559772,
+   "accadico CDLI": -1.1250605479876672,
+   "sumerico CDLI": -0.9628690880186419,
+   "NEL Italian": 0.999633144014228,
+   "NEL Finnish": -0.5365515784167241,
+   "NEL Kazakh": -0.6072204123014768,
+   "NEL Dargwa": -0.696416306794112,
+   "NEL Malayalam": -1.1637972633434992,
+   "NEL Buryat": -0.4666769365831784,
+   "NEL Evenki": -0.9539030070284562,
+   "NEL Kalaallisut": -0.6417083985459922,
+   "NEL Chukchi": 0.10125422403871338,
+   "NEL Abkhaz": -0.5319765054206966,
+   "NEL Japanese": -0.3255230087852837,
+   "NEL Georgian": -0.38053165133616484,
+   "NEL Basque": 0.18750935438219968,
+   "NEL Standard Arabic": -0.8784632156347894
+  },
+  "colpi_attesi": {
+   "Zgusta (nomi Asia Minore)": [
+    6.33,
+    4.7396
+   ],
+   "accadico nomi persone": [
+    3.04,
+    1.85328
+   ],
+   "sumerico nomi persone": [
+    0.25,
+    0.24694
+   ],
+   "accadico nomi luoghi": [
+    0.77,
+    1.4493800000000001
+   ],
+   "sumerico nomi luoghi": [
+    2.81,
+    3.42786
+   ],
+   "accadico nomi divinità": [
+    0.27,
+    0.6355000000000001
+   ],
+   "sumerico nomi divinità": [
+    2.16,
+    2.02419
+   ],
+   "sanscrito": [
+    38.83,
+    41.33875
+   ],
+   "accadico CDLI": [
+    19.45,
+    24.05646
+   ],
+   "sumerico CDLI": [
+    22.14,
+    27.448670000000003
+   ],
+   "NEL Italian": [
+    5.66,
+    3.79088
+   ],
+   "NEL Finnish": [
+    1.86,
+    2.8330699999999998
+   ],
+   "NEL Kazakh": [
+    1.95,
+    2.97983
+   ],
+   "NEL Dargwa": [
+    1.53,
+    2.17455
+   ],
+   "NEL Malayalam": [
+    0.55,
+    1.4832199999999998
+   ],
+   "NEL Buryat": [
+    1.75,
+    2.49748
+   ],
+   "NEL Evenki": [
+    0.35,
+    0.9400099999999999
+   ],
+   "NEL Kalaallisut": [
+    1.26,
+    1.90855
+   ],
+   "NEL Chukchi": [
+    1.93,
+    1.81331
+   ],
+   "NEL Abkhaz": [
+    2.31,
+    3.02285
+   ],
+   "NEL Japanese": [
+    0.78,
+    1.3139100000000001
+   ],
+   "NEL Georgian": [
+    1.03,
+    1.4234900000000001
+   ],
+   "NEL Basque": [
+    2.2,
+    1.7774399999999997
+   ],
+   "NEL Standard Arabic": [
+    1.52,
+    2.5186499999999996
+   ]
+  }
+ },
+ "1.0|4": {
+  "n": 100,
+  "tipi": 312.02,
+  "greco_solo": 0.73,
+  "a": 0.73,
+  "fp": {
+   "Zgusta (nomi Asia Minore)": 0.0,
+   "accadico nomi persone": 0.0,
+   "sumerico nomi persone": 0.0,
+   "accadico nomi luoghi": 0.0,
+   "sumerico nomi luoghi": 0.0,
+   "accadico nomi divinità": 0.0,
+   "sumerico nomi divinità": 0.0,
+   "sanscrito": 0.0,
+   "accadico CDLI": 0.0,
+   "sumerico CDLI": 0.0,
+   "NEL Italian": 0.0,
+   "NEL Finnish": 0.0,
+   "NEL Kazakh": 0.0,
+   "NEL Dargwa": 0.0,
+   "NEL Malayalam": 0.0,
+   "NEL Buryat": 0.0,
+   "NEL Evenki": 0.0,
+   "NEL Kalaallisut": 0.0,
+   "NEL Chukchi": 0.0,
+   "NEL Abkhaz": 0.0,
+   "NEL Japanese": 0.0,
+   "NEL Georgian": 0.0,
+   "NEL Basque": 0.0,
+   "NEL Standard Arabic": 0.0
+  },
+  "colpi_attesi_greco": [
+   10.9,
+   3.603840000000001
+  ],
+  "z_greco_med": 3.983885338645566,
+  "lead_med": 1.8005413367642147,
+  "lead_min": -3.3319493463370744,
+  "lead_max": 7.567136191636983,
+  "lead_ge2": 0.47,
+  "lead_nomi_med": 3.9076237083305396,
+  "lead_nomi_ge2": 0.8,
+  "lead_parole_med": 1.9531937082599733,
+  "lead_parole_ge2": 0.5,
+  "miglior_sbagliato": {
+   "sumerico CDLI": 18,
+   "NEL Kazakh": 30,
+   "NEL Standard Arabic": 12,
+   "NEL Italian": 8,
+   "Zgusta (nomi Asia Minore)": 8,
+   "accadico CDLI": 12,
+   "sanscrito": 12
+  },
+  "z_med": {
+   "Zgusta (nomi Asia Minore)": -0.28698660933803155,
+   "accadico nomi persone": -0.21960222334242088,
+   "sumerico nomi persone": -0.1711540804036873,
+   "accadico nomi luoghi": -0.2500635820341564,
+   "sumerico nomi luoghi": -0.2945261612798699,
+   "accadico nomi divinità": -0.1841748723475339,
+   "sumerico nomi divinità": -0.3019119650837007,
+   "sanscrito": -0.40658508412755323,
+   "accadico CDLI": -0.10989349686853336,
+   "sumerico CDLI": -0.4305099174592074,
+   "NEL Italian": -0.29998708973488675,
+   "NEL Finnish": -0.11131820670380202,
+   "NEL Kazakh": -0.21375526955865376,
+   "NEL Dargwa": -0.13973459102233587,
+   "NEL Malayalam": -0.13973459102233587,
+   "NEL Buryat": -0.1634586527797572,
+   "NEL Evenki": -0.21960222334242088,
+   "NEL Kalaallisut": -0.1634586527797572,
+   "NEL Chukchi": -0.1841748723475339,
+   "NEL Abkhaz": -0.3888597188704589,
+   "NEL Japanese": -0.11131820670380202,
+   "NEL Georgian": -0.13973459102233587,
+   "NEL Basque": -0.12264540250679826,
+   "NEL Standard Arabic": -0.072283536130094
+  },
+  "colpi_attesi": {
+   "Zgusta (nomi Asia Minore)": [
+    0.11,
+    0.08388999999999998
+   ],
+   "accadico nomi persone": [
+    0.0,
+    0.0481
+   ],
+   "sumerico nomi persone": [
+    0.0,
+    0.029290000000000007
+   ],
+   "accadico nomi luoghi": [
+    0.0,
+    0.06248
+   ],
+   "sumerico nomi luoghi": [
+    0.0,
+    0.08651999999999999
+   ],
+   "accadico nomi divinità": [
+    0.0,
+    0.033810000000000014
+   ],
+   "sumerico nomi divinità": [
+    0.0,
+    0.09106
+   ],
+   "sanscrito": [
+    5.09,
+    5.941020000000001
+   ],
+   "accadico CDLI": [
+    0.81,
+    1.05953
+   ],
+   "sumerico CDLI": [
+    1.5,
+    1.69515
+   ],
+   "NEL Italian": [
+    0.14,
+    0.09106
+   ],
+   "NEL Finnish": [
+    0.0,
+    0.012359999999999998
+   ],
+   "NEL Kazakh": [
+    0.3,
+    0.0481
+   ],
+   "NEL Dargwa": [
+    0.0,
+    0.01951
+   ],
+   "NEL Malayalam": [
+    0.0,
+    0.01951
+   ],
+   "NEL Buryat": [
+    0.0,
+    0.02663
+   ],
+   "NEL Evenki": [
+    0.0,
+    0.0481
+   ],
+   "NEL Kalaallisut": [
+    0.0,
+    0.02663
+   ],
+   "NEL Chukchi": [
+    0.0,
+    0.033810000000000014
+   ],
+   "NEL Abkhaz": [
+    0.0,
+    0.15091
+   ],
+   "NEL Japanese": [
+    0.0,
+    0.012359999999999998
+   ],
+   "NEL Georgian": [
+    0.0,
+    0.01951
+   ],
+   "NEL Basque": [
+    0.0,
+    0.014940000000000002
+   ],
+   "NEL Standard Arabic": [
+    0.0,
+    0.005159999999999999
+   ]
+  }
+ },
+ "2.0|3": {
+  "n": 100,
+  "tipi": 1027.38,
+  "greco_solo": 0.97,
+  "a": 0.89,
+  "fp": {
+   "Zgusta (nomi Asia Minore)": 0.03,
+   "accadico nomi persone": 0.0,
+   "sumerico nomi persone": 0.0,
+   "accadico nomi luoghi": 0.01,
+   "sumerico nomi luoghi": 0.0,
+   "accadico nomi divinità": 0.0,
+   "sumerico nomi divinità": 0.0,
+   "sanscrito": 0.01,
+   "accadico CDLI": 0.0,
+   "sumerico CDLI": 0.0,
+   "NEL Italian": 0.03,
+   "NEL Finnish": 0.0,
+   "NEL Kazakh": 0.0,
+   "NEL Dargwa": 0.0,
+   "NEL Malayalam": 0.0,
+   "NEL Buryat": 0.0,
+   "NEL Evenki": 0.0,
+   "NEL Kalaallisut": 0.0,
+   "NEL Chukchi": 0.0,
+   "NEL Abkhaz": 0.0,
+   "NEL Japanese": 0.0,
+   "NEL Georgian": 0.0,
+   "NEL Basque": 0.0,
+   "NEL Standard Arabic": 0.0
+  },
+  "colpi_attesi_greco": [
+   113.77,
+   80.85493000000001
+  ],
+  "z_greco_med": 3.8401501766641513,
+  "lead_med": 2.0695268358428396,
+  "lead_min": -0.8986228282690973,
+  "lead_max": 5.600301526375622,
+  "lead_ge2": 0.52,
+  "lead_nomi_med": 2.322156576634172,
+  "lead_nomi_ge2": 0.64,
+  "lead_parole_med": 2.611992828204021,
+  "lead_parole_ge2": 0.73,
+  "miglior_sbagliato": {
+   "sumerico nomi persone": 4,
+   "NEL Abkhaz": 2,
+   "sumerico nomi luoghi": 4,
+   "NEL Chukchi": 1,
+   "accadico nomi divinità": 1,
+   "sumerico nomi divinità": 1,
+   "NEL Italian": 30,
+   "Zgusta (nomi Asia Minore)": 34,
+   "accadico nomi luoghi": 2,
+   "NEL Evenki": 2,
+   "NEL Basque": 2,
+   "NEL Georgian": 3,
+   "accadico nomi persone": 12,
+   "sanscrito": 2
+  },
+  "z_med": {
+   "Zgusta (nomi Asia Minore)": 1.1494415920243561,
+   "accadico nomi persone": 0.445478274016357,
+   "sumerico nomi persone": -0.6295859050240245,
+   "accadico nomi luoghi": -0.43265017316096993,
+   "sumerico nomi luoghi": -0.08663360718226498,
+   "accadico nomi divinità": -1.0406095327222444,
+   "sumerico nomi divinità": 0.18785816843052622,
+   "sanscrito": -0.466843579011883,
+   "accadico CDLI": -1.130891784913085,
+   "sumerico CDLI": -1.182331800605247,
+   "NEL Italian": 1.068430744572094,
+   "NEL Finnish": -0.8061978008887221,
+   "NEL Kazakh": -0.9147236232152103,
+   "NEL Dargwa": -0.44744631426016673,
+   "NEL Malayalam": -0.991345418367146,
+   "NEL Buryat": -0.7032142417726448,
+   "NEL Evenki": -0.5474646328980619,
+   "NEL Kalaallisut": -0.7284346517093709,
+   "NEL Chukchi": -0.13736051113946668,
+   "NEL Abkhaz": -0.5690362837810939,
+   "NEL Japanese": -0.8528651618346079,
+   "NEL Georgian": -0.30530597192975256,
+   "NEL Basque": 0.3883153138533768,
+   "NEL Standard Arabic": -0.749383607954675
+  },
+  "colpi_attesi": {
+   "Zgusta (nomi Asia Minore)": [
+    11.99,
+    8.38447
+   ],
+   "accadico nomi persone": [
+    4.38,
+    3.2794700000000008
+   ],
+   "sumerico nomi persone": [
+    0.53,
+    0.43855999999999995
+   ],
+   "accadico nomi luoghi": [
+    1.75,
+    2.5664100000000003
+   ],
+   "sumerico nomi luoghi": [
+    5.96,
+    6.06577
+   ],
+   "accadico nomi divinità": [
+    0.47,
+    1.1258
+   ],
+   "sumerico nomi divinità": [
+    3.71,
+    3.58457
+   ],
+   "sanscrito": [
+    69.82,
+    73.48249000000001
+   ],
+   "accadico CDLI": [
+    35.61,
+    42.59902
+   ],
+   "sumerico CDLI": [
+    40.65,
+    48.63898999999999
+   ],
+   "NEL Italian": [
+    9.53,
+    6.7077399999999985
+   ],
+   "NEL Finnish": [
+    3.51,
+    5.00924
+   ],
+   "NEL Kazakh": [
+    3.4,
+    5.271039999999998
+   ],
+   "NEL Dargwa": [
+    3.11,
+    3.84551
+   ],
+   "NEL Malayalam": [
+    1.11,
+    2.62339
+   ],
+   "NEL Buryat": [
+    3.14,
+    4.41692
+   ],
+   "NEL Evenki": [
+    0.83,
+    1.6650800000000001
+   ],
+   "NEL Kalaallisut": [
+    2.2,
+    3.37581
+   ],
+   "NEL Chukchi": [
+    2.9,
+    3.20798
+   ],
+   "NEL Abkhaz": [
+    4.15,
+    5.35411
+   ],
+   "NEL Japanese": [
+    1.23,
+    2.3235699999999997
+   ],
+   "NEL Georgian": [
+    2.19,
+    2.5177500000000004
+   ],
+   "NEL Basque": [
+    3.64,
+    3.1431699999999996
+   ],
+   "NEL Standard Arabic": [
+    2.83,
+    4.4529499999999995
+   ]
+  }
+ },
+ "2.0|4": {
+  "n": 100,
+  "tipi": 574.73,
+  "greco_solo": 0.96,
+  "a": 0.91,
+  "fp": {
+   "Zgusta (nomi Asia Minore)": 0.0,
+   "accadico nomi persone": 0.0,
+   "sumerico nomi persone": 0.0,
+   "accadico nomi luoghi": 0.0,
+   "sumerico nomi luoghi": 0.0,
+   "accadico nomi divinità": 0.0,
+   "sumerico nomi divinità": 0.0,
+   "sanscrito": 0.0,
+   "accadico CDLI": 0.0,
+   "sumerico CDLI": 0.0,
+   "NEL Italian": 0.0,
+   "NEL Finnish": 0.0,
+   "NEL Kazakh": 0.05,
+   "NEL Dargwa": 0.0,
+   "NEL Malayalam": 0.0,
+   "NEL Buryat": 0.0,
+   "NEL Evenki": 0.0,
+   "NEL Kalaallisut": 0.0,
+   "NEL Chukchi": 0.0,
+   "NEL Abkhaz": 0.0,
+   "NEL Japanese": 0.0,
+   "NEL Georgian": 0.0,
+   "NEL Basque": 0.0,
+   "NEL Standard Arabic": 0.0
+  },
+  "colpi_attesi_greco": [
+   20.12,
+   6.615269999999999
+  ],
+  "z_greco_med": 5.405008375490293,
+  "lead_med": 3.2940562840127656,
+  "lead_min": -3.2175587485587682,
+  "lead_max": 7.229379343129848,
+  "lead_ge2": 0.7,
+  "lead_nomi_med": 4.752298857314479,
+  "lead_nomi_ge2": 0.95,
+  "lead_parole_med": 3.398074614094576,
+  "lead_parole_ge2": 0.73,
+  "miglior_sbagliato": {
+   "sumerico CDLI": 7,
+   "NEL Kazakh": 50,
+   "NEL Standard Arabic": 5,
+   "NEL Italian": 7,
+   "Zgusta (nomi Asia Minore)": 13,
+   "accadico CDLI": 13,
+   "sanscrito": 5
+  },
+  "z_med": {
+   "Zgusta (nomi Asia Minore)": -0.386082045410625,
+   "accadico nomi persone": -0.29747373230651647,
+   "sumerico nomi persone": -0.23184899252131042,
+   "accadico nomi luoghi": -0.33882576699253175,
+   "sumerico nomi luoghi": -0.3988876317990321,
+   "accadico nomi divinità": -0.2493628697901774,
+   "sumerico nomi divinità": -0.4092837031201174,
+   "sanscrito": -0.6606675372826616,
+   "accadico CDLI": -0.5700004742075409,
+   "sumerico CDLI": -0.2141054433556245,
+   "NEL Italian": -0.40472610093905137,
+   "NEL Finnish": -0.15074907016714423,
+   "NEL Kazakh": 1.2596981856350442,
+   "NEL Dargwa": -0.18941116667375651,
+   "NEL Malayalam": -0.18941116667375651,
+   "NEL Buryat": -0.2214432374058371,
+   "NEL Evenki": -0.29747373230651647,
+   "NEL Kalaallisut": -0.2214432374058371,
+   "NEL Chukchi": -0.2493628697901774,
+   "NEL Abkhaz": -0.5268622007045805,
+   "NEL Japanese": -0.15074907016714423,
+   "NEL Georgian": -0.18941116667375651,
+   "NEL Basque": -0.1657320292918435,
+   "NEL Standard Arabic": -0.09750986123412658
+  },
+  "colpi_attesi": {
+   "Zgusta (nomi Asia Minore)": [
+    0.27,
+    0.15402
+   ],
+   "accadico nomi persone": [
+    0.0,
+    0.08837999999999999
+   ],
+   "sumerico nomi persone": [
+    0.0,
+    0.05379000000000001
+   ],
+   "accadico nomi luoghi": [
+    0.0,
+    0.11463
+   ],
+   "sumerico nomi luoghi": [
+    0.0,
+    0.15887
+   ],
+   "accadico nomi divinità": [
+    0.0,
+    0.06208000000000001
+   ],
+   "sumerico nomi divinità": [
+    0.0,
+    0.16712999999999997
+   ],
+   "sanscrito": [
+    8.72,
+    10.90571
+   ],
+   "accadico CDLI": [
+    1.56,
+    1.9448400000000001
+   ],
+   "sumerico CDLI": [
+    2.68,
+    3.1113899999999997
+   ],
+   "NEL Italian": [
+    0.18,
+    0.16712999999999997
+   ],
+   "NEL Finnish": [
+    0.0,
+    0.022709999999999994
+   ],
+   "NEL Kazakh": [
+    0.55,
+    0.08837999999999999
+   ],
+   "NEL Dargwa": [
+    0.0,
+    0.03583
+   ],
+   "NEL Malayalam": [
+    0.0,
+    0.03583
+   ],
+   "NEL Buryat": [
+    0.0,
+    0.04895000000000001
+   ],
+   "NEL Evenki": [
+    0.0,
+    0.08837999999999999
+   ],
+   "NEL Kalaallisut": [
+    0.0,
+    0.04895000000000001
+   ],
+   "NEL Chukchi": [
+    0.0,
+    0.06208000000000001
+   ],
+   "NEL Abkhaz": [
+    0.0,
+    0.27699999999999997
+   ],
+   "NEL Japanese": [
+    0.0,
+    0.022709999999999994
+   ],
+   "NEL Georgian": [
+    0.0,
+    0.03583
+   ],
+   "NEL Basque": [
+    0.0,
+    0.02750000000000001
+   ],
+   "NEL Standard Arabic": [
+    0.0,
+    0.009519999999999997
+   ]
+  }
+ },
+ "4.0|3": {
+  "n": 100,
+  "tipi": 1790.91,
+  "greco_solo": 1.0,
+  "a": 0.92,
+  "fp": {
+   "Zgusta (nomi Asia Minore)": 0.06,
+   "accadico nomi persone": 0.0,
+   "sumerico nomi persone": 0.0,
+   "accadico nomi luoghi": 0.0,
+   "sumerico nomi luoghi": 0.0,
+   "accadico nomi divinità": 0.0,
+   "sumerico nomi divinità": 0.0,
+   "sanscrito": 0.0,
+   "accadico CDLI": 0.0,
+   "sumerico CDLI": 0.0,
+   "NEL Italian": 0.02,
+   "NEL Finnish": 0.0,
+   "NEL Kazakh": 0.0,
+   "NEL Dargwa": 0.0,
+   "NEL Malayalam": 0.0,
+   "NEL Buryat": 0.0,
+   "NEL Evenki": 0.0,
+   "NEL Kalaallisut": 0.0,
+   "NEL Chukchi": 0.0,
+   "NEL Abkhaz": 0.0,
+   "NEL Japanese": 0.0,
+   "NEL Georgian": 0.0,
+   "NEL Basque": 0.0,
+   "NEL Standard Arabic": 0.0
+  },
+  "colpi_attesi_greco": [
+   192.4,
+   138.84768
+  ],
+  "z_greco_med": 4.9265609347093005,
+  "lead_med": 3.103287314326889,
+  "lead_min": 1.209353426540709,
+  "lead_max": 5.227365829964542,
+  "lead_ge2": 0.92,
+  "lead_nomi_med": 3.2566478814598225,
+  "lead_nomi_ge2": 0.94,
+  "lead_parole_med": 3.624507147826991,
+  "lead_parole_ge2": 0.98,
+  "miglior_sbagliato": {
+   "sumerico nomi persone": 4,
+   "sumerico nomi luoghi": 2,
+   "NEL Italian": 29,
+   "Zgusta (nomi Asia Minore)": 48,
+   "accadico nomi luoghi": 1,
+   "NEL Georgian": 2,
+   "accadico nomi persone": 13,
+   "sanscrito": 1
+  },
+  "z_med": {
+   "Zgusta (nomi Asia Minore)": 1.45455062779258,
+   "accadico nomi persone": 0.5847480713405927,
+   "sumerico nomi persone": 0.2709752865043968,
+   "accadico nomi luoghi": -0.646824529150325,
+   "sumerico nomi luoghi": -0.025537885859907197,
+   "accadico nomi divinità": -0.6717666660369441,
+   "sumerico nomi divinità": -0.01951309145145796,
+   "sanscrito": -0.27003627762845017,
+   "accadico CDLI": -1.2100096061570964,
+   "sumerico CDLI": -1.1877242690164622,
+   "NEL Italian": 1.204002047726048,
+   "NEL Finnish": -0.7121194668238017,
+   "NEL Kazakh": -0.9988291187430225,
+   "NEL Dargwa": -0.25658045965101683,
+   "NEL Malayalam": -1.204127091998365,
+   "NEL Buryat": -0.5306820834736338,
+   "NEL Evenki": -0.527991209930837,
+   "NEL Kalaallisut": -0.6503458777420439,
+   "NEL Chukchi": -0.6198637385576571,
+   "NEL Abkhaz": -0.3734982291964013,
+   "NEL Japanese": -1.010661337309835,
+   "NEL Georgian": -0.20007372419297498,
+   "NEL Basque": 0.22545078942818458,
+   "NEL Standard Arabic": -0.934573032929291
+  },
+  "colpi_attesi": {
+   "Zgusta (nomi Asia Minore)": [
+    19.88,
+    14.36714
+   ],
+   "accadico nomi persone": [
+    7.02,
+    5.6211400000000005
+   ],
+   "sumerico nomi persone": [
+    0.9,
+    0.7539999999999999
+   ],
+   "accadico nomi luoghi": [
+    3.28,
+    4.40157
+   ],
+   "sumerico nomi luoghi": [
+    10.37,
+    10.39655
+   ],
+   "accadico nomi divinità": [
+    1.07,
+    1.9315600000000002
+   ],
+   "sumerico nomi divinità": [
+    6.13,
+    6.148239999999999
+   ],
+   "sanscrito": [
+    123.46,
+    126.47270999999996
+   ],
+   "accadico CDLI": [
+    63.26,
+    73.06378999999998
+   ],
+   "sumerico CDLI": [
+    73.09,
+    83.47514000000001
+   ],
+   "NEL Italian": [
+    15.28,
+    11.496599999999999
+   ],
+   "NEL Finnish": [
+    6.56,
+    8.579459999999997
+   ],
+   "NEL Kazakh": [
+    6.04,
+    9.03168
+   ],
+   "NEL Dargwa": [
+    5.71,
+    6.587380000000001
+   ],
+   "NEL Malayalam": [
+    1.95,
+    4.49459
+   ],
+   "NEL Buryat": [
+    6.4,
+    7.566660000000001
+   ],
+   "NEL Evenki": [
+    1.82,
+    2.85655
+   ],
+   "NEL Kalaallisut": [
+    4.37,
+    5.783940000000001
+   ],
+   "NEL Chukchi": [
+    4.21,
+    5.497119999999999
+   ],
+   "NEL Abkhaz": [
+    7.97,
+    9.184969999999998
+   ],
+   "NEL Japanese": [
+    1.89,
+    3.9803900000000003
+   ],
+   "NEL Georgian": [
+    3.94,
+    4.31374
+   ],
+   "NEL Basque": [
+    5.81,
+    5.38402
+   ],
+   "NEL Standard Arabic": [
+    5.34,
+    7.626029999999999
+   ]
+  }
+ },
+ "4.0|4": {
+  "n": 100,
+  "tipi": 1015.76,
+  "greco_solo": 1.0,
+  "a": 0.97,
+  "fp": {
+   "Zgusta (nomi Asia Minore)": 0.0,
+   "accadico nomi persone": 0.0,
+   "sumerico nomi persone": 0.0,
+   "accadico nomi luoghi": 0.0,
+   "sumerico nomi luoghi": 0.0,
+   "accadico nomi divinità": 0.0,
+   "sumerico nomi divinità": 0.0,
+   "sanscrito": 0.0,
+   "accadico CDLI": 0.0,
+   "sumerico CDLI": 0.0,
+   "NEL Italian": 0.0,
+   "NEL Finnish": 0.0,
+   "NEL Kazakh": 0.03,
+   "NEL Dargwa": 0.0,
+   "NEL Malayalam": 0.0,
+   "NEL Buryat": 0.0,
+   "NEL Evenki": 0.0,
+   "NEL Kalaallisut": 0.0,
+   "NEL Chukchi": 0.0,
+   "NEL Abkhaz": 0.0,
+   "NEL Japanese": 0.0,
+   "NEL Georgian": 0.0,
+   "NEL Basque": 0.0,
+   "NEL Standard Arabic": 0.0
+  },
+  "colpi_attesi_greco": [
+   34.68,
+   11.714369999999997
+  ],
+  "z_greco_med": 6.715995839707274,
+  "lead_med": 4.255630525673581,
+  "lead_min": 0.5060964231167286,
+  "lead_max": 7.922786368362901,
+  "lead_ge2": 0.86,
+  "lead_nomi_med": 6.084747714778711,
+  "lead_nomi_ge2": 1.0,
+  "lead_parole_med": 4.349852521226699,
+  "lead_parole_ge2": 0.86,
+  "miglior_sbagliato": {
+   "NEL Kazakh": 83,
+   "NEL Standard Arabic": 3,
+   "NEL Italian": 2,
+   "Zgusta (nomi Asia Minore)": 11,
+   "sanscrito": 1
+  },
+  "z_med": {
+   "Zgusta (nomi Asia Minore)": 1.3460021378960176,
+   "accadico nomi persone": -0.39564624823017547,
+   "sumerico nomi persone": -0.30828606719300233,
+   "accadico nomi luoghi": -0.45061919816864215,
+   "sumerico nomi luoghi": -0.5303322837738446,
+   "accadico nomi divinità": -0.3316305543815003,
+   "sumerico nomi divinità": -0.5441227882157584,
+   "sanscrito": -0.6924854277448537,
+   "accadico CDLI": -0.2490285717175819,
+   "sumerico CDLI": -0.47887041925241675,
+   "NEL Italian": -0.5362754916041503,
+   "NEL Finnish": -0.20029266579172506,
+   "NEL Kazakh": 2.150453125762149,
+   "NEL Dargwa": -0.2517495190923859,
+   "NEL Malayalam": -0.2517495190923859,
+   "NEL Buryat": -0.2944175788510488,
+   "NEL Evenki": -0.39564624823017547,
+   "NEL Kalaallisut": -0.2944175788510488,
+   "NEL Chukchi": -0.3316305543815003,
+   "NEL Abkhaz": -0.7006022613901802,
+   "NEL Japanese": -0.20029266579172506,
+   "NEL Georgian": -0.2517495190923859,
+   "NEL Basque": -0.22032345379294493,
+   "NEL Standard Arabic": -0.12993479883824113
+  },
+  "colpi_attesi": {
+   "Zgusta (nomi Asia Minore)": [
+    0.61,
+    0.27277
+   ],
+   "accadico nomi persone": [
+    0.0,
+    0.15648
+   ],
+   "sumerico nomi persone": [
+    0.0,
+    0.09512999999999998
+   ],
+   "accadico nomi luoghi": [
+    0.0,
+    0.203
+   ],
+   "sumerico nomi luoghi": [
+    0.0,
+    0.28123000000000004
+   ],
+   "accadico nomi divinità": [
+    0.0,
+    0.10997000000000001
+   ],
+   "sumerico nomi divinità": [
+    0.0,
+    0.29608000000000007
+   ],
+   "sanscrito": [
+    16.48,
+    19.311770000000003
+   ],
+   "accadico CDLI": [
+    3.1,
+    3.4447300000000007
+   ],
+   "sumerico CDLI": [
+    4.46,
+    5.510569999999999
+   ],
+   "NEL Italian": [
+    0.39,
+    0.29608000000000007
+   ],
+   "NEL Finnish": [
+    0.0,
+    0.04018999999999999
+   ],
+   "NEL Kazakh": [
+    1.11,
+    0.15648
+   ],
+   "NEL Dargwa": [
+    0.0,
+    0.06345
+   ],
+   "NEL Malayalam": [
+    0.0,
+    0.06345
+   ],
+   "NEL Buryat": [
+    0.0,
+    0.0867
+   ],
+   "NEL Evenki": [
+    0.0,
+    0.15648
+   ],
+   "NEL Kalaallisut": [
+    0.0,
+    0.0867
+   ],
+   "NEL Chukchi": [
+    0.0,
+    0.10997000000000001
+   ],
+   "NEL Abkhaz": [
+    0.0,
+    0.49059
+   ],
+   "NEL Japanese": [
+    0.0,
+    0.04018999999999999
+   ],
+   "NEL Georgian": [
+    0.0,
+    0.06345
+   ],
+   "NEL Basque": [
+    0.0,
+    0.04861
+   ],
+   "NEL Standard Arabic": [
+    0.0,
+    0.01696
+   ]
+  }
+ },
+ "regola": {
+  "a_ok": true,
+  "fp_ok": true,
+  "verdetto": "regge"
+ }
+}

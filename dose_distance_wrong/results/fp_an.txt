@@ -1,0 +1,14 @@
+== f10d
+0.1 3 1x top Zgusta (nomi Asia Mino 4% attr.sbagl 0.04 | 2x top Zgusta (nomi Asia Mino 8% attr.sbagl 0.01 | 4x top Zgusta (nomi Asia Mino 6% attr.sbagl 0.00 | 8x top NEL Dargwa 5% attr.sbagl 0.00
+0.1 4 1x top - 0% attr.sbagl 0.00 | 2x top NEL Kazakh 3% attr.sbagl 0.02 | 4x top NEL Kazakh 6% attr.sbagl 0.00 | 8x top NEL Kazakh 12% attr.sbagl 0.00
+0.2 3 1x top NEL Italian 5% attr.sbagl 0.03 | 2x top NEL Italian 7% attr.sbagl 0.00 | 4x top NEL Italian 8% attr.sbagl 0.01 | 8x top NEL Italian 14% attr.sbagl 0.00
+0.2 4 1x top Zgusta (nomi Asia Mino 2% attr.sbagl 0.02 | 2x top - 0% attr.sbagl 0.00 | 4x top Zgusta (nomi Asia Mino 1% attr.sbagl 0.01 | 8x top Zgusta (nomi Asia Mino 2% attr.sbagl 0.02
+0.3 3 1x top NEL Italian 3% attr.sbagl 0.09 | 2x top Zgusta (nomi Asia Mino 11% attr.sbagl 0.08 | 4x top NEL Italian 7% attr.sbagl 0.09 | 8x top Zgusta (nomi Asia Mino 12% attr.sbagl 0.05
+0.3 4 1x top sanscrito 1% attr.sbagl 0.02 | 2x top NEL Chukchi 1% attr.sbagl 0.00 | 4x top - 0% attr.sbagl 0.00 | 8x top - 0% attr.sbagl 0.00
+== f10s
+0.1 3 1x top NEL Italian 3% attr.sbagl 0.03 | 2x top NEL Finnish 1% attr.sbagl 0.01 | 4x top NEL Basque 1% attr.sbagl 0.01 | 8x top - 0% attr.sbagl 0.00
+0.1 4 1x top NEL Chukchi 1% attr.sbagl 0.01 | 2x top - 0% attr.sbagl 0.00 | 4x top accadico CDLI 1% attr.sbagl 0.01 | 8x top - 0% attr.sbagl 0.00
+0.2 3 1x top NEL Italian 2% attr.sbagl 0.06 | 2x top accadico nomi persone 4% attr.sbagl 0.03 | 4x top accadico nomi persone 3% attr.sbagl 0.01 | 8x top - 0% attr.sbagl 0.00
+0.2 4 1x top NEL Chukchi 6% attr.sbagl 0.08 | 2x top NEL Chukchi 8% attr.sbagl 0.11 | 4x top NEL Chukchi 18% attr.sbagl 0.16 | 8x top NEL Chukchi 13% attr.sbagl 0.13
+0.3 3 1x top accadico nomi luoghi 3% attr.sbagl 0.08 | 2x top accadico nomi persone 2% attr.sbagl 0.09 | 4x top accadico nomi luoghi 5% attr.sbagl 0.06 | 8x top accadico nomi luoghi 17% attr.sbagl 0.17
+0.3 4 1x top NEL Chukchi 3% attr.sbagl 0.04 | 2x top NEL Chukchi 9% attr.sbagl 0.09 | 4x top NEL Chukchi 6% attr.sbagl 0.10 | 8x top NEL Chukchi 11% attr.sbagl 0.11

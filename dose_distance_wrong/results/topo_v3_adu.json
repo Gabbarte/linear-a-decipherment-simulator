@@ -1,0 +1,122 @@
+{
+ "LA|Knossos": {
+  "words": 930,
+  "obs_secure": 5,
+  "obs_with_adu": 12,
+  "expA": 51.9,
+  "ratioA": 4.32,
+  "PA": 0.0,
+  "expB": 187.0,
+  "ratioB": 15.59,
+  "PB": 0.0,
+  "ICB": [
+   172.2,
+   202.8
+  ]
+ },
+ "LA|Pylos": {
+  "words": 930,
+  "obs_secure": 5,
+  "obs_with_adu": 12,
+  "expA": 24.6,
+  "ratioA": 2.05,
+  "PA": 0.00624,
+  "expB": 88.8,
+  "ratioB": 7.4,
+  "PB": 0.0,
+  "ICB": [
+   81.6,
+   96.6
+  ]
+ },
+ "LA|Thebes": {
+  "words": 930,
+  "obs_secure": 5,
+  "obs_with_adu": 12,
+  "expA": 21.2,
+  "ratioA": 1.77,
+  "PA": 0.05461,
+  "expB": 76.4,
+  "ratioB": 6.36,
+  "PB": 0.0,
+  "ICB": [
+   53.8,
+   105.4
+  ]
+ },
+ "LA|Mycenae": {
+  "words": 930,
+  "obs_secure": 5,
+  "obs_with_adu": 12,
+  "expA": 7.7,
+  "ratioA": 0.64,
+  "PA": 0.847625,
+  "expB": 27.8,
+  "ratioB": 2.32,
+  "PB": 0.04848,
+  "ICB": [
+   12.4,
+   54.6
+  ]
+ },
+ "HT|Knossos": {
+  "words": 544,
+  "obs_secure": 3,
+  "obs_with_adu": 10,
+  "expA": 30.3,
+  "ratioA": 3.03,
+  "PA": 3.5e-05,
+  "expB": 109.4,
+  "ratioB": 10.94,
+  "PB": 0.0,
+  "ICB": [
+   100.8,
+   118.6
+  ]
+ },
+ "HT|Pylos": {
+  "words": 544,
+  "obs_secure": 3,
+  "obs_with_adu": 10,
+  "expA": 14.4,
+  "ratioA": 1.44,
+  "PA": 0.15982,
+  "expB": 52.0,
+  "ratioB": 5.2,
+  "PB": 0.0,
+  "ICB": [
+   47.7,
+   56.5
+  ]
+ },
+ "HT|Thebes": {
+  "words": 544,
+  "obs_secure": 3,
+  "obs_with_adu": 10,
+  "expA": 12.4,
+  "ratioA": 1.24,
+  "PA": 0.32988,
+  "expB": 44.7,
+  "ratioB": 4.47,
+  "PB": 5e-06,
+  "ICB": [
+   31.5,
+   61.6
+  ]
+ },
+ "HT|Mycenae": {
+  "words": 544,
+  "obs_secure": 3,
+  "obs_with_adu": 10,
+  "expA": 4.5,
+  "ratioA": 0.45,
+  "PA": 0.959415,
+  "expB": 16.3,
+  "ratioB": 1.63,
+  "PB": 0.180965,
+  "ICB": [
+   7.3,
+   32.0
+  ]
+ }
+}
