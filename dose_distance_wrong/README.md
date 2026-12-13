@@ -75,6 +75,21 @@ the observed toponyms, against the expected count corrected for the recognisable
 against the full toponym rate of each archive. Run after `topo_lex.py` and `la_words_complete.py`;
 output `results/topo_v3_adu.json`.
 
+## 4. Section 5 rerun with fixed hashing (`results/dose_*_hash0.json`, `_hash1.json`)
+`src/dose_lgpn.py` and `src/dose_dist.py`, unchanged, run with `PYTHONHASHSEED=0` and `=1`. Dose curve (experiment 88):
+power at the size of Linear A 0.75 / 0.78 (3+ syllables; published 0.72) and 0.82 / 0.81 (4+; published 0.78), 0.97 / 0.99
+at 2×; Linear A itself (`src/calib_la.py`) 27 matches against 28.3 / 29.1 expected. All within the ±0.07 stated in
+version 2. Dose × distance (experiment 89, 3+, seed 0): 10% of syllables changed 0.87 at 2× (published 0.85); 20% 0.77 at
+4× and 0.76 at 8× (published 0.88, 0.92); 30% 0.61 and 0.64 (published about 0.5). Two seeds differ by at most 0.09.
+Version 3 redraws the figure of section 5 from the seed-0 run.
+
+## 5. Document types against wrong languages (`tipi_wrong.py`, `results/tipi_wrong.json`)
+Section 6 of the preprint (60 samples at 1× per class of Linear B series) against the 24 wrong lexicons. Greek passes and
+no wrong lexicon passes: objects 0.92, mixed texts 0.83, land registers 0.70, personnel 0.57, commodities 0.18,
+livestock 0.08. Single classes raise false positives: Akkadian personal names 23% (land registers), Italian 15% (mixed
+texts), Basque 12% (personnel). The decision rule fixed before the run (≥ 0.80 for the varied classes, no lexicon above
+5%) fails: the order holds, the margins shrink.
+
 ## Data and paths
 Sparse clones of https://github.com/mwenge/lineara.xyz and https://github.com/mwenge/linearb.xyz;
 modules from `src/`; `q.pkl` and `wrong_sets.pkl` from `wrong_languages/f10_targets.py`. The scripts
