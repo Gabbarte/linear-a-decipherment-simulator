@@ -1,0 +1,1753 @@
+{
+ "fp_by_candidate": {
+  "lat_a": [
+   [
+    "eus (Basque)",
+    4
+   ],
+   [
+    "kal (Eskimo-Aleut)",
+    1
+   ],
+   [
+    "bak (Turkic)",
+    1
+   ],
+   [
+    "ekk (Uralic)",
+    1
+   ],
+   [
+    "uzn (Turkic)",
+    1
+   ],
+   [
+    "sjd (Uralic)",
+    1
+   ],
+   [
+    "dar (Nakh-Daghestanian)",
+    1
+   ],
+   [
+    "kaz (Turkic)",
+    1
+   ]
+  ],
+  "lat_b": [
+   [
+    "kpv (Uralic)",
+    5
+   ],
+   [
+    "sjd (Uralic)",
+    5
+   ],
+   [
+    "eus (Basque)",
+    5
+   ],
+   [
+    "koi (Uralic)",
+    4
+   ],
+   [
+    "sel (Uralic)",
+    4
+   ],
+   [
+    "sms (Uralic)",
+    3
+   ],
+   [
+    "hun (Uralic)",
+    3
+   ],
+   [
+    "mhr (Uralic)",
+    3
+   ]
+  ],
+  "fin_a": [
+   [
+    "deu (Indo-European)",
+    3
+   ],
+   [
+    "ita (Indo-European)",
+    2
+   ],
+   [
+    "lit (Indo-European)",
+    1
+   ],
+   [
+    "fra (Indo-European)",
+    1
+   ],
+   [
+    "dar (Nakh-Daghestanian)",
+    1
+   ],
+   [
+    "ron (Indo-European)",
+    1
+   ],
+   [
+    "lat (Indo-European)",
+    1
+   ],
+   [
+    "spa (Indo-European)",
+    1
+   ]
+  ],
+  "fin_b": [
+   [
+    "rus (Indo-European)",
+    23
+   ],
+   [
+    "ita (Indo-European)",
+    13
+   ],
+   [
+    "dan (Indo-European)",
+    10
+   ],
+   [
+    "nld (Indo-European)",
+    10
+   ],
+   [
+    "deu (Indo-European)",
+    8
+   ],
+   [
+    "bel (Indo-European)",
+    7
+   ],
+   [
+    "slk (Indo-European)",
+    5
+   ],
+   [
+    "swe (Indo-European)",
+    5
+   ]
+  ],
+  "tur_a": [
+   [
+    "lez (Nakh-Daghestanian)",
+    31
+   ],
+   [
+    "kmr (Indo-European)",
+    19
+   ],
+   [
+    "pes (Indo-European)",
+    18
+   ],
+   [
+    "arb (Afro-Asiatic)",
+    10
+   ],
+   [
+    "pbu (Indo-European)",
+    10
+   ],
+   [
+    "lbe (Nakh-Daghestanian)",
+    4
+   ],
+   [
+    "sqi (Indo-European)",
+    3
+   ],
+   [
+    "hun (Uralic)",
+    2
+   ]
+  ],
+  "tur_b": [
+   [
+    "lez (Nakh-Daghestanian)",
+    89
+   ],
+   [
+    "kmr (Indo-European)",
+    61
+   ],
+   [
+    "pes (Indo-European)",
+    32
+   ],
+   [
+    "ddo (Nakh-Daghestanian)",
+    17
+   ],
+   [
+    "khk (Mongolic-Khitan)",
+    13
+   ],
+   [
+    "sqi (Indo-European)",
+    13
+   ],
+   [
+    "pbu (Indo-European)",
+    11
+   ],
+   [
+    "ava (Nakh-Daghestanian)",
+    10
+   ]
+  ],
+  "heb_a": [
+   [
+    "slv (Indo-European)",
+    2
+   ],
+   [
+    "tat (Turkic)",
+    2
+   ],
+   [
+    "uzn (Turkic)",
+    2
+   ],
+   [
+    "hun (Uralic)",
+    2
+   ],
+   [
+    "bul (Indo-European)",
+    2
+   ],
+   [
+    "spa (Indo-European)",
+    2
+   ],
+   [
+    "deu (Indo-European)",
+    2
+   ],
+   [
+    "ekk (Uralic)",
+    2
+   ]
+  ],
+  "heb_b": [
+   [
+    "kat (Kartvelian)",
+    4
+   ],
+   [
+    "rus (Indo-European)",
+    4
+   ],
+   [
+    "nio (Uralic)",
+    3
+   ],
+   [
+    "gld (Tungusic)",
+    3
+   ],
+   [
+    "uzn (Turkic)",
+    2
+   ],
+   [
+    "khk (Mongolic-Khitan)",
+    1
+   ],
+   [
+    "ell (Indo-European)",
+    1
+   ],
+   [
+    "kmr (Indo-European)",
+    1
+   ]
+  ],
+  "eus_a": [
+   [
+    "ita (Indo-European)",
+    9
+   ],
+   [
+    "spa (Indo-European)",
+    6
+   ],
+   [
+    "fra (Indo-European)",
+    1
+   ],
+   [
+    "por (Indo-European)",
+    1
+   ],
+   [
+    "kat (Kartvelian)",
+    1
+   ],
+   [
+    "tat (Turkic)",
+    1
+   ],
+   [
+    "lez (Nakh-Daghestanian)",
+    1
+   ],
+   [
+    "pes (Indo-European)",
+    1
+   ]
+  ],
+  "eus_b": [
+   [
+    "spa (Indo-European)",
+    32
+   ],
+   [
+    "bul (Indo-European)",
+    11
+   ],
+   [
+    "kat (Kartvelian)",
+    9
+   ],
+   [
+    "cat (Indo-European)",
+    7
+   ],
+   [
+    "ita (Indo-European)",
+    7
+   ],
+   [
+    "rus (Indo-European)",
+    7
+   ],
+   [
+    "por (Indo-European)",
+    6
+   ],
+   [
+    "lit (Indo-European)",
+    3
+   ]
+  ],
+  "ket_a": [
+   [
+    "rus (Indo-European)",
+    6
+   ],
+   [
+    "koi (Uralic)",
+    6
+   ],
+   [
+    "itl (Chukotko-Kamchatkan)",
+    5
+   ],
+   [
+    "sel (Uralic)",
+    2
+   ],
+   [
+    "bua (Mongolic-Khitan)",
+    2
+   ],
+   [
+    "ukr (Indo-European)",
+    2
+   ],
+   [
+    "mhr (Uralic)",
+    1
+   ],
+   [
+    "slv (Indo-European)",
+    1
+   ]
+  ],
+  "ket_b": [
+   [
+    "sel (Uralic)",
+    11
+   ],
+   [
+    "itl (Chukotko-Kamchatkan)",
+    9
+   ],
+   [
+    "hrv (Indo-European)",
+    5
+   ],
+   [
+    "rus (Indo-European)",
+    3
+   ],
+   [
+    "tur (Turkic)",
+    3
+   ],
+   [
+    "ukr (Indo-European)",
+    3
+   ],
+   [
+    "koi (Uralic)",
+    3
+   ],
+   [
+    "pol (Indo-European)",
+    3
+   ]
+  ]
+ },
+ "fp_concepts": {
+  "lat": {
+   "cand": "kpv",
+   "family": "Uralic",
+   "X": 8,
+   "lam": 1.62,
+   "p_an": 0.0002774187314491409,
+   "concepts": [
+    "150_chicken",
+    "170_butterfly",
+    "358_salt",
+    "360_honey",
+    "339_bag",
+    "344_cup",
+    "381_ribbon",
+    "196_boy"
+   ]
+  },
+  "fin": {
+   "cand": "rus",
+   "family": "Indo-European",
+   "X": 12,
+   "lam": 2.16,
+   "p_an": 2.981768867292471e-06,
+   "concepts": [
+    "157_crow",
+    "158_cuckoo",
+    "166_ant",
+    "114_bark",
+    "175_seed",
+    "346_kettle",
+    "426_ware",
+    "324_spade",
+    "195_child",
+    "205_daughter",
+    "210_husband",
+    "419_master"
+   ]
+  },
+  "tur": {
+   "cand": "lez",
+   "family": "Nakh-Daghestanian",
+   "X": 28,
+   "lam": 4.48,
+   "p_an": 7.381117017365845e-14,
+   "concepts": [
+    "132_animal",
+    "133_flock",
+    "152_goose",
+    "156_crane",
+    "158_cuckoo",
+    "159_swan",
+    "164_worm",
+    "165_spider",
+    "364_wool",
+    "109_flower",
+    "350_meat",
+    "351_corn",
+    "339_bag",
+    "342_dishes",
+    "384_strap",
+    "385_string",
+    "186_gold",
+    "187_silver",
+    "191_sand",
+    "426_ware",
+    "440_arrow",
+    "324_spade",
+    "192_human",
+    "193_man",
+    "204_son",
+    "251_friend",
+    "419_master",
+    "436_enemy"
+   ]
+  },
+  "heb": {
+   "cand": "kat",
+   "family": "Kartvelian",
+   "X": 9,
+   "lam": 2.31,
+   "p_an": 0.0006566997031733873,
+   "concepts": [
+    "134_cow",
+    "143_elk",
+    "148_bird",
+    "158_cuckoo",
+    "170_butterfly",
+    "112_tree",
+    "299_wood",
+    "358_salt",
+    "192_human"
+   ]
+  },
+  "eus": {
+   "cand": "spa",
+   "family": "Indo-European",
+   "X": 16,
+   "lam": 3.08,
+   "p_an": 1.7320034539251856e-07,
+   "concepts": [
+    "140_cat",
+    "142_squirrel",
+    "143_elk",
+    "153_eagle",
+    "156_crane",
+    "158_cuckoo",
+    "161_perch",
+    "162_pike",
+    "122_horn",
+    "359_soup",
+    "341_coverlid",
+    "343_sack",
+    "186_gold",
+    "191_sand",
+    "439_bow",
+    "287_boat"
+   ]
+  },
+  "ket": {
+   "cand": "sel",
+   "family": "Uralic",
+   "X": 10,
+   "lam": 2.73,
+   "p_an": 0.0005423267865207432,
+   "concepts": [
+    "140_cat",
+    "157_crow",
+    "129_egg",
+    "172_apple",
+    "174_onion",
+    "353_bread",
+    "187_silver",
+    "192_human",
+    "432_king",
+    "436_enemy"
+   ]
+  }
+ },
+ "emp_analytic": [
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.01367364389888514,
+    0.003599493183089468
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.61
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.001936065916353084,
+    0.0020467101893041195
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.96
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    0.0004664183684407826,
+    0.00017835097172080815
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    8.022554604066152e-05,
+    5.092159683090271e-05
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    4.539618547433382e-06,
+    8.434752662884503e-06
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.005546570590963435,
+    0.005546570590963435
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.8
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    0.0011695731944599964,
+    0.001419894835005044
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 0.99
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    0.00013698331277881034,
+    8.084454452166235e-05
+   ],
+   "iii_emp_an": 0.04,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    0.00011169231442359796,
+    4.871074404380706e-05
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "lat",
+   "cond": "main",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    0.0002774187314491409,
+    0.0002774187314491409
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.01083393761212642,
+    0.017523096306421772
+   ],
+   "iii_emp_an": 0.04,
+   "ii_emp_an": 0.18
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.002161496689762513,
+    0.001445673884513544
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.18
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    0.0003321191861234452,
+    0.0002048631920448904
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 0.44
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    0.00010176137158352447,
+    0.00021638762132873446
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.82
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    2.4009138167499895e-06,
+    3.292511528081021e-06
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.96
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.010524091929082437,
+    0.007900243043851866
+   ],
+   "iii_emp_an": 0.04,
+   "ii_emp_an": 0.18
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    0.001445673884513544,
+    0.0009060432546674653
+   ],
+   "iii_emp_an": 0.09,
+   "ii_emp_an": 0.22
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    0.00026807985833171837,
+    0.0001764470186824084
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 0.59
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    4.4889736283768455e-05,
+    6.425736901551354e-05
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.96
+  },
+  {
+   "lost": "lat",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    0.0002774187314491409,
+    0.0002774187314491409
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.014387677966970684,
+    0.008454176335836018
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 0.99
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.00035920353901976865,
+    0.002298432117304027
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    0.00014791878853569985,
+    0.0006004332734430086
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    3.96118383013133e-05,
+    7.323528373628784e-05
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    1.514575328368889e-06,
+    4.449304143347994e-06
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.003599493183089468,
+    0.003599493183089468
+   ],
+   "iii_emp_an": 0.02,
+   "ii_emp_an": 0.99
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    0.000609655478136038,
+    0.00021427863198549533
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    1.2598127480821366e-05,
+    2.8719991958708107e-05
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    5.148896961996059e-07,
+    2.1296670233679588e-06
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "main",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    2.981768867292471e-06,
+    2.981768867292471e-06
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.007926331867253838,
+    0.015798616219723675
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 0.46
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.0034667098016766596,
+    0.0011953522439684967
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.87
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    0.0003224693304562235,
+    0.0002687310526173525
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    1.455485636789221e-05,
+    4.352120006852232e-05
+   ],
+   "iii_emp_an": 0.11,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    9.303246483312709e-07,
+    6.340999511505008e-06
+   ],
+   "iii_emp_an": 0.09,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.007926331867253838,
+    0.003599493183089468
+   ],
+   "iii_emp_an": 0.04,
+   "ii_emp_an": 0.49
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    0.0007933908672088515,
+    0.00035932181674579953
+   ],
+   "iii_emp_an": 0.09,
+   "ii_emp_an": 0.84
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    1.772482251973239e-05,
+    4.7110133007743546e-05
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    4.514789693147599e-07,
+    2.5335502490175565e-06
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "fin",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    2.981768867292471e-06,
+    2.981768867292471e-06
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.005238749228223579,
+    0.007926331867253838
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.93
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.0007804292089427193,
+    0.00026602624043270504
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    1.2132964098340734e-06,
+    6.819120991502134e-07
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    1.5795022885279263e-09,
+    5.060947476098546e-09
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    1.0296834819712421e-13,
+    6.76593521124135e-13
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.001220274647255034,
+    0.002583164338350214
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.94
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    3.4190316123118333e-05,
+    4.594951754726987e-05
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    2.0292623126629772e-08,
+    7.09557770253995e-09
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    1.1623244139129781e-12,
+    7.279905483499716e-13
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "main",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    7.381117017365845e-14,
+    7.381117017365845e-14
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.006157898087105116,
+    0.003599493183089468
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 0.56
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.0005277255267546429,
+    0.0003945334498750002
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 0.88
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    3.620738286701138e-07,
+    6.3703164066824115e-06
+   ],
+   "iii_emp_an": 0.09,
+   "ii_emp_an": 0.98
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    6.066689659213101e-09,
+    6.830406815611771e-10
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    1.5166879000325595e-14,
+    3.4878585412636746e-13
+   ],
+   "iii_emp_an": 0.09,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.0020182475607848846,
+    0.0024745233899215527
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 0.54
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    9.186262414642146e-05,
+    4.401617410530554e-05
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 0.75
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    1.3163488077083092e-08,
+    7.371329787034824e-09
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    2.689273014688103e-13,
+    8.273005696110733e-13
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "tur",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    7.381117017365845e-14,
+    7.381117017365845e-14
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.007926331867253838,
+    0.007926331867253838
+   ],
+   "iii_emp_an": 0.04,
+   "ii_emp_an": 0.04
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.001604338195067304,
+    0.0006138333108717418
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 0.04
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    0.00010515250836571977,
+    0.00021020283633132046
+   ],
+   "iii_emp_an": 0.04,
+   "ii_emp_an": 0.32
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    5.6049568123633754e-05,
+    6.3156220126349e-05
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 0.69
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    6.899171607370538e-06,
+    1.0206809136133868e-05
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": 0.95
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.007926331867253838,
+    0.010133172921219456
+   ],
+   "iii_emp_an": 0.1,
+   "ii_emp_an": 0.03
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    0.0021312618436871117,
+    0.002298432117304027
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": 0.15
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    0.00021167172899470862,
+    0.0003336003628231855
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 0.38
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    0.00017061848469901247,
+    0.0001700791367810031
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "heb",
+   "cond": "main",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    0.0006566997031733873,
+    0.0006566997031733873
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": 1.0
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.015798616219723675,
+    0.01083393761212642
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.0037244106779842833,
+    0.0005180807611305613
+   ],
+   "iii_emp_an": 0.12,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    0.0001942470087012925,
+    0.00014125520975321248
+   ],
+   "iii_emp_an": 0.04,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    0.0001368986820202028,
+    4.5050367460547204e-05
+   ],
+   "iii_emp_an": 0.04,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    2.2248331598206872e-06,
+    3.983936998116279e-06
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.01083393761212642,
+    0.01083393761212642
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    0.0011953522439684967,
+    0.0026833792827600407
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    0.0004891347523242591,
+    0.0005180663484875569
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    0.0001941369658379943,
+    0.00017203265107679265
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "heb",
+   "cond": "nobranch",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    0.0006566997031733873,
+    0.0006566997031733873
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.007225567176346874,
+    0.004568777167234019
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.002867319685881721,
+    0.0017241564892964162
+   ],
+   "iii_emp_an": 0.1,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    0.00029105039458465927,
+    0.00012576051056286248
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    6.905927790587118e-06,
+    6.282155604466237e-06
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    9.333125157109285e-08,
+    1.7572192739469664e-08
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.005546570590963435,
+    0.003599493183089468
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    0.00030767098098352414,
+    0.0001915167628018006
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    1.0784933149317014e-05,
+    1.652161607039957e-05
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    3.8269629072374285e-07,
+    1.4623858994900887e-07
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "eus",
+   "cond": "main",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    1.7320034539251856e-07,
+    1.7320034539251856e-07
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "a",
+   "k": 10,
+   "thr": [
+    0.007926331867253838,
+    0.010524091929082437
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "a",
+   "k": 20,
+   "thr": [
+    0.0024657976398547664,
+    0.00032371486276507196
+   ],
+   "iii_emp_an": 0.08,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "a",
+   "k": 50,
+   "thr": [
+    0.00020138447705499613,
+    9.343521255062654e-05
+   ],
+   "iii_emp_an": 0.05,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "a",
+   "k": 100,
+   "thr": [
+    2.0883915910151274e-05,
+    1.1340843104192048e-05
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "a",
+   "k": 200,
+   "thr": [
+    3.122037064753754e-07,
+    2.0711633659761604e-07
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "b",
+   "k": 10,
+   "thr": [
+    0.007926331867253838,
+    0.013458720639436254
+   ],
+   "iii_emp_an": 0.07,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "b",
+   "k": 20,
+   "thr": [
+    0.0011614108646292043,
+    0.0017488940906308353
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "b",
+   "k": 50,
+   "thr": [
+    0.00034686303607326746,
+    0.00016326262701444575
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "b",
+   "k": 100,
+   "thr": [
+    0.00017735693732802275,
+    0.00017499769476840723
+   ],
+   "iii_emp_an": 0.06,
+   "ii_emp_an": null
+  },
+  {
+   "lost": "ket",
+   "cond": "main",
+   "pool": "b",
+   "k": 200,
+   "thr": [
+    0.0005423267865207432,
+    0.0005423267865207432
+   ],
+   "iii_emp_an": 0.0,
+   "ii_emp_an": null
+  }
+ ]
+}

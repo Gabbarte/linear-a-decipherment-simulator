@@ -1,0 +1,106 @@
+{
+ "k_star_per_lang": {
+  "lat": 10,
+  "fin": 10
+ },
+ "k_star": 10,
+ "rule_k": "k*<=50: \"bilingual of about k* glossed words\"; Perfect bilinguals closed for close relatives",
+ "nobranch_ii_k200": {
+  "lat": 1.0,
+  "fin": 1.0,
+  "tur": 1.0
+ },
+ "nobranch_ii_k200_poolA": {
+  "lat": 1.0,
+  "fin": 1.0,
+  "tur": 1.0
+ },
+ "rule_nobranch": "bilingual reveals another-branch relative at k=200 (ii>=0.5)",
+ "isolates_iii_over_005": {
+  "eus": [
+   [
+    "a",
+    50,
+    0.24
+   ],
+   [
+    "a",
+    100,
+    0.56
+   ],
+   [
+    "a",
+    200,
+    0.91
+   ],
+   [
+    "b",
+    20,
+    0.21
+   ],
+   [
+    "b",
+    50,
+    0.5
+   ],
+   [
+    "b",
+    100,
+    0.99
+   ],
+   [
+    "b",
+    200,
+    1.0
+   ]
+  ],
+  "ket": [
+   [
+    "a",
+    20,
+    0.07
+   ],
+   [
+    "a",
+    50,
+    0.27
+   ],
+   [
+    "a",
+    100,
+    0.51
+   ],
+   [
+    "a",
+    200,
+    0.89
+   ],
+   [
+    "b",
+    20,
+    0.06
+   ],
+   [
+    "b",
+    50,
+    0.34
+   ],
+   [
+    "b",
+    100,
+    0.83
+   ],
+   [
+    "b",
+    200,
+    1.0
+   ]
+  ]
+ },
+ "rule_isolates": "switch to empirical threshold (declared)",
+ "loans_i_a_minus_b_k50": {
+  "lat": 0.0,
+  "fin": 0.0
+ },
+ "rule_loans": "not triggered on (i)"
+}
