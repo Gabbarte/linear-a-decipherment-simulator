@@ -8,7 +8,7 @@ The simulator treats Linear B as if it were still undeciphered, cuts it down to 
 
 Author: **Gabriele Goi** (independent researcher). The code and analyses were developed with the help of Claude (Anthropic), an AI assistant. Status: working paper. The numbers are preliminary and come from few replicates.
 
-**Paper:** Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint, Zenodo. Version 2 (10 December 2026): https://doi.org/10.5281/zenodo.25041758 (version 1: https://doi.org/10.5281/zenodo.24895701)
+**Paper:** Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint, Zenodo. Version 3 (14 December 2026): https://doi.org/10.5281/zenodo.25192954 (version 2: https://doi.org/10.5281/zenodo.25041758; version 1: https://doi.org/10.5281/zenodo.24895701)
 
 **Companion note:** Goi, G. (2026). *How rarely does Linear A name places? A quantitative comparison with Linear B archives*. Preprint, Zenodo. Version 2, https://doi.org/10.5281/zenodo.25055744 (version 1: 10.5281/zenodo.25024937; code in `toponyms/`)
 
@@ -78,7 +78,7 @@ python3 src/dose_sed.py          # quick test of the decipherer (~2 s)
 - Data sources keep their own licences and none is redistributed here: lineara.xyz (public-domain dedication by its author), linearb.xyz (no explicit licence found), Perseus LSJ (CC BY-SA 4.0), LGPN (© LGPN, Oxford).
 
 ## How to cite
-Paper: Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint. Zenodo. https://doi.org/10.5281/zenodo.24895701
+Paper: Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint, version 3. Zenodo. https://doi.org/10.5281/zenodo.25192954
 
 Software: Goi, G. (2026). *What would it take to decipher Linear A? A decipherment simulator on Linear B* (software). Zenodo. https://doi.org/10.5281/zenodo.24891273
 
