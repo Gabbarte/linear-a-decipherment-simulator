@@ -1,0 +1,90 @@
+{
+ "n_LA_types": 480,
+ "n_LA_tokens": 708,
+ "n_LB_types": 3155,
+ "n_LB_tokens": 8498,
+ "ody_words": 4179,
+ "ody_types_2plus": 1625,
+ "js_LA_LB": 0.2332771703165742,
+ "greek_c": {
+  "frac_D_neg": 1.0,
+  "D_median": -0.12588467611183585,
+  "JS_LA_median": 0.3142146116552832,
+  "JS_LB_median": 0.19297909753899023
+ },
+ "power": {
+  "S1": {
+   "greek_vs_LB": {
+    "power": 0.105,
+    "hits_mean": 0.12,
+    "p_median": 1.0
+   },
+   "greek_vs_LA": {
+    "power": 0.01,
+    "hits_mean": 0.01,
+    "p_median": 1.0
+   },
+   "eus_vs_LA": {
+    "power": 0.01,
+    "hits_mean": 0.01,
+    "p_median": 1.0
+   },
+   "fin_vs_LA": {
+    "power": 0.015,
+    "hits_mean": 0.02,
+    "p_median": 1.0
+   },
+   "n": 4
+  },
+  "S1+P": {
+   "greek_vs_LB": {
+    "power": 0.105,
+    "hits_mean": 0.125,
+    "p_median": 1.0
+   },
+   "greek_vs_LA": {
+    "power": 0.01,
+    "hits_mean": 0.01,
+    "p_median": 1.0
+   },
+   "eus_vs_LA": {
+    "power": 0.02,
+    "hits_mean": 0.02,
+    "p_median": 1.0
+   },
+   "fin_vs_LA": {
+    "power": 0.01,
+    "hits_mean": 0.01,
+    "p_median": 1.0
+   },
+   "n": 6
+  },
+  "S2": {
+   "greek_vs_LB": {
+    "power": 0.255,
+    "hits_mean": 3.615,
+    "p_median": 0.1795
+   },
+   "greek_vs_LA": {
+    "power": 0.015,
+    "hits_mean": 0.4,
+    "p_median": 1.0
+   },
+   "eus_vs_LA": {
+    "power": 0.01,
+    "hits_mean": 1.11,
+    "p_median": 0.6435
+   },
+   "fin_vs_LA": {
+    "power": 0.02,
+    "hits_mean": 1.075,
+    "p_median": 0.7064999999999999
+   },
+   "n": 44
+  }
+ },
+ "rule1_pass": false,
+ "rule1_c_part": true,
+ "rule2_S1_informative": false,
+ "rule3_perm_calibrated": true
+}

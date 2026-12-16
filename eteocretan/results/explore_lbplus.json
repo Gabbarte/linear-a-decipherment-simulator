@@ -1,0 +1,14 @@
+{
+ "greek_vs_LB": 0.4,
+ "greek_vs_LA": 0.015,
+ "ecr_S2_a_vs_LA": {
+  "obs": 1,
+  "perm_mean": 0.8954895489548955,
+  "p_perm": 0.6063
+ },
+ "ecr_S2_b_vs_LA": {
+  "obs": 2,
+  "perm_mean": 0.7730773077307731,
+  "p_perm": 0.1737
+ }
+}

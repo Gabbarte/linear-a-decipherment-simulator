@@ -1,0 +1,10 @@
+ποιμήν po-me po-me
+ἱερεύς i-je-re-u i-je-re-u
+κύανος ku-wa-no ku-wa-no
+τρίπους ti-ri-po-u ti-ri-po
+δοῦλος do-u-ro do-e-ro
+Odyssey types 2+ exact in LB: 140 of 1521
+S2 profile, conv+LB rules greek_vs_LB power 0.4
+S2 profile, conv+LB rules greek_vs_LA power 0.015
+ecr_S2_a_vs_LA {'obs': 1, 'perm_mean': 0.8954895489548955, 'p_perm': 0.6063}
+ecr_S2_b_vs_LA {'obs': 2, 'perm_mean': 0.7730773077307731, 'p_perm': 0.1737}

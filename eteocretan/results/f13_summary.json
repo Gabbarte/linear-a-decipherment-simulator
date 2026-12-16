@@ -1,0 +1,174 @@
+{
+ "nel_languages": 107,
+ "sets": {
+  "S1": {
+   "a": {
+    "n": 4,
+    "obs": 0,
+    "perm_mean": 0.0019001900190019003,
+    "p_perm": 1.0,
+    "lex_mean": 0.01,
+    "n_lex": 10700,
+    "p_lex": 1.0,
+    "vs_LB": {
+     "obs": 0,
+     "perm_mean": 0.014601460146014602,
+     "p_perm": 1.0,
+     "n_hits": 0
+    },
+    "n_hits": 0
+   },
+   "b": {
+    "n": 4,
+    "obs": 0,
+    "perm_mean": 0.1774177417741774,
+    "p_perm": 1.0,
+    "lex_mean": 0.37570093457943926,
+    "n_lex": 10700,
+    "p_lex": 1.0,
+    "vs_LB": {
+     "obs": 1,
+     "perm_mean": 0.48414841484148413,
+     "p_perm": 0.4309,
+     "n_hits": 1
+    },
+    "n_hits": 0
+   }
+  },
+  "S1+P": {
+   "a": {
+    "n": 6,
+    "obs": 0,
+    "perm_mean": 0.0039003900390039005,
+    "p_perm": 1.0,
+    "lex_mean": 0.01180952380952381,
+    "n_lex": 10500,
+    "p_lex": 1.0,
+    "vs_LB": {
+     "obs": 0,
+     "perm_mean": 0.014001400140014001,
+     "p_perm": 1.0,
+     "n_hits": 0
+    },
+    "n_hits": 0
+   },
+   "b": {
+    "n": 6,
+    "obs": 0,
+    "perm_mean": 0.1937193719371937,
+    "p_perm": 1.0,
+    "lex_mean": 0.3964761904761905,
+    "n_lex": 10500,
+    "p_lex": 1.0,
+    "vs_LB": {
+     "obs": 2,
+     "perm_mean": 0.528052805280528,
+     "p_perm": 0.07,
+     "n_hits": 2
+    },
+    "n_hits": 0
+   }
+  },
+  "S2": {
+   "a": {
+    "n": 44,
+    "obs": 1,
+    "perm_mean": 0.6878687868786879,
+    "p_perm": 0.5091,
+    "lex_mean": 1.0453333333333332,
+    "n_lex": 10500,
+    "p_lex": 0.6279401961717932,
+    "vs_LB": {
+     "obs": 3,
+     "perm_mean": 1.6488648864886488,
+     "p_perm": 0.2218,
+     "n_hits": 3
+    },
+    "n_hits": 1
+   },
+   "b": {
+    "n": 33,
+    "obs": 2,
+    "perm_mean": 1.0753075307530753,
+    "p_perm": 0.2937,
+    "lex_mean": 1.7564761904761905,
+    "n_lex": 10500,
+    "p_lex": 0.5186172745452814,
+    "vs_LB": {
+     "obs": 7,
+     "perm_mean": 3.326132613261326,
+     "p_perm": 0.0192,
+     "n_hits": 7
+    },
+    "n_hits": 2
+   }
+  }
+ },
+ "c": {
+  "syllables": 237,
+  "JS_LA": 0.1929586746599566,
+  "JS_LB": 0.15228608106582153,
+  "D": -0.04067259359413508,
+  "p_lex": 0.3566956359218765,
+  "panel_JS_LA_median": 0.21385789273087993,
+  "panel_JS_LA_p05": 0.13819453226802159,
+  "p_lex_D": 0.737314269694421,
+  "panel_D_median": 0.014113767172040173,
+  "rank_among_languages": 36,
+  "closest_languages": [
+   [
+    "lez",
+    0.13135938047149776
+   ],
+   [
+    "mal",
+    0.13682066336815388
+   ],
+   [
+    "dar",
+    0.13812909832697393
+   ],
+   [
+    "ddo",
+    0.14285841246510936
+   ],
+   [
+    "smn",
+    0.14426827420886304
+   ]
+  ]
+ },
+ "dreros_greek": {
+  "syllables": 44,
+  "JS_LA": 0.38517278127450194,
+  "JS_LB": 0.31407539461669404,
+  "a_vs_LB": [
+   0,
+   0.1543154315431543,
+   1.0
+  ],
+  "a_vs_LA": [
+   0,
+   0.054505450545054505,
+   1.0
+  ]
+ },
+ "holm_primary": {
+  "a_S1": 1.0,
+  "b_S1": 1.0,
+  "c": 1.0
+ },
+ "corpus": {
+  "source": "hawkinsnick/Eteocretan v1.1.0 commit 307fea9 exports/lines.csv",
+  "n_inscriptions": 8,
+  "letters": 475,
+  "syllables_LB": 237,
+  "S1_words": 7,
+  "S1_2plus": 4,
+  "P_words": 5,
+  "S2_tokens": 72,
+  "S2_types": 69,
+  "S2_2plus_types": 44
+ },
+ "note": "Aggregated results only: no Eteocretan word forms (the transcriptions keep the licences of hawkinsnick/Eteocretan, CC BY-NC 4.0, and of their sources). Run f13_corpus.py and f13_main.py to regenerate corpus.json and main.json locally."
+}

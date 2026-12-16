@@ -34,6 +34,7 @@ internal_routes/  working scripts of section 8 of version 2 (five routes from in
 wrong_languages/  check of the section-10 limit: Greek against 24 wrong-language lexicons (10 Dec 2026)
 dose_distance_wrong/  dose-distance curve against the 24 wrong lexicons, structured sound changes, bilingual of names (13 Dec 2026)
 meaning_bilingual/  bilingual of meanings: how many glossed words identify a relative in Linear B spelling (NorthEuraLex, 13 Dec 2026)
+eteocretan/  Eteocretan against Linear A in Linear B spelling: words with certain division, syllable distribution, Greek control (16 Dec 2026)
 results/    aggregated results (JSON) of the experiments above
 data/       (not included) corpora and lexica, downloaded as described below
 ```
@@ -67,6 +68,7 @@ python3 src/dose_sed.py          # quick test of the decipherer (~2 s)
 - **Complete words only (13 December 2026).** `src/corpora.py` (`load_la(complete=True)`, `load_lb(complete=True)`, or `LA_COMPLETE_ONLY=1`) and `internal_routes/load_f2.py` (`docs(complete=True)`) can drop words broken by damage; lineara.xyz keeps the break mark only in its Unicode layer, so `src/build_la_corpus.py` now stores that layer too. The default is off and reproduces the published counts (Linear A 1,099 tokens, Linear B 12,829); complete words only: 737 and 8,985.
 - Experiment 88 was checked against 24 wrong-language lexicons on 10 December 2026 (`wrong_languages/`): at the size of Linear A, Greek passes and no wrong language passes in 70-71% of samples, false positives 0-3%. The margin in z is narrow at 1×. On 13 December 2026 the check was extended along the dose-distance curve (`dose_distance_wrong/`): with an empirical threshold from the best wrong lexicon the curve stays close to the raw one for random sound changes; structured changes lower it at every dose. Runs before that date did not fix Python's string hashing and are not reproducible byte for byte (cells move by up to about 0.1).
 - Section 10 limit "Perfect bilinguals" was quantified on 13 December 2026 (`meaning_bilingual/`): with meanings, about 10 glossed words in Linear B spelling put a close relative first among 106 candidate languages (about 20 for significance); a relative in another branch needs 50-100; administrative vocabulary also makes contact languages significant, so the rank of the relative, not the threshold, is what holds.
+- Eteocretan was compared with Linear A on 16 December 2026 (`eteocretan/`): no resemblance beyond chance, but at this corpus size even Homeric Greek against Linear B is detected in only 10-26% of samples, so the result says nothing about kinship. The substring version of the test was done first by D. Bourdeau (2026).
 - Simulated sound changes are regular and either uniform (each syllable changed with probability μ) or structured (whole consonant or vowel classes). Real languages change in more complex ways.
 - The simulated bilingual pairs words with the *correct* related language (Greek). A real Minoan bilingual would give meanings, and the related language would still have to be found.
 - Each cell has only 3-4 replicates, so individual figures vary by about ±0.1.
