@@ -1,0 +1,8949 @@
+{
+ "P001": {
+  "P_art": 0.2857,
+  "classi": [
+   [
+    "su-me-ko",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/3; accanto a ruolo/parentela"
+   ],
+   [
+    "te-ke-de-mi-su",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/4; accanto a ruolo/parentela"
+   ],
+   [
+    "ke-su-me-de",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "a-ru-me-i-wo",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 3/6; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "mu-de",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "a-me-su",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "ze-ru",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "ju-ke-we",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 1/2"
+   ],
+   [
+    "se-ku",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/5; accanto a ruolo/parentela"
+   ],
+   [
+    "su-ze",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/2; accanto a ruolo/parentela"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9755,
+   "LR": {
+    "A": 1,
+    "C": 2,
+    "I": 1,
+    "N": 1,
+    "V": 0.6,
+    "tot": 1.2
+   },
+   "V": 0.8876,
+   "conflitto": null,
+   "formula": [
+    "i-su",
+    "ju-ze-ri-je",
+    "pa",
+    "ze-ru",
+    "qa-ri-ku-ne",
+    "pu-te-su",
+    "mi",
+    "ju-ze-me-su"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "nomi sum:DN",
+      "Sumerian",
+      72,
+      1,
+      0.058,
+      0.0565,
+      3.91,
+      [
+       "u-su-ka"
+      ]
+     ],
+     [
+      "NEL:evn",
+      "Tungusic",
+      72,
+      1,
+      0.16,
+      0.148,
+      2.11,
+      [
+       "su-ke-se"
+      ]
+     ],
+     [
+      "NEL:hin",
+      "Indo-European",
+      72,
+      1,
+      0.569,
+      0.437,
+      0.58,
+      [
+       "i-se-we"
+      ]
+     ],
+     [
+      "nomi:tur",
+      "Turkic",
+      72,
+      1,
+      0.619,
+      0.465,
+      0.49,
+      [
+       "se-ri-ra"
+      ]
+     ],
+     [
+      "CDLI:accadico",
+      "Afro-Asiatic",
+      72,
+      3,
+      2.647,
+      0.501,
+      0.23,
+      [
+       "a-me-su",
+       "u-su-ka",
+       "su-ke-se"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "nomi:lav",
+      "Indo-European",
+      66,
+      6,
+      3.533,
+      0.136,
+      1.38,
+      [
+       "a-su-i-su-wo-ne",
+       "ju-ke-we",
+       "ke-de-wo",
+       "me-ne-ku",
+       "to-ri-su",
+       "we-ru-na"
+      ]
+     ],
+     [
+      "NEL:kor",
+      "Koreanic",
+      66,
+      13,
+      9.653,
+      0.14,
+      1.27,
+      [
+       "i-ko-i-me-me",
+       "ju-ke-de",
+       "ju-ke-we",
+       "ju-ni-se",
+       "ke-de-wo",
+       "me-ri-ni-u"
+      ]
+     ],
+     [
+      "NEL:ces",
+      "Indo-European",
+      66,
+      12,
+      9.17,
+      0.183,
+      1.09,
+      [
+       "ju-ko-na",
+       "me-ne-ku",
+       "me-ri-ni-u",
+       "pu-te-su",
+       "se-ri-ra",
+       "su-me-ko"
+      ]
+     ],
+     [
+      "NEL:ckt",
+      "Chukotko-Kamchatkan",
+      66,
+      17,
+      13.925,
+      0.192,
+      1.04,
+      [
+       "a-ke-wo-su",
+       "u-de-je-we",
+       "je-su-su",
+       "ju-ke-de",
+       "ju-ke-we",
+       "ju-su-su"
+      ]
+     ],
+     [
+      "nomi:tam",
+      "Dravidian",
+      66,
+      15,
+      12.029,
+      0.194,
+      1.03,
+      [
+       "a-ri-ko-i-ne-je",
+       "o-si-ja-ru",
+       "u-de-je-we",
+       "u-me-i-je-me",
+       "u-ne-u-we-ju",
+       "ju-ke-de"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "tu": "TELA"
+   },
+   "mancante": [
+    "i-de-i-wa"
+   ],
+   "parentela": [
+    "me-[ ]",
+    "me-ju"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-ze",
+    "a-me-su",
+    "ju-su-su",
+    "me",
+    "me-[ ]",
+    "me-ju",
+    "me-ke",
+    "se-mi",
+    "to-ri-su",
+    "we-de"
+   ],
+   "tipi_doc": {
+    "etichetta": 84,
+    "merci": 112,
+    "nomi": 113,
+    "votivo": 22
+   },
+   "totale": [
+    "[ ]-si-ja-ru",
+    "o-si-[ ]-ru",
+    "o-si-ja-[ ]",
+    "o-si-ja-ru"
+   ],
+   "zA": 0.092,
+   "zN": 1.045
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.07937,
+   "Dravidian": 0.07937,
+   "Indo-European": 0.07937,
+   "Japonic": 0.07937,
+   "Kartvelian": 0.07937,
+   "Koreanic": 0.07937,
+   "Sino-Tibetan": 0.07937,
+   "Turkic": 0.07937,
+   "Uralic": 0.07937,
+   "artificiale": 0.28571
+  },
+  "lingua": {
+   "arb": 0.079365,
+   "artificiale": 0.285714,
+   "azj": 0.026455,
+   "ben": 0.003053,
+   "bul": 0.003053,
+   "ces": 0.003053,
+   "cmn": 0.079365,
+   "dan": 0.003053,
+   "deu": 0.003053,
+   "ekk": 0.026455,
+   "eng": 0.003053,
+   "fin": 0.026455,
+   "fra": 0.003053,
+   "gle": 0.003053,
+   "hin": 0.003053,
+   "hrv": 0.003053,
+   "hun": 0.026455,
+   "hye": 0.003053,
+   "isl": 0.003053,
+   "ita": 0.003053,
+   "jpn": 0.079365,
+   "kat": 0.079365,
+   "kor": 0.079365,
+   "lav": 0.003053,
+   "lit": 0.003053,
+   "nld": 0.003053,
+   "nor": 0.003053,
+   "pol": 0.003053,
+   "por": 0.003053,
+   "ron": 0.003053,
+   "rus": 0.003053,
+   "slk": 0.003053,
+   "slv": 0.003053,
+   "spa": 0.003053,
+   "swe": 0.003053,
+   "tam": 0.079365,
+   "tur": 0.026455,
+   "ukr": 0.003053,
+   "uzn": 0.026455
+  },
+  "significati": [
+   [
+    "wo-su-we",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (6/11)"
+   ],
+   [
+    "to-ri-su",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "wa-ke-je",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (2/4)"
+   ],
+   [
+    "ju-ne",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (1/2)"
+   ],
+   [
+    "ju-pi-su-wo-su",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ju-ze-me-su",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ju-ze-ri-je",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ],
+   [
+    "i-de-i-wa",
+    "263_gap",
+    "mancante",
+    0.5,
+    "mancante"
+   ],
+   [
+    "me-ke",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "o-si-ja-ru",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=63/63"
+   ]
+  ]
+ },
+ "P002": {
+  "P_art": 0.3333,
+  "classi": [
+   [
+    "ku-ra",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ke-re-me-su",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 4/6; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ne",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "ri-ru-ne",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ta-de-we-je",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 2/4; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "u-re",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "se-ro",
+    "persona",
+    {
+     "comune": 0.1818,
+     "luogo": 0.2727,
+     "persona": 0.5455
+    },
+    "prima posizione 2/4; etichette/prima senza numero"
+   ],
+   [
+    "pu-ke-ke",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "u-si",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "su-ne-ke",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9303,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 1,
+    "tot": 1.5
+   },
+   "V": 0.9417,
+   "conflitto": null,
+   "formula": [
+    "e",
+    "ne",
+    "ri",
+    "i",
+    "wo-u",
+    "a-wo"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "NEL:jpn",
+      "Japonic",
+      28,
+      1,
+      0.113,
+      0.107,
+      2.64,
+      [
+       "pu-ke-ke"
+      ]
+     ],
+     [
+      "nomi:fra",
+      "Indo-European",
+      28,
+      3,
+      1.187,
+      0.114,
+      1.7,
+      [
+       "a-si-ku",
+       "e-si-ri",
+       "we-de-ne"
+      ]
+     ],
+     [
+      "nomi:ukr",
+      "Indo-European",
+      28,
+      1,
+      0.153,
+      0.143,
+      2.17,
+      [
+       "ke-re-me-su"
+      ]
+     ],
+     [
+      "nomi:rus",
+      "Indo-European",
+      28,
+      1,
+      0.218,
+      0.197,
+      1.68,
+      [
+       "ke-re-me-su"
+      ]
+     ],
+     [
+      "NEL:deu",
+      "Indo-European",
+      28,
+      1,
+      0.264,
+      0.233,
+      1.44,
+      [
+       "i-na-u"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:kal",
+      "Eskimo-Aleut",
+      19,
+      7,
+      4.027,
+      0.0846,
+      1.69,
+      [
+       "ni-we-wo",
+       "no-je-ke",
+       "pu-si-we",
+       "so-no-so",
+       "su-ne-ke",
+       "te-me-no"
+      ]
+     ],
+     [
+      "nomi:deu",
+      "Indo-European",
+      19,
+      12,
+      9.622,
+      0.185,
+      1.14,
+      [
+       "ke-re-me-su",
+       "mu-re-ke",
+       "ne-ke-ke",
+       "pu-ke-ke",
+       "pu-si-we",
+       "ri-ru-ne"
+      ]
+     ],
+     [
+      "nomi:rus",
+      "Indo-European",
+      19,
+      12,
+      10.169,
+      0.264,
+      0.88,
+      [
+       "ke-re-me-su",
+       "mu-re-ke",
+       "pu-ke-ke",
+       "pu-si-we",
+       "ra-ja-ru",
+       "ri-je-si"
+      ]
+     ],
+     [
+      "nomi sum:DN",
+      "Sumerian",
+      19,
+      10,
+      8.234,
+      0.274,
+      0.83,
+      [
+       "ke-re-me-su",
+       "mu-re-ke",
+       "ne-ke-ke",
+       "pu-ke-ke",
+       "ri-ru-ne",
+       "se-ke-ma"
+      ]
+     ],
+     [
+      "NEL:tam",
+      "Dravidian",
+      19,
+      5,
+      3.604,
+      0.284,
+      0.83,
+      [
+       "ka-we-je",
+       "mu-re-ke",
+       "te-me-no",
+       "te-su-si",
+       "we-de-ne"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "ne": "VAS",
+    "pu-ku": "GRA"
+   },
+   "mancante": [
+    "ka-ja"
+   ],
+   "parentela": [
+    "[ ]-ru",
+    "mu-ru"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-a",
+    "[ ]-ru",
+    "a-wo",
+    "e-si-ma",
+    "ka-ku",
+    "me-e",
+    "me-su",
+    "mu-[ ]",
+    "mu-ru",
+    "pu-si-we",
+    "ra-ja-ru",
+    "ri",
+    "si",
+    "so-no-so",
+    "te-su-si",
+    "za"
+   ],
+   "tipi_doc": {
+    "etichetta": 56,
+    "merci": 65,
+    "nomi": 134,
+    "votivo": 11
+   },
+   "totale": [
+    "so"
+   ],
+   "zA": 1.407,
+   "zN": 0.619
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.07407,
+   "Dravidian": 0.07407,
+   "Indo-European": 0.07407,
+   "Japonic": 0.07407,
+   "Kartvelian": 0.07407,
+   "Koreanic": 0.07407,
+   "Sino-Tibetan": 0.07407,
+   "Turkic": 0.07407,
+   "Uralic": 0.07407,
+   "artificiale": 0.33333
+  },
+  "lingua": {
+   "arb": 0.074074,
+   "artificiale": 0.333333,
+   "azj": 0.024691,
+   "ben": 0.002849,
+   "bul": 0.002849,
+   "ces": 0.002849,
+   "cmn": 0.074074,
+   "dan": 0.002849,
+   "deu": 0.002849,
+   "ekk": 0.024691,
+   "eng": 0.002849,
+   "fin": 0.024691,
+   "fra": 0.002849,
+   "gle": 0.002849,
+   "hin": 0.002849,
+   "hrv": 0.002849,
+   "hun": 0.024691,
+   "hye": 0.002849,
+   "isl": 0.002849,
+   "ita": 0.002849,
+   "jpn": 0.074074,
+   "kat": 0.074074,
+   "kor": 0.074074,
+   "lav": 0.002849,
+   "lit": 0.002849,
+   "nld": 0.002849,
+   "nor": 0.002849,
+   "pol": 0.002849,
+   "por": 0.002849,
+   "ron": 0.002849,
+   "rus": 0.002849,
+   "slk": 0.002849,
+   "slv": 0.002849,
+   "spa": 0.002849,
+   "swe": 0.002849,
+   "tam": 0.074074,
+   "tur": 0.024691,
+   "ukr": 0.002849,
+   "uzn": 0.024691
+  },
+  "significati": [
+   [
+    "ka-ja",
+    "263_gap",
+    "mancante",
+    0.5,
+    "mancante"
+   ],
+   [
+    "mu-ru",
+    "204_son",
+    "parentela",
+    0.2381,
+    "N X N"
+   ],
+   [
+    "pe-zo",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "je-ne",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "so",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=71/71"
+   ],
+   [
+    "te-me-no",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "a-si-ku",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "si-na",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ka-ku",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "pu-u",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P003": {
+  "P_art": 0.3333,
+  "classi": [
+   [
+    "ku-i-i",
+    "persona",
+    {
+     "comune": 0.381,
+     "luogo": 0.0476,
+     "persona": 0.5714
+    },
+    "prima posizione 11/18; accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "qa-ju-za-i-to",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ju-a",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/3; accanto a ruolo/parentela"
+   ],
+   [
+    "za-ka",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 4/5; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "jo",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ],
+   [
+    "ro",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/4; accanto a ruolo/parentela"
+   ],
+   [
+    "ne-a",
+    "persona",
+    {
+     "comune": 0.381,
+     "luogo": 0.0476,
+     "persona": 0.5714
+    },
+    "prima posizione 17/26; accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "ju-i-sa",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "qa-a-o-qa-a",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ],
+   [
+    "qa-ju-ra",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9152,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 1,
+    "tot": 1.5
+   },
+   "V": 0.9101,
+   "conflitto": null,
+   "formula": [
+    "mi",
+    "su",
+    "ja",
+    "za",
+    "su"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "nomi:fra",
+      "Indo-European",
+      13,
+      1,
+      0.125,
+      0.119,
+      2.5,
+      [
+       "ku-i-ka"
+      ]
+     ],
+     [
+      "NEL:cmn",
+      "Sino-Tibetan",
+      13,
+      2,
+      0.675,
+      0.141,
+      1.7,
+      [
+       "ku-i-i",
+       "ku-o-wa"
+      ]
+     ],
+     [
+      "NEL:fin",
+      "Uralic",
+      13,
+      1,
+      0.153,
+      0.143,
+      2.19,
+      [
+       "ku-i-ka"
+      ]
+     ],
+     [
+      "nomi:cmn",
+      "Sino-Tibetan",
+      13,
+      3,
+      1.396,
+      0.149,
+      1.5,
+      [
+       "ja-nu-a",
+       "ku-i-i",
+       "ku-i-ka"
+      ]
+     ],
+     [
+      "NEL:tur",
+      "Turkic",
+      13,
+      1,
+      0.209,
+      0.191,
+      1.76,
+      [
+       "ka-ka-a"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:hin",
+      "Indo-European",
+      4,
+      2,
+      0.358,
+      0.032,
+      3.03,
+      [
+       "ka-ju-ra",
+       "sa-ka-a-su-a"
+      ]
+     ],
+     [
+      "NEL:uzn",
+      "Turkic",
+      4,
+      2,
+      0.491,
+      0.0588,
+      2.49,
+      [
+       "ka-ju-ra",
+       "sa-ka-a-su-a"
+      ]
+     ],
+     [
+      "nomi:isl",
+      "Indo-European",
+      4,
+      2,
+      0.56,
+      0.0778,
+      2.27,
+      [
+       "ka-ju-ra",
+       "sa-ka-a-su-a"
+      ]
+     ],
+     [
+      "nomi:azj",
+      "Turkic",
+      4,
+      2,
+      0.606,
+      0.0915,
+      2.15,
+      [
+       "ka-ju-ra",
+       "sa-ka-a-su-a"
+      ]
+     ],
+     [
+      "NEL:ckt",
+      "Chukotko-Kamchatkan",
+      4,
+      2,
+      0.736,
+      0.0932,
+      2.02,
+      [
+       "ka-ju-sa-i-to",
+       "sa-ka-a-su-a"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "pi-ta": "OLE",
+    "qa": "TELA"
+   },
+   "mancante": [
+    "qa"
+   ],
+   "parentela": [
+    "[ ]",
+    "e"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-jo",
+    "e",
+    "ku-i-i",
+    "ku-o-wa",
+    "ne-a",
+    "pe-jo",
+    "qa",
+    "so",
+    "tu",
+    "ze"
+   ],
+   "tipi_doc": {
+    "etichetta": 58,
+    "merci": 99,
+    "nomi": 99,
+    "votivo": 16
+   },
+   "totale": [
+    "i"
+   ],
+   "zA": 0.641,
+   "zN": 0.147
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.07407,
+   "Dravidian": 0.07407,
+   "Indo-European": 0.07407,
+   "Japonic": 0.07407,
+   "Kartvelian": 0.07407,
+   "Koreanic": 0.07407,
+   "Sino-Tibetan": 0.07407,
+   "Turkic": 0.07407,
+   "Uralic": 0.07407,
+   "artificiale": 0.33333
+  },
+  "lingua": {
+   "arb": 0.074074,
+   "artificiale": 0.333333,
+   "azj": 0.024691,
+   "ben": 0.002849,
+   "bul": 0.002849,
+   "ces": 0.002849,
+   "cmn": 0.074074,
+   "dan": 0.002849,
+   "deu": 0.002849,
+   "ekk": 0.024691,
+   "eng": 0.002849,
+   "fin": 0.024691,
+   "fra": 0.002849,
+   "gle": 0.002849,
+   "hin": 0.002849,
+   "hrv": 0.002849,
+   "hun": 0.024691,
+   "hye": 0.002849,
+   "isl": 0.002849,
+   "ita": 0.002849,
+   "jpn": 0.074074,
+   "kat": 0.074074,
+   "kor": 0.074074,
+   "lav": 0.002849,
+   "lit": 0.002849,
+   "nld": 0.002849,
+   "nor": 0.002849,
+   "pol": 0.002849,
+   "por": 0.002849,
+   "ron": 0.002849,
+   "rus": 0.002849,
+   "slk": 0.002849,
+   "slv": 0.002849,
+   "spa": 0.002849,
+   "swe": 0.002849,
+   "tam": 0.074074,
+   "tur": 0.024691,
+   "ukr": 0.002849,
+   "uzn": 0.024691
+  },
+  "significati": [
+   [
+    "qa-pa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "mi-pa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ku-re",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ku-o-wa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "ja-o",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pi-ta",
+    "357_oil",
+    "cibi e bevande",
+    0.15,
+    "associata a OLE (p=0.00541), s=3/7"
+   ],
+   [
+    "su-i",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (1/2)"
+   ],
+   [
+    "i-pa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pe-jo",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "u-za",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P004": {
+  "P_art": 0.4012,
+  "classi": [
+   [
+    "po-ne",
+    "persona",
+    {
+     "comune": 0.1818,
+     "luogo": 0.2727,
+     "persona": 0.5455
+    },
+    "prima posizione 2/3; etichette/prima senza numero"
+   ],
+   [
+    "ra-ri",
+    "persona",
+    {
+     "comune": 0.381,
+     "luogo": 0.0476,
+     "persona": 0.5714
+    },
+    "prima posizione 24/39; accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "ma-wa-ro-wa",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 1/2"
+   ],
+   [
+    "pa-ma",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 3/5; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "jo-ni",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ],
+   [
+    "du-ri",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "o-ko-ti",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 4/8; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "si-ta",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "no",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "re-ka",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9461,
+   "LR": {
+    "A": 0.67,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 2,
+    "tot": 2.0100000000000002
+   },
+   "V": 0.9873,
+   "conflitto": null,
+   "formula": [
+    "ko",
+    "ku-ki",
+    "wa-do",
+    "ja-si-wi",
+    "so-ni"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "NEL:rus",
+      "Indo-European",
+      17,
+      1,
+      0.044,
+      0.0433,
+      4.56,
+      [
+       "ti-ko-ro"
+      ]
+     ],
+     [
+      "NEL:hun",
+      "Uralic",
+      17,
+      1,
+      0.221,
+      0.199,
+      1.67,
+      [
+       "i-ro-da"
+      ]
+     ],
+     [
+      "nomi:pol",
+      "Indo-European",
+      17,
+      1,
+      0.256,
+      0.228,
+      1.48,
+      [
+       "ja-si-wi"
+      ]
+     ],
+     [
+      "sanscrito",
+      "Indo-European",
+      17,
+      2,
+      2.188,
+      0.666,
+      -0.14,
+      [
+       "ja-si-wi",
+       "su-sa-si"
+      ]
+     ],
+     [
+      "CDLI:accadico",
+      "Afro-Asiatic",
+      17,
+      1,
+      1.452,
+      0.784,
+      -0.4,
+      [
+       "su-re-su"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "nomi:tur",
+      "Turkic",
+      12,
+      8,
+      6.178,
+      0.197,
+      1.18,
+      [
+       "ja-si-wi",
+       "ju-re-su",
+       "ne-su-da",
+       "su-re-su",
+       "su-sa-ri",
+       "su-sa-si"
+      ]
+     ],
+     [
+      "NEL:kal",
+      "Eskimo-Aleut",
+      12,
+      4,
+      2.509,
+      0.225,
+      1.1,
+      [
+       "ju-re-su",
+       "su-re-su",
+       "su-sa-ri",
+       "ti-se-su"
+      ]
+     ],
+     [
+      "nomi:pol",
+      "Indo-European",
+      12,
+      7,
+      5.466,
+      0.256,
+      0.98,
+      [
+       "ja-si-wi",
+       "ju-re-su",
+       "ju-re-su-na",
+       "su-re-su",
+       "su-sa-si",
+       "ti-ko-ro"
+      ]
+     ],
+     [
+      "NEL:jpn",
+      "Japonic",
+      12,
+      5,
+      3.562,
+      0.262,
+      0.94,
+      [
+       "su-re-su",
+       "su-sa-ri",
+       "su-sa-si",
+       "ti-ko-ro",
+       "ti-se-su"
+      ]
+     ],
+     [
+      "NEL:evn",
+      "Tungusic",
+      12,
+      4,
+      2.749,
+      0.284,
+      0.89,
+      [
+       "ja-ki-su-ma",
+       "su-re-su",
+       "su-sa-ri",
+       "ti-ko-ro"
+      ]
+     ]
+    ]
+   },
+   "logo": {},
+   "mancante": [
+    "ko"
+   ],
+   "parentela": [
+    "[ ]",
+    "ra"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-ta",
+    "e-po",
+    "no",
+    "o-[ ]",
+    "o-re",
+    "o-ro",
+    "ra",
+    "ra-[ ]",
+    "ra-ri",
+    "re-na",
+    "ro-ta",
+    "su-re-su",
+    "ti-se-su",
+    "u"
+   ],
+   "tipi_doc": {
+    "etichetta": 63,
+    "merci": 107,
+    "nomi": 132,
+    "votivo": 11
+   },
+   "totale": [
+    "[ ]-do",
+    "me-[ ]",
+    "me-do"
+   ],
+   "zA": 2.803,
+   "zN": -1.03
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.06653,
+   "Dravidian": 0.06653,
+   "Indo-European": 0.06653,
+   "Japonic": 0.06653,
+   "Kartvelian": 0.06653,
+   "Koreanic": 0.06653,
+   "Sino-Tibetan": 0.06653,
+   "Turkic": 0.06653,
+   "Uralic": 0.06653,
+   "artificiale": 0.4012
+  },
+  "lingua": {
+   "arb": 0.066534,
+   "artificiale": 0.401198,
+   "azj": 0.022178,
+   "ben": 0.002559,
+   "bul": 0.002559,
+   "ces": 0.002559,
+   "cmn": 0.066534,
+   "dan": 0.002559,
+   "deu": 0.002559,
+   "ekk": 0.022178,
+   "eng": 0.002559,
+   "fin": 0.022178,
+   "fra": 0.002559,
+   "gle": 0.002559,
+   "hin": 0.002559,
+   "hrv": 0.002559,
+   "hun": 0.022178,
+   "hye": 0.002559,
+   "isl": 0.002559,
+   "ita": 0.002559,
+   "jpn": 0.066534,
+   "kat": 0.066534,
+   "kor": 0.066534,
+   "lav": 0.002559,
+   "lit": 0.002559,
+   "nld": 0.002559,
+   "nor": 0.002559,
+   "pol": 0.002559,
+   "por": 0.002559,
+   "ron": 0.002559,
+   "rus": 0.002559,
+   "slk": 0.002559,
+   "slv": 0.002559,
+   "spa": 0.002559,
+   "swe": 0.002559,
+   "tam": 0.066534,
+   "tur": 0.022178,
+   "ukr": 0.002559,
+   "uzn": 0.022178
+  },
+  "significati": [
+   [
+    "ru-qo",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ja-si-wi",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ],
+   [
+    "su-ru",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ti-ko-ro",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pi-na",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "so-ni",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ra-di",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "se",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "me-do",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=78/78"
+   ],
+   [
+    "ke-ki",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P005": {
+  "P_art": 0.2308,
+  "classi": [
+   [
+    "ka-re-ri",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "so-pi-ko",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "pi-ri-si",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "to-ra",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/5; accanto a ruolo/parentela"
+   ],
+   [
+    "sa-u-mi-a-ni",
+    "persona",
+    {
+     "comune": 0.1818,
+     "luogo": 0.2727,
+     "persona": 0.5455
+    },
+    "prima posizione 2/3; etichette/prima senza numero"
+   ],
+   [
+    "zo-ka-ta-u-ri",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 3/4; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ri-si-ne",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "ku-ri-ko",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 2/4; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ru-i-sa",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 11/15; accanto a ruolo/parentela"
+   ],
+   [
+    "si-wa-ri",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9245,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 0.6,
+    "tot": 0.8999999999999999
+   },
+   "V": 0.8827,
+   "conflitto": null,
+   "formula": [],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "nomi:kat",
+      "Kartvelian",
+      59,
+      24,
+      5.102,
+      1.35e-11,
+      8.83,
+      [
+       "a-ka-da-pa",
+       "e-ku-ja",
+       "i-ne-sa",
+       "ka-da-pa-ni",
+       "ka-re-ri",
+       "ka-ri-na"
+      ]
+     ],
+     [
+      "nomi:hye",
+      "Indo-European",
+      59,
+      8,
+      1.089,
+      1.18e-05,
+      6.7,
+      [
+       "a-ka-si",
+       "i-ne-sa",
+       "ka-ri-ne",
+       "ma-ri-ka",
+       "pi-ri-si",
+       "ra-ri-sa"
+      ]
+     ],
+     [
+      "nomi:ukr",
+      "Indo-European",
+      59,
+      6,
+      0.635,
+      4.07e-05,
+      6.78,
+      [
+       "o-sa-ki",
+       "ka-ri-na",
+       "ma-ri-na",
+       "pi-ri-si",
+       "ra-ri-sa",
+       "ri-si-ne"
+      ]
+     ],
+     [
+      "nomi:deu",
+      "Indo-European",
+      59,
+      8,
+      2.033,
+      0.000857,
+      4.28,
+      [
+       "ka-ri-na",
+       "ma-ri-ka",
+       "ma-ri-na",
+       "ma-si-ri",
+       "ra-ri-sa",
+       "re-i-ra"
+      ]
+     ],
+     [
+      "NEL:kat",
+      "Kartvelian",
+      59,
+      7,
+      2.13,
+      0.00506,
+      3.41,
+      [
+       "a-da-mi-a-ni",
+       "a-si-wi",
+       "o-sa-ki",
+       "ma-si-ri",
+       "me-ko-pa-ri",
+       "sa-pa-ni"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "nomi:kat",
+      "Kartvelian",
+      48,
+      31,
+      16.595,
+      9.84e-06,
+      4.51,
+      [
+       "a-da-mi-a-ni",
+       "a-ka-da-pa",
+       "ka-da-pa-ni",
+       "ka-re-ri",
+       "ka-ri-na",
+       "ka-ri-ne"
+      ]
+     ],
+     [
+      "nomi:bul",
+      "Indo-European",
+      48,
+      34,
+      24.804,
+      0.00336,
+      2.8,
+      [
+       "a-da-mi-a-ni",
+       "a-ka-da-pa",
+       "ka-re-ri",
+       "ka-ri-na",
+       "ka-ri-ne",
+       "ka-su-ri"
+      ]
+     ],
+     [
+      "nomi:slv",
+      "Indo-European",
+      48,
+      21,
+      12.394,
+      0.0044,
+      2.9,
+      [
+       "a-da-mi-a-ni",
+       "ka-re-ri",
+       "ka-ri-na",
+       "ka-ri-ne",
+       "ko-pu-re-si",
+       "ku-ri-ko"
+      ]
+     ],
+     [
+      "nomi:tam",
+      "Dravidian",
+      48,
+      30,
+      21.867,
+      0.00961,
+      2.48,
+      [
+       "a-ka-da-pa",
+       "ka-ri-na",
+       "ka-ri-ne",
+       "ka-su-ri",
+       "ku-ke-ri",
+       "ku-ri-ko"
+      ]
+     ],
+     [
+      "NEL:slk",
+      "Indo-European",
+      48,
+      31,
+      23.141,
+      0.0107,
+      2.42,
+      [
+       "a-da-mi-a-ni",
+       "a-ka-da-pa",
+       "ka-da-pa-ni",
+       "ka-re-ri",
+       "ka-ri-na",
+       "ka-ri-ne"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "[ ]-ri": "OVIS",
+    "wa-ri": "OVIS",
+    "zo-si": "VIN"
+   },
+   "mancante": [
+    "ma-si-ri"
+   ],
+   "parentela": [
+    "o-[ ]-ki",
+    "o-za-ki"
+   ],
+   "ruoli": [
+    "a-da-mi-[ ]-ni",
+    "a-da-mi-a-ni",
+    "da-we",
+    "ka-[ ]",
+    "ka-ri",
+    "ka-ze",
+    "o-[ ]-ki",
+    "o-za-ki",
+    "su-[ ]-ko",
+    "su-ri-ko",
+    "ta-je",
+    "ze-ri"
+   ],
+   "tipi_doc": {
+    "altro": 11,
+    "etichetta": 65,
+    "merci": 133,
+    "nomi": 90
+   },
+   "totale": [
+    "[ ]-ra-pe-ri",
+    "to-[ ]-pe-ri",
+    "to-ra-[ ]-ri",
+    "to-ra-pe-[ ]",
+    "to-ra-pe-ri"
+   ],
+   "zA": 1.076,
+   "zN": -0.563
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.08547,
+   "Dravidian": 0.08547,
+   "Indo-European": 0.08547,
+   "Japonic": 0.08547,
+   "Kartvelian": 0.08547,
+   "Koreanic": 0.08547,
+   "Sino-Tibetan": 0.08547,
+   "Turkic": 0.08547,
+   "Uralic": 0.08547,
+   "artificiale": 0.23077
+  },
+  "lingua": {
+   "arb": 0.08547,
+   "artificiale": 0.230769,
+   "azj": 0.02849,
+   "ben": 0.003287,
+   "bul": 0.003287,
+   "ces": 0.003287,
+   "cmn": 0.08547,
+   "dan": 0.003287,
+   "deu": 0.003287,
+   "ekk": 0.02849,
+   "eng": 0.003287,
+   "fin": 0.02849,
+   "fra": 0.003287,
+   "gle": 0.003287,
+   "hin": 0.003287,
+   "hrv": 0.003287,
+   "hun": 0.02849,
+   "hye": 0.003287,
+   "isl": 0.003287,
+   "ita": 0.003287,
+   "jpn": 0.08547,
+   "kat": 0.08547,
+   "kor": 0.08547,
+   "lav": 0.003287,
+   "lit": 0.003287,
+   "nld": 0.003287,
+   "nor": 0.003287,
+   "pol": 0.003287,
+   "por": 0.003287,
+   "ron": 0.003287,
+   "rus": 0.003287,
+   "slk": 0.003287,
+   "slv": 0.003287,
+   "spa": 0.003287,
+   "swe": 0.003287,
+   "tam": 0.08547,
+   "tur": 0.02849,
+   "ukr": 0.003287,
+   "uzn": 0.02849
+  },
+  "significati": [
+   [
+    "wa-ri",
+    "137_sheep",
+    "animali",
+    0.35,
+    "associata a OVIS (p=0.00206), s=3/3"
+   ],
+   [
+    "ne-si",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "sa-pa-ni",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ku-ke-ri",
+    "886_receive",
+    "dare e ricevere",
+    0.0265,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "zo-si",
+    "361_milk",
+    "cibi e bevande",
+    0.0966,
+    "associata a VIN (p=0.00811), s=8/29"
+   ],
+   [
+    "na-ze-ki",
+    "886_receive",
+    "dare e ricevere",
+    0.075,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "za-za",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "a-da-mi-a-ni",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "sa-do",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pe-ze-si",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P006": {
+  "P_art": 0.0769,
+  "classi": [
+   [
+    "no-ze-ro-so",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/3; accanto a ruolo/parentela"
+   ],
+   [
+    "wo-re-mu",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "no-re-ri",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "ja-ko-po-so",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/4; accanto a ruolo/parentela"
+   ],
+   [
+    "to-ta-ra-ru",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 1/2"
+   ],
+   [
+    "ri-de",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "ru",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/4; accanto a ruolo/parentela"
+   ],
+   [
+    "ze-u-ma-ke",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "ta-si",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ju-no-wa-so",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 8/10; accanto a ruolo/parentela"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9367,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 0.25,
+    "N": 1,
+    "V": 1,
+    "tot": 0.25
+   },
+   "V": 0.958,
+   "conflitto": null,
+   "formula": [
+    "pa-ju",
+    "o-u",
+    "ra-ma",
+    "ko-re",
+    "pu-de",
+    "o-ri",
+    "sa"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": "nomi:ekk",
+    "famiglia_candidato": "Uralic",
+    "pass": {
+     "k1": [
+      "nomi:ekk"
+     ],
+     "k2": []
+    },
+    "passati": [
+     "nomi:ekk"
+    ],
+    "top_k1": [
+     [
+      "nomi:ekk",
+      "Uralic",
+      42,
+      6,
+      0.181,
+      2.58e-08,
+      13.7,
+      [
+       "ja-ko-po-so",
+       "pe-ra-na",
+       "ri-u-ra",
+       "si-ra-me-e",
+       "so-me-ru",
+       "wi-sa-na-pu-u"
+      ]
+     ],
+     [
+      "NEL:nor",
+      "Indo-European",
+      42,
+      2,
+      0.285,
+      0.0327,
+      3.23,
+      [
+       "po-ra-ta",
+       "se-re-a"
+      ]
+     ],
+     [
+      "nomi:hye",
+      "Indo-European",
+      42,
+      2,
+      0.315,
+      0.0393,
+      3.02,
+      [
+       "pe-ra-na",
+       "se-i-ra"
+      ]
+     ],
+     [
+      "nomi:swe",
+      "Indo-European",
+      42,
+      2,
+      0.376,
+      0.0539,
+      2.67,
+      [
+       "pe-ra-na",
+       "po-ra-ta"
+      ]
+     ],
+     [
+      "nomi:slv",
+      "Indo-European",
+      42,
+      1,
+      0.068,
+      0.0657,
+      3.58,
+      [
+       "pe-ra-na"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "nomi:ekk",
+      "Uralic",
+      33,
+      12,
+      7.15,
+      0.0309,
+      2.15,
+      [
+       "da-mi-si",
+       "ja-ko-po-so",
+       "ke-ra-ri-a",
+       "mu-do-we-e",
+       "ne-re-we",
+       "pe-ra-na"
+      ]
+     ],
+     [
+      "NEL:eng",
+      "Indo-European",
+      33,
+      6,
+      3.587,
+      0.137,
+      1.39,
+      [
+       "no-de-re",
+       "no-du-ru",
+       "pe-ra-na",
+       "po-ra-ta",
+       "ta-e-na-ra-a",
+       "ta-to-ra"
+      ]
+     ],
+     [
+      "NEL:kal",
+      "Eskimo-Aleut",
+      33,
+      7,
+      4.93,
+      0.208,
+      1.04,
+      [
+       "mu-do-we-e",
+       "ne-re-we",
+       "no-no-wi",
+       "no-wo-wa",
+       "po-ra-ta",
+       "se-se-re-ke"
+      ]
+     ],
+     [
+      "nomi:nor",
+      "Indo-European",
+      33,
+      11,
+      8.721,
+      0.225,
+      0.96,
+      [
+       "e-wo-na-sa-ru",
+       "ne-re-we",
+       "no-de-re",
+       "no-du-ru",
+       "pe-ra-na",
+       "po-ra-ta"
+      ]
+     ],
+     [
+      "NEL:isl",
+      "Indo-European",
+      33,
+      10,
+      7.816,
+      0.228,
+      0.95,
+      [
+       "ke-ra-ri-a",
+       "no-de-re",
+       "no-du-ru",
+       "pe-ra-na",
+       "po-ra-ta",
+       "se-u-ma-ke"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "[ ]-ra-wi-ri": "GRA",
+    "ke": "TELA",
+    "ze-ra-[ ]-ri": "GRA",
+    "ze-ra-wi-[ ]": "GRA",
+    "ze-ra-wi-ri": "GRA"
+   },
+   "mancante": [
+    "ta-e"
+   ],
+   "parentela": [
+    "[ ]-e",
+    "po-[ ]",
+    "po-e"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-e",
+    "ke-ra-ri-a",
+    "o-ja",
+    "po-[ ]",
+    "po-e",
+    "ra",
+    "te",
+    "wo-[ ]-mu",
+    "wo-re-mu",
+    "ze-e-ri"
+   ],
+   "tipi_doc": {
+    "etichetta": 28,
+    "merci": 154,
+    "nomi": 67,
+    "votivo": 11
+   },
+   "totale": [
+    "[ ]-wo",
+    "ko-[ ]",
+    "ko-wo"
+   ],
+   "zA": 0.276,
+   "zN": 1.456
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.07101,
+   "Dravidian": 0.07101,
+   "Indo-European": 0.07101,
+   "Japonic": 0.07101,
+   "Kartvelian": 0.07101,
+   "Koreanic": 0.07101,
+   "Sino-Tibetan": 0.07101,
+   "Turkic": 0.07101,
+   "Uralic": 0.35503,
+   "artificiale": 0.07692
+  },
+  "lingua": {
+   "arb": 0.071006,
+   "artificiale": 0.076923,
+   "azj": 0.023669,
+   "ben": 0.002731,
+   "bul": 0.002731,
+   "ces": 0.002731,
+   "cmn": 0.071006,
+   "dan": 0.002731,
+   "deu": 0.002731,
+   "ekk": 0.253593,
+   "eng": 0.002731,
+   "fin": 0.050719,
+   "fra": 0.002731,
+   "gle": 0.002731,
+   "hin": 0.002731,
+   "hrv": 0.002731,
+   "hun": 0.050719,
+   "hye": 0.002731,
+   "isl": 0.002731,
+   "ita": 0.002731,
+   "jpn": 0.071006,
+   "kat": 0.071006,
+   "kor": 0.071006,
+   "lav": 0.002731,
+   "lit": 0.002731,
+   "nld": 0.002731,
+   "nor": 0.002731,
+   "pol": 0.002731,
+   "por": 0.002731,
+   "ron": 0.002731,
+   "rus": 0.002731,
+   "slk": 0.002731,
+   "slv": 0.002731,
+   "spa": 0.002731,
+   "swe": 0.002731,
+   "tam": 0.071006,
+   "tur": 0.023669,
+   "ukr": 0.002731,
+   "uzn": 0.023669
+  },
+  "significati": [
+   [
+    "wo-ni-me-a",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ru-wo",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "re-ta-a",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "na",
+    "886_receive",
+    "dare e ricevere",
+    0.0643,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "o-ri",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ],
+   [
+    "se-me",
+    "886_receive",
+    "dare e ricevere",
+    0.0435,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "ta-e-na-ra-a",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "e-wo",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "o-u",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ],
+   [
+    "no-ni",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P007": {
+  "P_art": 0.2,
+  "classi": [
+   [
+    "sa-u-to",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 1/2"
+   ],
+   [
+    "ko-ki-o",
+    "persona",
+    {
+     "comune": 0.3478,
+     "luogo": 0.1304,
+     "persona": 0.5217
+    },
+    "prima posizione 4/8; accanto a ruolo/parentela; etichette/prima senza numero; comune sicura"
+   ],
+   [
+    "na-u-pi",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "po",
+    "comune",
+    {
+     "comune": 0.7273,
+     "luogo": 0.0909,
+     "persona": 0.1818
+    },
+    "comune sicura"
+   ],
+   [
+    "i-ta-ka-ra",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "jo-ko-ri-ka",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "na-ka-to",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "o-na-na",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 2/4; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "mu-ra-to",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "ko-jo-ru",
+    "comune",
+    {
+     "comune": 0.7273,
+     "luogo": 0.0909,
+     "persona": 0.1818
+    },
+    "comune sicura"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9647,
+   "LR": {
+    "A": 1,
+    "C": 2,
+    "I": 0.25,
+    "N": 1.5,
+    "V": 1,
+    "tot": 0.75
+   },
+   "V": 0.9014,
+   "conflitto": null,
+   "formula": [
+    "ta-pa",
+    "ka-i",
+    "ki-ma",
+    "po",
+    "ro-mi",
+    "o-do-ru",
+    "pi-ta"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": "nomi:jpn",
+    "famiglia_candidato": "Japonic",
+    "pass": {
+     "k1": [],
+     "k2": [
+      "nomi:jpn"
+     ]
+    },
+    "passati": [
+     "nomi:jpn"
+    ],
+    "top_k1": [
+     [
+      "nomi:jpn",
+      "Japonic",
+      76,
+      11,
+      5.43,
+      0.0181,
+      2.5,
+      [
+       "o-ka-da",
+       "o-ka-mo-to",
+       "ja-ma-da",
+       "ja-ma-mo-to",
+       "ka-ri-ja",
+       "ma-a-ja"
+      ]
+     ],
+     [
+      "NEL:kat",
+      "Kartvelian",
+      76,
+      2,
+      0.684,
+      0.149,
+      1.6,
+      [
+       "sa-ka-ni",
+       "se-ka-wa"
+      ]
+     ],
+     [
+      "NEL:jpn",
+      "Japonic",
+      76,
+      4,
+      2.174,
+      0.172,
+      1.26,
+      [
+       "o-do-ru",
+       "o-na-na",
+       "o-to-ko",
+       "na-o-su"
+      ]
+     ],
+     [
+      "NEL:evn",
+      "Tungusic",
+      76,
+      2,
+      0.755,
+      0.175,
+      1.44,
+      [
+       "o-na-na",
+       "sa-ka-ni"
+      ]
+     ],
+     [
+      "NEL:ukr",
+      "Indo-European",
+      76,
+      1,
+      0.21,
+      0.19,
+      1.73,
+      [
+       "se-ka-wa"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "nomi:jpn",
+      "Japonic",
+      49,
+      39,
+      21.939,
+      2.73e-08,
+      5.35,
+      [
+       "a-su-pe-si",
+       "i-ta-ka-ra",
+       "o-ka-mo-to",
+       "o-ki-no-ja",
+       "u-su-ka-wa",
+       "do-pi-si"
+      ]
+     ],
+     [
+      "NEL:bul",
+      "Indo-European",
+      49,
+      16,
+      11.325,
+      0.0698,
+      1.68,
+      [
+       "a-su-pe-si",
+       "i-ta-ka-ra",
+       "o-ki-no-ja",
+       "u-su-ka-wa",
+       "do-pi-si",
+       "ka-ri-ja"
+      ]
+     ],
+     [
+      "NEL:pol",
+      "Indo-European",
+      49,
+      15,
+      11.062,
+      0.109,
+      1.42,
+      [
+       "a-su-pe-si",
+       "u-su-ka-wa",
+       "do-pi-si",
+       "ka-ri-ja",
+       "mi-ri-ko",
+       "mu-ti-ri"
+      ]
+     ],
+     [
+      "NEL:rus",
+      "Indo-European",
+      49,
+      14,
+      10.611,
+      0.146,
+      1.24,
+      [
+       "a-su-pe-si",
+       "i-ta-ka-ra",
+       "mi-ri-ko",
+       "mu-ka-ko",
+       "mu-ra-to",
+       "mu-ti-ri"
+      ]
+     ],
+     [
+      "NEL:cmn",
+      "Sino-Tibetan",
+      49,
+      4,
+      2.144,
+      0.163,
+      1.32,
+      [
+       "o-ki-no-ja",
+       "ja-na-su",
+       "ka-ri-ja",
+       "su-si-su"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "[ ]-si-su": "OVIS",
+    "ka-[ ]": "VIN",
+    "si-[ ]": "GRA",
+    "su-si-su": "OVIS"
+   },
+   "mancante": [
+    "ko-jo-ru"
+   ],
+   "parentela": [
+    "[ ]-ri-ko",
+    "mi-ri-ko"
+   ],
+   "ruoli": [
+    "[ ]-do",
+    "[ ]-mo-da-su",
+    "[ ]-ri-ko",
+    "ko-do",
+    "ko-ki-o",
+    "mi-ri-ko",
+    "o-na-[ ]",
+    "o-to-ko",
+    "re-u",
+    "si-pa-ra",
+    "to-[ ]-da-su",
+    "to-mo-da-[ ]",
+    "to-mo-da-su"
+   ],
+   "tipi_doc": {
+    "etichetta": 59,
+    "merci": 92,
+    "nomi": 109,
+    "votivo": 24
+   },
+   "totale": [
+    "[ ]-pi",
+    "se-[ ]",
+    "se-pi"
+   ],
+   "zA": -2.415,
+   "zN": 0.907
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.06154,
+   "Dravidian": 0.06154,
+   "Indo-European": 0.06154,
+   "Japonic": 0.30769,
+   "Kartvelian": 0.06154,
+   "Koreanic": 0.06154,
+   "Sino-Tibetan": 0.06154,
+   "Turkic": 0.06154,
+   "Uralic": 0.06154,
+   "artificiale": 0.2
+  },
+  "lingua": {
+   "arb": 0.061538,
+   "artificiale": 0.2,
+   "azj": 0.020513,
+   "ben": 0.002367,
+   "bul": 0.002367,
+   "ces": 0.002367,
+   "cmn": 0.061538,
+   "dan": 0.002367,
+   "deu": 0.002367,
+   "ekk": 0.020513,
+   "eng": 0.002367,
+   "fin": 0.020513,
+   "fra": 0.002367,
+   "gle": 0.002367,
+   "hin": 0.002367,
+   "hrv": 0.002367,
+   "hun": 0.020513,
+   "hye": 0.002367,
+   "isl": 0.002367,
+   "ita": 0.002367,
+   "jpn": 0.307692,
+   "kat": 0.061538,
+   "kor": 0.061538,
+   "lav": 0.002367,
+   "lit": 0.002367,
+   "nld": 0.002367,
+   "nor": 0.002367,
+   "pol": 0.002367,
+   "por": 0.002367,
+   "ron": 0.002367,
+   "rus": 0.002367,
+   "slk": 0.002367,
+   "slv": 0.002367,
+   "spa": 0.002367,
+   "swe": 0.002367,
+   "tam": 0.061538,
+   "tur": 0.020513,
+   "ukr": 0.002367,
+   "uzn": 0.020513
+  },
+  "significati": [
+   [
+    "ki-ma",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ka-ne",
+    "886_receive",
+    "dare e ricevere",
+    0.0417,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "o-do-ru",
+    "898_give",
+    "dare e ricevere",
+    0.1364,
+    "formula, posizione di verbo"
+   ],
+   [
+    "do-pi-si",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ma-si",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "o-to-ko",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "a-ki-zo",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pi-ke-ze",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ta-pa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "su-si-su",
+    "137_sheep",
+    "animali",
+    0.2625,
+    "associata a OVIS (p=0.00781), s=3/4"
+   ]
+  ]
+ },
+ "P008": {
+  "P_art": 0.5,
+  "classi": [
+   [
+    "za-ra-ka",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "sa-tu-na-do",
+    "comune",
+    {
+     "comune": 0.7273,
+     "luogo": 0.0909,
+     "persona": 0.1818
+    },
+    "comune sicura"
+   ],
+   [
+    "ka-ra-su-u",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "su-wa",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "ja-pa",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "e-re",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/4; accanto a ruolo/parentela"
+   ],
+   [
+    "zo-pa",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/3; accanto a ruolo/parentela"
+   ],
+   [
+    "se-jo",
+    "comune",
+    {
+     "comune": 0.4444,
+     "luogo": 0.1111,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; posizione fissa"
+   ],
+   [
+    "ja-ru",
+    "comune",
+    {
+     "comune": 0.7273,
+     "luogo": 0.0909,
+     "persona": 0.1818
+    },
+    "comune sicura"
+   ],
+   [
+    "e-mo",
+    "persona",
+    {
+     "comune": 0.381,
+     "luogo": 0.0476,
+     "persona": 0.5714
+    },
+    "prima posizione 25/45; accanto a ruolo/parentela; comune sicura"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9325,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 2,
+    "tot": 3.0
+   },
+   "V": 1.0271,
+   "conflitto": null,
+   "formula": [
+    "mu",
+    "mu",
+    "ja-pa",
+    "ka-ju",
+    "sa-tu-na-do",
+    "ka-pu",
+    "ja-ru"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "nomi:azj",
+      "Turkic",
+      27,
+      3,
+      0.266,
+      0.00227,
+      5.33,
+      [
+       "da-ka-sa",
+       "ka-da-pa",
+       "me-e-re"
+      ]
+     ],
+     [
+      "CDLI:accadico",
+      "Afro-Asiatic",
+      27,
+      7,
+      2.318,
+      0.00627,
+      3.23,
+      [
+       "e-ti-ru",
+       "i-ra-ka",
+       "da-ka-sa",
+       "ka-ra-su-u",
+       "me-e-re",
+       "sa-ra-ka"
+      ]
+     ],
+     [
+      "nomi sum:DN",
+      "Sumerian",
+      27,
+      2,
+      0.146,
+      0.00932,
+      4.87,
+      [
+       "ka-da-pa",
+       "sa-ra-ka"
+      ]
+     ],
+     [
+      "NEL:evn",
+      "Tungusic",
+      27,
+      1,
+      0.012,
+      0.012,
+      9.0,
+      [
+       "da-ka-sa"
+      ]
+     ],
+     [
+      "sanscrito",
+      "Indo-European",
+      27,
+      6,
+      2.362,
+      0.0257,
+      2.5,
+      [
+       "a-mo-sa",
+       "a-ro-da",
+       "i-ra-ka",
+       "da-ka-sa",
+       "ka-da-pa",
+       "sa-ra-ka"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:deu",
+      "Indo-European",
+      10,
+      7,
+      2.412,
+      0.0022,
+      3.45,
+      [
+       "a-so-ka-pu",
+       "da-ka-sa",
+       "ka-da-pa",
+       "ka-ra-su-u",
+       "ne-ro-do",
+       "sa-ra-ka"
+      ]
+     ],
+     [
+      "nomi:jpn",
+      "Japonic",
+      10,
+      9,
+      4.626,
+      0.00337,
+      2.89,
+      [
+       "a-so-ka-pu",
+       "da-ka-sa",
+       "ka-da-pa",
+       "ka-ra-su-u",
+       "ne-ro-do",
+       "sa-ra-ka"
+      ]
+     ],
+     [
+      "NEL:kal",
+      "Eskimo-Aleut",
+      10,
+      8,
+      3.593,
+      0.00462,
+      2.96,
+      [
+       "a-so-ka-pu",
+       "da-ka-sa",
+       "ka-da-pa",
+       "ka-ra-su-u",
+       "ne-ro-do",
+       "se-so-ro"
+      ]
+     ],
+     [
+      "NEL:kat",
+      "Kartvelian",
+      10,
+      8,
+      3.639,
+      0.00476,
+      2.94,
+      [
+       "a-so-ka-pu",
+       "da-ka-sa",
+       "ka-da-pa",
+       "ka-ra-su-u",
+       "sa-ra-ka",
+       "se-so-ro"
+      ]
+     ],
+     [
+      "NEL:dar",
+      "Nakh-Daghestanian",
+      10,
+      7,
+      3.061,
+      0.0101,
+      2.75,
+      [
+       "da-ka-sa",
+       "ka-da-pa",
+       "ka-ra-su-u",
+       "sa-ra-ka",
+       "se-so-ro",
+       "so-ma-se"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "ta-[ ]": "GRA",
+    "ta-u": "GRA"
+   },
+   "mancante": [
+    "me-sa"
+   ],
+   "parentela": [
+    "[ ]-u",
+    "i-[ ]",
+    "i-u"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-u",
+    "e-mo",
+    "e-zo",
+    "i-[ ]",
+    "i-da",
+    "i-u",
+    "o",
+    "se",
+    "we"
+   ],
+   "tipi_doc": {
+    "etichetta": 34,
+    "merci": 136,
+    "nomi": 66,
+    "votivo": 17
+   },
+   "totale": [
+    "[ ]-se",
+    "e-se"
+   ],
+   "zA": 0.918,
+   "zN": 0.59
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.05556,
+   "Dravidian": 0.05556,
+   "Indo-European": 0.05556,
+   "Japonic": 0.05556,
+   "Kartvelian": 0.05556,
+   "Koreanic": 0.05556,
+   "Sino-Tibetan": 0.05556,
+   "Turkic": 0.05556,
+   "Uralic": 0.05556,
+   "artificiale": 0.5
+  },
+  "lingua": {
+   "arb": 0.055556,
+   "artificiale": 0.5,
+   "azj": 0.018519,
+   "ben": 0.002137,
+   "bul": 0.002137,
+   "ces": 0.002137,
+   "cmn": 0.055556,
+   "dan": 0.002137,
+   "deu": 0.002137,
+   "ekk": 0.018519,
+   "eng": 0.002137,
+   "fin": 0.018519,
+   "fra": 0.002137,
+   "gle": 0.002137,
+   "hin": 0.002137,
+   "hrv": 0.002137,
+   "hun": 0.018519,
+   "hye": 0.002137,
+   "isl": 0.002137,
+   "ita": 0.002137,
+   "jpn": 0.055556,
+   "kat": 0.055556,
+   "kor": 0.055556,
+   "lav": 0.002137,
+   "lit": 0.002137,
+   "nld": 0.002137,
+   "nor": 0.002137,
+   "pol": 0.002137,
+   "por": 0.002137,
+   "ron": 0.002137,
+   "rus": 0.002137,
+   "slk": 0.002137,
+   "slv": 0.002137,
+   "spa": 0.002137,
+   "swe": 0.002137,
+   "tam": 0.055556,
+   "tur": 0.018519,
+   "ukr": 0.002137,
+   "uzn": 0.018519
+  },
+  "significati": [
+   [
+    "i-da",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "su-u",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ka-pa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ka-ju",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "se-zo-ro",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "za",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pa-ra",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "so-wo",
+    "886_receive",
+    "dare e ricevere",
+    0.03,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "e-se",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=71/71"
+   ],
+   [
+    "i",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P009": {
+  "P_art": 0.2308,
+  "classi": [
+   [
+    "no-e",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "su-ka",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 2/3; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ze-ta-ta",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ra-na",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ],
+   [
+    "ka-pe-a",
+    "comune",
+    {
+     "comune": 0.7273,
+     "luogo": 0.0909,
+     "persona": 0.1818
+    },
+    "comune sicura"
+   ],
+   [
+    "ne-me-me",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "da-re-e-ra-ne-ze",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "e-ra",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "re-ro-no-mo",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "na-a-e-ro",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/2; accanto a ruolo/parentela"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.936,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 0.6,
+    "tot": 0.8999999999999999
+   },
+   "V": 0.8356,
+   "conflitto": null,
+   "formula": [
+    "o-a",
+    "mo-ma",
+    "su-sa",
+    "ka-pe-a",
+    "re-o"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "NEL:slv",
+      "Indo-European",
+      54,
+      2,
+      0.27,
+      0.0298,
+      3.35,
+      [
+       "sa-ra-na",
+       "so-ra-sa"
+      ]
+     ],
+     [
+      "nomi:fra",
+      "Indo-European",
+      54,
+      4,
+      1.348,
+      0.0444,
+      2.33,
+      [
+       "a-de-re-se",
+       "e-ta-ra",
+       "sa-ka-ra",
+       "sa-ra-na"
+      ]
+     ],
+     [
+      "NEL:lav",
+      "Indo-European",
+      54,
+      2,
+      0.355,
+      0.0491,
+      2.78,
+      [
+       "a-sa-ra",
+       "a-ta-ta"
+      ]
+     ],
+     [
+      "NEL:por",
+      "Indo-European",
+      54,
+      2,
+      0.395,
+      0.0592,
+      2.57,
+      [
+       "e-ta-ra",
+       "ka-ka-na"
+      ]
+     ],
+     [
+      "NEL:ces",
+      "Indo-European",
+      54,
+      2,
+      0.401,
+      0.0607,
+      2.54,
+      [
+       "ka-ka-na",
+       "re-sa-ka"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "nomi akk:DN",
+      "Afro-Asiatic",
+      40,
+      24,
+      18.298,
+      0.0291,
+      2.05,
+      [
+       "a-a-da-o-ra-ra",
+       "a-de-re-se",
+       "a-de-te-ke-e",
+       "a-sa-na-no",
+       "a-se-pe-no",
+       "o-ko-do-no"
+      ]
+     ],
+     [
+      "nomi:lav",
+      "Indo-European",
+      40,
+      10,
+      5.884,
+      0.0533,
+      1.9,
+      [
+       "a-a-da-o-ra-ra",
+       "a-de-re-se",
+       "a-de-te-ke-e",
+       "da-no-no",
+       "ke-so-no",
+       "ko-re-re-o"
+      ]
+     ],
+     [
+      "nomi:tam",
+      "Dravidian",
+      40,
+      18,
+      13.146,
+      0.055,
+      1.79,
+      [
+       "a-de-re-se",
+       "a-de-te-ke-e",
+       "a-se-pe-no",
+       "da-no-no",
+       "ka-ka-na",
+       "ma-po-e-da"
+      ]
+     ],
+     [
+      "nomi:fra",
+      "Indo-European",
+      40,
+      29,
+      25.289,
+      0.064,
+      1.7,
+      [
+       "a-a-da-o-ra-ra",
+       "a-de-re-se",
+       "a-de-te-ke-e",
+       "a-sa-na-no",
+       "a-se-pe-no",
+       "o-ko-do-no"
+      ]
+     ],
+     [
+      "nomi:rus",
+      "Indo-European",
+      40,
+      25,
+      20.818,
+      0.0802,
+      1.57,
+      [
+       "a-de-re-se",
+       "a-de-te-ke-e",
+       "o-ko-do-no",
+       "da-no-no",
+       "da-so-do",
+       "ka-ka-na"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "a-na-a": "GRA",
+    "o-ze": "OLE",
+    "ra-e-ne": "TELA"
+   },
+   "mancante": [
+    "da-a-e"
+   ],
+   "parentela": [
+    "[ ]-za-da",
+    "ra-za-da"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-za-da",
+    "a-no",
+    "a-po-po-e",
+    "da",
+    "da-de",
+    "da-no",
+    "e-ta",
+    "ma",
+    "o-[ ]",
+    "o-a",
+    "ra-[ ]",
+    "ra-[ ]-da",
+    "ra-za-da",
+    "ra-ze",
+    "so-ra-sa"
+   ],
+   "tipi_doc": {
+    "etichetta": 29,
+    "merci": 130,
+    "nomi": 89,
+    "votivo": 15
+   },
+   "totale": [
+    "[ ]-za-ra",
+    "a-[ ]-ra",
+    "a-za-[ ]",
+    "a-za-ra"
+   ],
+   "zA": 0.574,
+   "zN": 0.629
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.08547,
+   "Dravidian": 0.08547,
+   "Indo-European": 0.08547,
+   "Japonic": 0.08547,
+   "Kartvelian": 0.08547,
+   "Koreanic": 0.08547,
+   "Sino-Tibetan": 0.08547,
+   "Turkic": 0.08547,
+   "Uralic": 0.08547,
+   "artificiale": 0.23077
+  },
+  "lingua": {
+   "arb": 0.08547,
+   "artificiale": 0.230769,
+   "azj": 0.02849,
+   "ben": 0.003287,
+   "bul": 0.003287,
+   "ces": 0.003287,
+   "cmn": 0.08547,
+   "dan": 0.003287,
+   "deu": 0.003287,
+   "ekk": 0.02849,
+   "eng": 0.003287,
+   "fin": 0.02849,
+   "fra": 0.003287,
+   "gle": 0.003287,
+   "hin": 0.003287,
+   "hrv": 0.003287,
+   "hun": 0.02849,
+   "hye": 0.003287,
+   "isl": 0.003287,
+   "ita": 0.003287,
+   "jpn": 0.08547,
+   "kat": 0.08547,
+   "kor": 0.08547,
+   "lav": 0.003287,
+   "lit": 0.003287,
+   "nld": 0.003287,
+   "nor": 0.003287,
+   "pol": 0.003287,
+   "por": 0.003287,
+   "ron": 0.003287,
+   "rus": 0.003287,
+   "slk": 0.003287,
+   "slv": 0.003287,
+   "spa": 0.003287,
+   "swe": 0.003287,
+   "tam": 0.08547,
+   "tur": 0.02849,
+   "ukr": 0.003287,
+   "uzn": 0.02849
+  },
+  "significati": [
+   [
+    "o-ze",
+    "357_oil",
+    "cibi e bevande",
+    0.35,
+    "associata a OLE (p=0.00081), s=3/3"
+   ],
+   [
+    "e-ne",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "se",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (1/2)"
+   ],
+   [
+    "e-ta-ra",
+    "886_receive",
+    "dare e ricevere",
+    0.0288,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "da-a-e",
+    "263_gap",
+    "mancante",
+    0.5,
+    "mancante"
+   ],
+   [
+    "so-ra-sa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "ra-e-ne",
+    "365_cloth",
+    "tessuti",
+    0.1909,
+    "associata a TELA (p=9.47e-05), s=6/11"
+   ],
+   [
+    "a-za-ra",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=62/62"
+   ],
+   [
+    "ra-za-da",
+    "204_son",
+    "parentela",
+    0.2206,
+    "N X N"
+   ],
+   [
+    "ka-ka-na",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P010": {
+  "P_art": 0.0769,
+  "classi": [
+   [
+    "ta-u",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ra-i-ra",
+    "persona",
+    {
+     "comune": 0.1818,
+     "luogo": 0.2727,
+     "persona": 0.5455
+    },
+    "prima posizione 3/5; etichette/prima senza numero"
+   ],
+   [
+    "ka-ma-ra",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 2/4"
+   ],
+   [
+    "zo-e",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 10/15; accanto a ruolo/parentela"
+   ],
+   [
+    "o-da",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/4; accanto a ruolo/parentela"
+   ],
+   [
+    "i-na",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "pi-ra",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 4/5; accanto a ruolo/parentela"
+   ],
+   [
+    "na-ra-ja",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "pa-ka-a",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "na-da",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9038,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 0.25,
+    "N": 1.5,
+    "V": 0.6,
+    "tot": 0.25
+   },
+   "V": 0.7129,
+   "conflitto": null,
+   "formula": [
+    "da-a",
+    "pi-da-a",
+    "za-ra-wa",
+    "ra-u",
+    "mi-sa-ma",
+    "i-na"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": "nomi:arb",
+    "famiglia_candidato": "Afro-Asiatic",
+    "pass": {
+     "k1": [
+      "nomi:arb"
+     ],
+     "k2": []
+    },
+    "passati": [
+     "nomi:arb"
+    ],
+    "top_k1": [
+     [
+      "nomi:arb",
+      "Afro-Asiatic",
+      42,
+      23,
+      3.573,
+      4.85e-15,
+      10.84,
+      [
+       "a-i-sa",
+       "a-ra-ma",
+       "a-sa-ra",
+       "e-i-sa",
+       "e-ri-e",
+       "i-pa-ra-i"
+      ]
+     ],
+     [
+      "nomi:swe",
+      "Indo-European",
+      42,
+      10,
+      2.3,
+      6.02e-05,
+      5.25,
+      [
+       "a-i-sa",
+       "a-ra-ma",
+       "e-ri-e",
+       "i-pa-ra-i",
+       "u-se-i",
+       "ke-o-ke"
+      ]
+     ],
+     [
+      "nomi:eng",
+      "Indo-European",
+      42,
+      7,
+      1.632,
+      0.00102,
+      4.3,
+      [
+       "a-ra-ma",
+       "e-i-sa",
+       "e-ri-e",
+       "ke-o-ke",
+       "ma-ri-a",
+       "mo-a-ma"
+      ]
+     ],
+     [
+      "NEL:arb",
+      "Afro-Asiatic",
+      42,
+      9,
+      3.566,
+      0.00714,
+      3.04,
+      [
+       "a-ra-ma",
+       "a-sa-ra",
+       "a-wa-ra",
+       "ka-ma-ra",
+       "mi-sa-ma",
+       "pi-da-a"
+      ]
+     ],
+     [
+      "nomi:nld",
+      "Indo-European",
+      42,
+      4,
+      0.786,
+      0.00764,
+      3.67,
+      [
+       "a-sa-ra",
+       "i-pa-ra-i",
+       "ma-ri-a",
+       "mo-a-me"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "nomi:arb",
+      "Afro-Asiatic",
+      19,
+      14,
+      6.678,
+      0.000194,
+      3.75,
+      [
+       "a-pa-da-ra-ra-ma",
+       "a-pa-da-ra-si",
+       "ja-se-me-ne",
+       "ka-ma-ra",
+       "ki-ro-ro",
+       "ma-ri-wi"
+      ]
+     ],
+     [
+      "nomi:por",
+      "Indo-European",
+      19,
+      14,
+      9.203,
+      0.012,
+      2.42,
+      [
+       "a-pa-da-ra-si",
+       "ka-ma-ra",
+       "ki-ro-ro",
+       "ma-ri-wi",
+       "me-ra-sa",
+       "mi-sa-ma"
+      ]
+     ],
+     [
+      "nomi:ron",
+      "Indo-European",
+      19,
+      15,
+      10.661,
+      0.0235,
+      2.16,
+      [
+       "a-pa-da-ra-si",
+       "ja-se-me-ne",
+       "ka-ma-ra",
+       "ki-ro-ro",
+       "ma-ri-wi",
+       "me-ra-sa"
+      ]
+     ],
+     [
+      "nomi:ces",
+      "Indo-European",
+      19,
+      11,
+      7.196,
+      0.0513,
+      1.89,
+      [
+       "a-pa-da-ra-ra-ma",
+       "a-pa-da-ra-si",
+       "ka-ma-ra",
+       "ki-ro-ro",
+       "ma-ri-wi",
+       "me-ra-sa"
+      ]
+     ],
+     [
+      "nomi:eng",
+      "Indo-European",
+      19,
+      14,
+      10.91,
+      0.0858,
+      1.6,
+      [
+       "a-pa-da-ka-pu",
+       "a-pa-da-ra-si",
+       "ka-ma-ra",
+       "ki-ro-ro",
+       "me-ra-sa",
+       "pa-da-ma"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "ki": "VAS"
+   },
+   "mancante": [
+    "ma-pa"
+   ],
+   "parentela": [
+    "[ ]",
+    "i"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-du",
+    "a-[ ]",
+    "a-du",
+    "a-ma",
+    "a-ta",
+    "de-e",
+    "i",
+    "na-da",
+    "pa-da",
+    "ra-i",
+    "sa-di"
+   ],
+   "tipi_doc": {
+    "etichetta": 68,
+    "merci": 146,
+    "nomi": 90,
+    "votivo": 18
+   },
+   "totale": [
+    "[ ]-ku",
+    "a-[ ]",
+    "a-ku"
+   ],
+   "zA": 0.259,
+   "zN": -1.244
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.35503,
+   "Dravidian": 0.07101,
+   "Indo-European": 0.07101,
+   "Japonic": 0.07101,
+   "Kartvelian": 0.07101,
+   "Koreanic": 0.07101,
+   "Sino-Tibetan": 0.07101,
+   "Turkic": 0.07101,
+   "Uralic": 0.07101,
+   "artificiale": 0.07692
+  },
+  "lingua": {
+   "arb": 0.35503,
+   "artificiale": 0.076923,
+   "azj": 0.023669,
+   "ben": 0.002731,
+   "bul": 0.002731,
+   "ces": 0.002731,
+   "cmn": 0.071006,
+   "dan": 0.002731,
+   "deu": 0.002731,
+   "ekk": 0.023669,
+   "eng": 0.002731,
+   "fin": 0.023669,
+   "fra": 0.002731,
+   "gle": 0.002731,
+   "hin": 0.002731,
+   "hrv": 0.002731,
+   "hun": 0.023669,
+   "hye": 0.002731,
+   "isl": 0.002731,
+   "ita": 0.002731,
+   "jpn": 0.071006,
+   "kat": 0.071006,
+   "kor": 0.071006,
+   "lav": 0.002731,
+   "lit": 0.002731,
+   "nld": 0.002731,
+   "nor": 0.002731,
+   "pol": 0.002731,
+   "por": 0.002731,
+   "ron": 0.002731,
+   "rus": 0.002731,
+   "slk": 0.002731,
+   "slv": 0.002731,
+   "spa": 0.002731,
+   "swe": 0.002731,
+   "tam": 0.071006,
+   "tur": 0.023669,
+   "ukr": 0.002731,
+   "uzn": 0.023669
+  },
+  "significati": [
+   [
+    "ku-ki",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (2/2)"
+   ],
+   [
+    "ri-sa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "a-wa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ta-a",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "sa-ri-a",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "mi",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ma-pa",
+    "263_gap",
+    "mancante",
+    0.5,
+    "mancante"
+   ],
+   [
+    "mi-sa-ma",
+    "898_give",
+    "dare e ricevere",
+    0.1393,
+    "formula, posizione di verbo"
+   ],
+   [
+    "a-ku",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=78/78"
+   ],
+   [
+    "ra-i",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ]
+  ]
+ },
+ "P011": {
+  "P_art": 0.5,
+  "classi": [
+   [
+    "pa-za-u",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "ne-ri",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "we-jo-e",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "pa-i-ne",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "i-na",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "wa-e-ne",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "pa-e-da",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 4/5; accanto a ruolo/parentela"
+   ],
+   [
+    "su-da",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "za-a-pu",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "wi-za",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.861,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 2,
+    "tot": 3.0
+   },
+   "V": 1.033,
+   "conflitto": null,
+   "formula": [
+    "e-ri",
+    "ri",
+    "a-u",
+    "pa"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "nomi:deu",
+      "Indo-European",
+      18,
+      3,
+      0.84,
+      0.0484,
+      2.42,
+      [
+       "pa-i-ne",
+       "pa-sa-u",
+       "sa-a-pu"
+      ]
+     ],
+     [
+      "nomi:ita",
+      "Indo-European",
+      18,
+      2,
+      0.396,
+      0.0584,
+      2.58,
+      [
+       "pi-e-ra",
+       "pu-se-i"
+      ]
+     ],
+     [
+      "NEL:cmn",
+      "Sino-Tibetan",
+      18,
+      2,
+      0.398,
+      0.059,
+      2.57,
+      [
+       "i-ma-u",
+       "pa-sa-u"
+      ]
+     ],
+     [
+      "NEL:ekk",
+      "Uralic",
+      18,
+      1,
+      0.104,
+      0.0993,
+      2.78,
+      [
+       "wa-e-ne"
+      ]
+     ],
+     [
+      "NEL:bua",
+      "Mongolic-Khitan",
+      18,
+      1,
+      0.109,
+      0.104,
+      2.71,
+      [
+       "u-da-a"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:nld",
+      "Indo-European",
+      1,
+      1,
+      0.123,
+      0.123,
+      2.67,
+      [
+       "nu-a-pa-i-wa"
+      ]
+     ],
+     [
+      "nomi:fra",
+      "Indo-European",
+      1,
+      1,
+      0.565,
+      0.565,
+      0.88,
+      [
+       "nu-a-pa-i-wa"
+      ]
+     ],
+     [
+      "sanscrito",
+      "Indo-European",
+      1,
+      1,
+      0.973,
+      0.973,
+      0.17,
+      [
+       "nu-a-pa-i-wa"
+      ]
+     ],
+     [
+      "CDLI:accadico",
+      "Afro-Asiatic",
+      1,
+      0,
+      0.837,
+      1.0,
+      -2.27,
+      []
+     ],
+     [
+      "CDLI:sumerico",
+      "Sumerian",
+      1,
+      0,
+      0.764,
+      1.0,
+      -1.8,
+      []
+     ]
+    ]
+   },
+   "logo": {
+    "pa-za-[ ]": "VAS",
+    "pa-za-u": "VAS",
+    "pe-pe": "BOS"
+   },
+   "mancante": [
+    "a-pu"
+   ],
+   "parentela": [
+    "pa-pu"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-pi",
+    "i",
+    "ni",
+    "pa-a",
+    "pa-pu",
+    "pe-pe",
+    "pi",
+    "ri",
+    "ru-ru",
+    "wa",
+    "wa-pi"
+   ],
+   "tipi_doc": {
+    "etichetta": 106,
+    "merci": 82,
+    "nomi": 142,
+    "votivo": 16
+   },
+   "totale": [
+    "[ ]-nu",
+    "pa-nu"
+   ],
+   "zA": 1.066,
+   "zN": -1.038
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.05556,
+   "Dravidian": 0.05556,
+   "Indo-European": 0.05556,
+   "Japonic": 0.05556,
+   "Kartvelian": 0.05556,
+   "Koreanic": 0.05556,
+   "Sino-Tibetan": 0.05556,
+   "Turkic": 0.05556,
+   "Uralic": 0.05556,
+   "artificiale": 0.5
+  },
+  "lingua": {
+   "arb": 0.055556,
+   "artificiale": 0.5,
+   "azj": 0.018519,
+   "ben": 0.002137,
+   "bul": 0.002137,
+   "ces": 0.002137,
+   "cmn": 0.055556,
+   "dan": 0.002137,
+   "deu": 0.002137,
+   "ekk": 0.018519,
+   "eng": 0.002137,
+   "fin": 0.018519,
+   "fra": 0.002137,
+   "gle": 0.002137,
+   "hin": 0.002137,
+   "hrv": 0.002137,
+   "hun": 0.018519,
+   "hye": 0.002137,
+   "isl": 0.002137,
+   "ita": 0.002137,
+   "jpn": 0.055556,
+   "kat": 0.055556,
+   "kor": 0.055556,
+   "lav": 0.002137,
+   "lit": 0.002137,
+   "nld": 0.002137,
+   "nor": 0.002137,
+   "pol": 0.002137,
+   "por": 0.002137,
+   "ron": 0.002137,
+   "rus": 0.002137,
+   "slk": 0.002137,
+   "slv": 0.002137,
+   "spa": 0.002137,
+   "swe": 0.002137,
+   "tam": 0.055556,
+   "tur": 0.018519,
+   "ukr": 0.002137,
+   "uzn": 0.018519
+  },
+  "significati": [
+   [
+    "pa-nu",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=70/70"
+   ],
+   [
+    "wa-pu",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "du",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (2/3)"
+   ],
+   [
+    "wi-mu",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pe-pi",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "e-ri",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "si-i",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (2/2)"
+   ],
+   [
+    "a-pu",
+    "263_gap",
+    "mancante",
+    0.5,
+    "mancante"
+   ],
+   [
+    "pe-e-wa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "a-u",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ]
+  ]
+ },
+ "P012": {
+  "P_art": 0.2308,
+  "classi": [
+   [
+    "sa-mu",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 2/2"
+   ],
+   [
+    "se-a",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "a-i-ru-o",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 5/7; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "a-ti-sa-ze",
+    "persona",
+    {
+     "comune": 0.381,
+     "luogo": 0.0476,
+     "persona": 0.5714
+    },
+    "prima posizione 10/19; accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "i-i",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/3; accanto a ruolo/parentela"
+   ],
+   [
+    "a-u",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/5; accanto a ruolo/parentela"
+   ],
+   [
+    "wi-mi-i",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 4/6; accanto a ruolo/parentela"
+   ],
+   [
+    "se-i-mi",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 5/6; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "a-u-ro",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "ma-u",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.8229,
+   "LR": {
+    "A": 1,
+    "C": 0.6,
+    "I": 1,
+    "N": 1.5,
+    "V": 1,
+    "tot": 0.8999999999999999
+   },
+   "V": 0.9387,
+   "conflitto": null,
+   "formula": [
+    "ko-i",
+    "u",
+    "i",
+    "ju"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "NEL:kaz",
+      "Turkic",
+      13,
+      1,
+      0.076,
+      0.0737,
+      3.36,
+      [
+       "o-se-da"
+      ]
+     ],
+     [
+      "nomi:swe",
+      "Indo-European",
+      13,
+      1,
+      0.135,
+      0.127,
+      2.37,
+      [
+       "o-se-da"
+      ]
+     ],
+     [
+      "nomi:ita",
+      "Indo-European",
+      13,
+      1,
+      0.262,
+      0.233,
+      1.46,
+      [
+       "a-ri-wi-e"
+      ]
+     ],
+     [
+      "NEL:fra",
+      "Indo-European",
+      13,
+      1,
+      0.283,
+      0.251,
+      1.37,
+      [
+       "a-si-i"
+      ]
+     ],
+     [
+      "nomi:fra",
+      "Indo-European",
+      13,
+      1,
+      0.284,
+      0.251,
+      1.37,
+      [
+       "e-ti-sa"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:kaz",
+      "Turkic",
+      1,
+      1,
+      0.225,
+      0.225,
+      1.85,
+      [
+       "a-ti-sa-se"
+      ]
+     ],
+     [
+      "nomi sum:GN",
+      "Sumerian",
+      1,
+      1,
+      0.328,
+      0.328,
+      1.43,
+      [
+       "a-ti-sa-se"
+      ]
+     ],
+     [
+      "NEL:arb",
+      "Afro-Asiatic",
+      1,
+      1,
+      0.342,
+      0.342,
+      1.39,
+      [
+       "a-ti-sa-se"
+      ]
+     ],
+     [
+      "NEL:jpn",
+      "Japonic",
+      1,
+      1,
+      0.348,
+      0.348,
+      1.37,
+      [
+       "a-ti-sa-se"
+      ]
+     ],
+     [
+      "NEL:tam",
+      "Dravidian",
+      1,
+      1,
+      0.35,
+      0.35,
+      1.36,
+      [
+       "a-ti-sa-se"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "pe-i": "BOS"
+   },
+   "mancante": [
+    "we"
+   ],
+   "parentela": [
+    "[ ]",
+    "tu"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-i",
+    "a",
+    "a-ti-sa-ze",
+    "a-u-ro",
+    "e-e",
+    "i",
+    "ja",
+    "jo",
+    "ku",
+    "pa-[ ]",
+    "pa-i",
+    "si",
+    "tu"
+   ],
+   "tipi_doc": {
+    "etichetta": 27,
+    "merci": 75,
+    "nomi": 184,
+    "votivo": 16
+   },
+   "totale": [
+    "[ ]-i",
+    "ka-[ ]",
+    "ka-i"
+   ],
+   "zA": -0.827,
+   "zN": 0.213
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.08547,
+   "Dravidian": 0.08547,
+   "Indo-European": 0.08547,
+   "Japonic": 0.08547,
+   "Kartvelian": 0.08547,
+   "Koreanic": 0.08547,
+   "Sino-Tibetan": 0.08547,
+   "Turkic": 0.08547,
+   "Uralic": 0.08547,
+   "artificiale": 0.23077
+  },
+  "lingua": {
+   "arb": 0.08547,
+   "artificiale": 0.230769,
+   "azj": 0.02849,
+   "ben": 0.003287,
+   "bul": 0.003287,
+   "ces": 0.003287,
+   "cmn": 0.08547,
+   "dan": 0.003287,
+   "deu": 0.003287,
+   "ekk": 0.02849,
+   "eng": 0.003287,
+   "fin": 0.02849,
+   "fra": 0.003287,
+   "gle": 0.003287,
+   "hin": 0.003287,
+   "hrv": 0.003287,
+   "hun": 0.02849,
+   "hye": 0.003287,
+   "isl": 0.003287,
+   "ita": 0.003287,
+   "jpn": 0.08547,
+   "kat": 0.08547,
+   "kor": 0.08547,
+   "lav": 0.003287,
+   "lit": 0.003287,
+   "nld": 0.003287,
+   "nor": 0.003287,
+   "pol": 0.003287,
+   "por": 0.003287,
+   "ron": 0.003287,
+   "rus": 0.003287,
+   "slk": 0.003287,
+   "slv": 0.003287,
+   "spa": 0.003287,
+   "swe": 0.003287,
+   "tam": 0.08547,
+   "tur": 0.02849,
+   "ukr": 0.003287,
+   "uzn": 0.02849
+  },
+  "significati": [
+   [
+    "je",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pi-ri",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "o-se-da",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ju",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ka-i",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=96/96"
+   ],
+   [
+    "ze-i",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pe-i",
+    "134_cow",
+    "animali",
+    0.2625,
+    "associata a BOS (p=0.00742), s=3/4"
+   ],
+   [
+    "u",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ],
+   [
+    "e-re",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pa-i",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ]
+  ]
+ },
+ "P013": {
+  "P_art": 0.25,
+  "classi": [
+   [
+    "ka-mo",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "te-ri",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 5/9; accanto a ruolo/parentela"
+   ],
+   [
+    "si-ro-mo",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "sa-i-si",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "ki-ni",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "du-i",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 4/4; accanto a ruolo/parentela"
+   ],
+   [
+    "ju-mo",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/3; accanto a ruolo/parentela"
+   ],
+   [
+    "ze-jo-no",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "sa-ju",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/4; accanto a ruolo/parentela"
+   ],
+   [
+    "qa-za",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9334,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 0.5,
+    "V": 2,
+    "tot": 1.0
+   },
+   "V": 0.9862,
+   "conflitto": null,
+   "formula": [
+    "ne-o-da",
+    "mi",
+    "na-o-ko",
+    "sa-wa",
+    "na-qa"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "nomi:fra",
+      "Indo-European",
+      15,
+      2,
+      0.378,
+      0.0527,
+      2.69,
+      [
+       "ma-ra-na",
+       "si-ro-mo"
+      ]
+     ],
+     [
+      "NEL:tam",
+      "Dravidian",
+      15,
+      1,
+      0.065,
+      0.0633,
+      3.67,
+      [
+       "ma-ra-na"
+      ]
+     ],
+     [
+      "nomi:spa",
+      "Indo-European",
+      15,
+      1,
+      0.065,
+      0.0633,
+      3.67,
+      [
+       "ma-ra-na"
+      ]
+     ],
+     [
+      "sanscrito",
+      "Indo-European",
+      15,
+      4,
+      1.635,
+      0.0684,
+      2.0,
+      [
+       "ma-ra-na",
+       "mu-da-na",
+       "sa-i-si",
+       "si-sa-sa"
+      ]
+     ],
+     [
+      "NEL:mal",
+      "Dravidian",
+      15,
+      1,
+      0.104,
+      0.0996,
+      2.79,
+      [
+       "ma-ra-na"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:kor",
+      "Koreanic",
+      10,
+      5,
+      1.549,
+      0.00882,
+      3.1,
+      [
+       "ma-ra-na",
+       "mi-ki-ki",
+       "mu-da-na",
+       "si-ro-mo",
+       "si-sa-sa"
+      ]
+     ],
+     [
+      "NEL:mal",
+      "Dravidian",
+      10,
+      4,
+      1.32,
+      0.0287,
+      2.57,
+      [
+       "ma-ra-na",
+       "mi-ki-ki",
+       "se-jo-no",
+       "si-ro-mo"
+      ]
+     ],
+     [
+      "nomi:arb",
+      "Afro-Asiatic",
+      10,
+      3,
+      0.743,
+      0.0292,
+      2.78,
+      [
+       "ma-ra-na",
+       "mu-da-na",
+       "si-ro-mo"
+      ]
+     ],
+     [
+      "NEL:fra",
+      "Indo-European",
+      10,
+      3,
+      0.76,
+      0.0317,
+      2.73,
+      [
+       "mi-ki-ki",
+       "mu-da-na",
+       "si-ro-mo"
+      ]
+     ],
+     [
+      "nomi:cmn",
+      "Sino-Tibetan",
+      10,
+      4,
+      1.466,
+      0.0369,
+      2.38,
+      [
+       "ka-o-ke-si-ro",
+       "mi-ki-ki",
+       "mu-da-na",
+       "si-sa-sa"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "i-[ ]": "SUS",
+    "wa-wa": "CAP"
+   },
+   "mancante": [
+    "ka-ro"
+   ],
+   "parentela": [
+    "[ ]-a",
+    "te-[ ]",
+    "te-a"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-a",
+    "[ ]-ni",
+    "[ ]-ra",
+    "[ ]-za",
+    "jo-ra",
+    "ju-ri",
+    "ki-[ ]",
+    "ki-ni",
+    "qa-za",
+    "te",
+    "te-[ ]",
+    "te-a"
+   ],
+   "tipi_doc": {
+    "etichetta": 72,
+    "merci": 125,
+    "nomi": 60,
+    "votivo": 11
+   },
+   "totale": [
+    "[ ]-da-na",
+    "mu-da-[ ]",
+    "mu-da-na"
+   ],
+   "zA": 1.943,
+   "zN": 4.308
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.08333,
+   "Dravidian": 0.08333,
+   "Indo-European": 0.08333,
+   "Japonic": 0.08333,
+   "Kartvelian": 0.08333,
+   "Koreanic": 0.08333,
+   "Sino-Tibetan": 0.08333,
+   "Turkic": 0.08333,
+   "Uralic": 0.08333,
+   "artificiale": 0.25
+  },
+  "lingua": {
+   "arb": 0.083333,
+   "artificiale": 0.25,
+   "azj": 0.027778,
+   "ben": 0.003205,
+   "bul": 0.003205,
+   "ces": 0.003205,
+   "cmn": 0.083333,
+   "dan": 0.003205,
+   "deu": 0.003205,
+   "ekk": 0.027778,
+   "eng": 0.003205,
+   "fin": 0.027778,
+   "fra": 0.003205,
+   "gle": 0.003205,
+   "hin": 0.003205,
+   "hrv": 0.003205,
+   "hun": 0.027778,
+   "hye": 0.003205,
+   "isl": 0.003205,
+   "ita": 0.003205,
+   "jpn": 0.083333,
+   "kat": 0.083333,
+   "kor": 0.083333,
+   "lav": 0.003205,
+   "lit": 0.003205,
+   "nld": 0.003205,
+   "nor": 0.003205,
+   "pol": 0.003205,
+   "por": 0.003205,
+   "ron": 0.003205,
+   "rus": 0.003205,
+   "slk": 0.003205,
+   "slv": 0.003205,
+   "spa": 0.003205,
+   "swe": 0.003205,
+   "tam": 0.083333,
+   "tur": 0.027778,
+   "ukr": 0.003205,
+   "uzn": 0.027778
+  },
+  "significati": [
+   [
+    "jo-ra",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "ja-ni",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "me-ro",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "na-qa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "te-a",
+    "204_son",
+    "parentela",
+    0.2361,
+    "N X N"
+   ],
+   [
+    "wa-wa",
+    "137_sheep",
+    "animali",
+    0.1,
+    "associata a CAP (p=0.00798), s=6/21"
+   ],
+   [
+    "na-o-ko",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "po-ju-mu-po",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "mu-da-na",
+    "639_everything",
+    "totale",
+    0.9,
+    "totale, s=61/61"
+   ],
+   [
+    "ka-ki-jo-me",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P014": {
+  "P_art": 0.3333,
+  "classi": [
+   [
+    "mi-za-wa",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "za-a-si",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 2/3"
+   ],
+   [
+    "se-ro-wa",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "sa-si",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/4; accanto a ruolo/parentela"
+   ],
+   [
+    "o-de-pe",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "e-o",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "e-i-ro-ra-wa",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "qi-ra-e-si",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 4/5"
+   ],
+   [
+    "sa-wi",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/2; accanto a ruolo/parentela"
+   ],
+   [
+    "ko-re",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.8598,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 1,
+    "tot": 1.5
+   },
+   "V": 0.9505,
+   "conflitto": null,
+   "formula": [
+    "du",
+    "ta",
+    "ze-mi",
+    "ne",
+    "qi",
+    "ja"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "nomi:kor",
+      "Koreanic",
+      38,
+      1,
+      0.026,
+      0.0261,
+      5.99,
+      [
+       "e-i-se"
+      ]
+     ],
+     [
+      "nomi akk:PN",
+      "Afro-Asiatic",
+      38,
+      5,
+      1.845,
+      0.0348,
+      2.39,
+      [
+       "a-a-a",
+       "a-sa-ra",
+       "a-si-a-a",
+       "a-si-ra",
+       "sa-a-si"
+      ]
+     ],
+     [
+      "NEL:slv",
+      "Indo-European",
+      38,
+      2,
+      0.322,
+      0.0411,
+      2.97,
+      [
+       "o-de-pe",
+       "o-wa-sa"
+      ]
+     ],
+     [
+      "nomi sum:GN",
+      "Sumerian",
+      38,
+      2,
+      0.367,
+      0.0519,
+      2.71,
+      [
+       "a-a-pu",
+       "ki-si-ka"
+      ]
+     ],
+     [
+      "NEL:nld",
+      "Indo-European",
+      38,
+      1,
+      0.162,
+      0.15,
+      2.09,
+      [
+       "e-i-se"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:eng",
+      "Indo-European",
+      14,
+      5,
+      2.079,
+      0.0436,
+      2.21,
+      [
+       "ko-wa-ra",
+       "pe-ka-wi",
+       "se-ro-wa",
+       "si-ka-si",
+       "si-wa-ra"
+      ]
+     ],
+     [
+      "NEL:evn",
+      "Tungusic",
+      14,
+      7,
+      3.901,
+      0.0623,
+      1.88,
+      [
+       "ki-pe-si",
+       "ki-ra-e-si",
+       "ko-wa-ra",
+       "pe-ka-wi",
+       "si-ka-si",
+       "si-ra-re"
+      ]
+     ],
+     [
+      "NEL:ckt",
+      "Chukotko-Kamchatkan",
+      14,
+      7,
+      4.007,
+      0.0708,
+      1.8,
+      [
+       "ki-pe-si",
+       "ki-ra-e-si",
+       "ki-si-ka",
+       "ko-wa-ra",
+       "mi-sa-wa",
+       "si-ka-si"
+      ]
+     ],
+     [
+      "NEL:fin",
+      "Uralic",
+      14,
+      7,
+      4.137,
+      0.0832,
+      1.7,
+      [
+       "ki-pe-si",
+       "ki-ra-e-si",
+       "ki-si-ka",
+       "ko-wa-ra",
+       "se-ro-wa",
+       "si-ka-si"
+      ]
+     ],
+     [
+      "NEL:uzn",
+      "Turkic",
+      14,
+      6,
+      3.409,
+      0.0977,
+      1.63,
+      [
+       "ki-ra-e-si",
+       "ko-wa-ra",
+       "se-ro-wa",
+       "se-so-pu",
+       "si-ka-si",
+       "si-ra-re"
+      ]
+     ]
+    ]
+   },
+   "logo": {},
+   "mancante": [
+    "me-sa"
+   ],
+   "parentela": [
+    "[ ]-u",
+    "se-u"
+   ],
+   "ruoli": [
+    "[ ]-ra",
+    "[ ]-ro",
+    "[ ]-u",
+    "a-[ ]",
+    "a-ro",
+    "e-i-ze",
+    "ko-re",
+    "qi",
+    "se-u",
+    "si-de-o",
+    "so-ra"
+   ],
+   "tipi_doc": {
+    "etichetta": 94,
+    "merci": 160,
+    "nomi": 71,
+    "votivo": 18
+   },
+   "totale": [
+    "[ ]-o-qi",
+    "e-[ ]-qi",
+    "e-o-[ ]",
+    "e-o-qi"
+   ],
+   "zA": -0.263,
+   "zN": 0.98
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.07407,
+   "Dravidian": 0.07407,
+   "Indo-European": 0.07407,
+   "Japonic": 0.07407,
+   "Kartvelian": 0.07407,
+   "Koreanic": 0.07407,
+   "Sino-Tibetan": 0.07407,
+   "Turkic": 0.07407,
+   "Uralic": 0.07407,
+   "artificiale": 0.33333
+  },
+  "lingua": {
+   "arb": 0.074074,
+   "artificiale": 0.333333,
+   "azj": 0.024691,
+   "ben": 0.002849,
+   "bul": 0.002849,
+   "ces": 0.002849,
+   "cmn": 0.074074,
+   "dan": 0.002849,
+   "deu": 0.002849,
+   "ekk": 0.024691,
+   "eng": 0.002849,
+   "fin": 0.024691,
+   "fra": 0.002849,
+   "gle": 0.002849,
+   "hin": 0.002849,
+   "hrv": 0.002849,
+   "hun": 0.024691,
+   "hye": 0.002849,
+   "isl": 0.002849,
+   "ita": 0.002849,
+   "jpn": 0.074074,
+   "kat": 0.074074,
+   "kor": 0.074074,
+   "lav": 0.002849,
+   "lit": 0.002849,
+   "nld": 0.002849,
+   "nor": 0.002849,
+   "pol": 0.002849,
+   "por": 0.002849,
+   "ron": 0.002849,
+   "rus": 0.002849,
+   "slk": 0.002849,
+   "slv": 0.002849,
+   "spa": 0.002849,
+   "swe": 0.002849,
+   "tam": 0.074074,
+   "tur": 0.024691,
+   "ukr": 0.002849,
+   "uzn": 0.024691
+  },
+  "significati": [
+   [
+    "se-ru",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (7/10)"
+   ],
+   [
+    "si-mi",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (1/2)"
+   ],
+   [
+    "ta",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ],
+   [
+    "a-tu",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "so-ra",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "ju",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "i-ra",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (2/2)"
+   ],
+   [
+    "me-sa",
+    "263_gap",
+    "mancante",
+    0.5,
+    "mancante"
+   ],
+   [
+    "i-si",
+    "886_receive",
+    "dare e ricevere",
+    0.1125,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "we",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P015": {
+  "P_art": 0.3333,
+  "classi": [
+   [
+    "mi-za",
+    "comune",
+    {
+     "comune": 0.7273,
+     "luogo": 0.0909,
+     "persona": 0.1818
+    },
+    "comune sicura"
+   ],
+   [
+    "i-za",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "si-ta-i",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "u",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "po",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/5; accanto a ruolo/parentela"
+   ],
+   [
+    "pi-ku-ne-i",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "ju",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/3; accanto a ruolo/parentela"
+   ],
+   [
+    "e-ne",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/5; accanto a ruolo/parentela"
+   ],
+   [
+    "su-ri",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "wi-ju",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/3; accanto a ruolo/parentela"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9432,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 1,
+    "tot": 1.5
+   },
+   "V": 0.9467,
+   "conflitto": null,
+   "formula": [
+    "e",
+    "za",
+    "pu",
+    "we",
+    "ze",
+    "i-di-ma-i",
+    "si"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "CDLI:accadico",
+      "Afro-Asiatic",
+      14,
+      3,
+      1.625,
+      0.213,
+      1.18,
+      [
+       "sa-na-si",
+       "se-ri-su",
+       "si-ta-i"
+      ]
+     ],
+     [
+      "CDLI:sumerico",
+      "Sumerian",
+      14,
+      2,
+      0.981,
+      0.257,
+      1.08,
+      [
+       "se-ri-su",
+       "si-si-me"
+      ]
+     ],
+     [
+      "nomi:ita",
+      "Indo-European",
+      14,
+      1,
+      0.388,
+      0.327,
+      1.0,
+      [
+       "e-si-o"
+      ]
+     ],
+     [
+      "nomi:deu",
+      "Indo-European",
+      14,
+      1,
+      0.537,
+      0.424,
+      0.65,
+      [
+       "si-ta-i"
+      ]
+     ],
+     [
+      "nomi:cmn",
+      "Sino-Tibetan",
+      14,
+      1,
+      0.637,
+      0.482,
+      0.47,
+      [
+       "si-ta-i"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:kal",
+      "Eskimo-Aleut",
+      9,
+      7,
+      2.883,
+      0.00645,
+      2.94,
+      [
+       "e-si-se-ne",
+       "ne-mo-ko",
+       "sa-na-si",
+       "se-ri-su",
+       "si-ko-ni",
+       "si-ne-wa"
+      ]
+     ],
+     [
+      "nomi:slv",
+      "Indo-European",
+      9,
+      5,
+      1.956,
+      0.0272,
+      2.47,
+      [
+       "e-si-se-ne",
+       "sa-na-si",
+       "se-ri-su",
+       "si-ko-ni",
+       "si-ne-wa"
+      ]
+     ],
+     [
+      "NEL:slk",
+      "Indo-European",
+      9,
+      7,
+      4.257,
+      0.0644,
+      1.84,
+      [
+       "e-si-se-ne",
+       "pi-ku-ne-i",
+       "sa-na-si",
+       "se-ri-su",
+       "si-ko-ni",
+       "si-si-me"
+      ]
+     ],
+     [
+      "NEL:hin",
+      "Indo-European",
+      9,
+      6,
+      3.377,
+      0.074,
+      1.81,
+      [
+       "e-si-se-ne",
+       "pi-ku-ne-i",
+       "sa-na-si",
+       "si-ko-ni",
+       "si-ne-wa",
+       "si-si-me"
+      ]
+     ],
+     [
+      "nomi:rus",
+      "Indo-European",
+      9,
+      8,
+      5.46,
+      0.0756,
+      1.74,
+      [
+       "ne-mo-ko",
+       "pi-ku-ne-i",
+       "sa-na-si",
+       "se-ri-su",
+       "si-ko-ni",
+       "si-ne-wa"
+      ]
+     ]
+    ]
+   },
+   "logo": {},
+   "mancante": [
+    "mi-za"
+   ],
+   "parentela": [
+    "[ ]-ne-wa",
+    "si-ne-[ ]",
+    "si-ne-wa"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-ne-wa",
+    "i",
+    "i-di-ma-i",
+    "je",
+    "me-de",
+    "mi",
+    "ne",
+    "si",
+    "si-ne-[ ]",
+    "si-ne-wa"
+   ],
+   "tipi_doc": {
+    "etichetta": 92,
+    "merci": 138,
+    "nomi": 90,
+    "votivo": 19
+   },
+   "totale": [
+    "[ ]-ri-pe",
+    "we-[ ]-pe",
+    "we-ri-[ ]",
+    "we-ri-pe"
+   ],
+   "zA": -0.676,
+   "zN": -0.47
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.07407,
+   "Dravidian": 0.07407,
+   "Indo-European": 0.07407,
+   "Japonic": 0.07407,
+   "Kartvelian": 0.07407,
+   "Koreanic": 0.07407,
+   "Sino-Tibetan": 0.07407,
+   "Turkic": 0.07407,
+   "Uralic": 0.07407,
+   "artificiale": 0.33333
+  },
+  "lingua": {
+   "arb": 0.074074,
+   "artificiale": 0.333333,
+   "azj": 0.024691,
+   "ben": 0.002849,
+   "bul": 0.002849,
+   "ces": 0.002849,
+   "cmn": 0.074074,
+   "dan": 0.002849,
+   "deu": 0.002849,
+   "ekk": 0.024691,
+   "eng": 0.002849,
+   "fin": 0.024691,
+   "fra": 0.002849,
+   "gle": 0.002849,
+   "hin": 0.002849,
+   "hrv": 0.002849,
+   "hun": 0.024691,
+   "hye": 0.002849,
+   "isl": 0.002849,
+   "ita": 0.002849,
+   "jpn": 0.074074,
+   "kat": 0.074074,
+   "kor": 0.074074,
+   "lav": 0.002849,
+   "lit": 0.002849,
+   "nld": 0.002849,
+   "nor": 0.002849,
+   "pol": 0.002849,
+   "por": 0.002849,
+   "ron": 0.002849,
+   "rus": 0.002849,
+   "slk": 0.002849,
+   "slv": 0.002849,
+   "spa": 0.002849,
+   "swe": 0.002849,
+   "tam": 0.074074,
+   "tur": 0.024691,
+   "ukr": 0.002849,
+   "uzn": 0.024691
+  },
+  "significati": [
+   [
+    "wi-wa",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (3/5)"
+   ],
+   [
+    "mu",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "i-di-ma-i",
+    "898_give",
+    "dare e ricevere",
+    0.0611,
+    "formula, posizione di verbo"
+   ],
+   [
+    "si-ne-wa",
+    "204_son",
+    "parentela",
+    0.1912,
+    "N X N"
+   ],
+   [
+    "ne-ne",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (2/2)"
+   ],
+   [
+    "e-si-o",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "tu-mi",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "si-si-me",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "si-ko-ni",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ku",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (3/4)"
+   ]
+  ]
+ },
+ "P016": {
+  "P_art": 0.3333,
+  "classi": [
+   [
+    "ne-i",
+    "persona",
+    {
+     "comune": 0.381,
+     "luogo": 0.0476,
+     "persona": 0.5714
+    },
+    "prima posizione 10/18; accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "e-ze-re",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "si-si",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "ka-ru",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ri-ko",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 2/3; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "a-re",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/3; accanto a ruolo/parentela"
+   ],
+   [
+    "ze-ni",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ],
+   [
+    "e-ro",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/3; accanto a ruolo/parentela"
+   ],
+   [
+    "ju",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/2; accanto a ruolo/parentela"
+   ],
+   [
+    "ra-we",
+    "persona",
+    {
+     "comune": 0.2857,
+     "luogo": 0.1429,
+     "persona": 0.5714
+    },
+    "accanto a ruolo/parentela"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.917,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 1,
+    "tot": 1.5
+   },
+   "V": 0.9063,
+   "conflitto": null,
+   "formula": [
+    "ko",
+    "ko",
+    "ze",
+    "e-mo-i-ka"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "CDLI:accadico",
+      "Afro-Asiatic",
+      4,
+      3,
+      0.627,
+      0.0101,
+      3.35,
+      [
+       "a-du-e",
+       "a-ta-ri",
+       "e-se-re"
+      ]
+     ],
+     [
+      "nomi sum:DN",
+      "Sumerian",
+      4,
+      1,
+      0.066,
+      0.0648,
+      3.67,
+      [
+       "e-se-re"
+      ]
+     ],
+     [
+      "CDLI:sumerico",
+      "Sumerian",
+      4,
+      2,
+      0.525,
+      0.0811,
+      2.24,
+      [
+       "a-du-e",
+       "e-se-re"
+      ]
+     ],
+     [
+      "nomi:azj",
+      "Turkic",
+      4,
+      1,
+      0.092,
+      0.0893,
+      3.04,
+      [
+       "e-se-re"
+      ]
+     ],
+     [
+      "nomi:deu",
+      "Indo-European",
+      4,
+      1,
+      0.124,
+      0.119,
+      2.54,
+      [
+       "e-se-re"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "CDLI:accadico",
+      "Afro-Asiatic",
+      0,
+      0,
+      0.0,
+      1.0,
+      0.0,
+      []
+     ],
+     [
+      "CDLI:sumerico",
+      "Sumerian",
+      0,
+      0,
+      0.0,
+      1.0,
+      0.0,
+      []
+     ],
+     [
+      "NEL:abk",
+      "Abkhaz-Adyge",
+      0,
+      0,
+      0.0,
+      1.0,
+      0.0,
+      []
+     ],
+     [
+      "NEL:arb",
+      "Afro-Asiatic",
+      0,
+      0,
+      0.0,
+      1.0,
+      0.0,
+      []
+     ],
+     [
+      "NEL:azj",
+      "Turkic",
+      0,
+      0,
+      0.0,
+      1.0,
+      0.0,
+      []
+     ]
+    ]
+   },
+   "logo": {
+    "ko": "VAS"
+   },
+   "mancante": [
+    "me"
+   ],
+   "parentela": [
+    "[ ]",
+    "[ ]-wi",
+    "we-[ ]",
+    "we-wi"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-ne",
+    "[ ]-wi",
+    "a",
+    "e",
+    "e-[ ]",
+    "e-ne",
+    "je",
+    "ma-pe",
+    "me",
+    "ne-i",
+    "pe",
+    "re",
+    "se",
+    "tu",
+    "we-[ ]",
+    "we-wi",
+    "ze"
+   ],
+   "tipi_doc": {
+    "etichetta": 62,
+    "merci": 112,
+    "nomi": 110,
+    "votivo": 20
+   },
+   "totale": [
+    "[ ]-pa",
+    "wa-[ ]",
+    "wa-pa"
+   ],
+   "zA": 0.13,
+   "zN": -1.318
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.07407,
+   "Dravidian": 0.07407,
+   "Indo-European": 0.07407,
+   "Japonic": 0.07407,
+   "Kartvelian": 0.07407,
+   "Koreanic": 0.07407,
+   "Sino-Tibetan": 0.07407,
+   "Turkic": 0.07407,
+   "Uralic": 0.07407,
+   "artificiale": 0.33333
+  },
+  "lingua": {
+   "arb": 0.074074,
+   "artificiale": 0.333333,
+   "azj": 0.024691,
+   "ben": 0.002849,
+   "bul": 0.002849,
+   "ces": 0.002849,
+   "cmn": 0.074074,
+   "dan": 0.002849,
+   "deu": 0.002849,
+   "ekk": 0.024691,
+   "eng": 0.002849,
+   "fin": 0.024691,
+   "fra": 0.002849,
+   "gle": 0.002849,
+   "hin": 0.002849,
+   "hrv": 0.002849,
+   "hun": 0.024691,
+   "hye": 0.002849,
+   "isl": 0.002849,
+   "ita": 0.002849,
+   "jpn": 0.074074,
+   "kat": 0.074074,
+   "kor": 0.074074,
+   "lav": 0.002849,
+   "lit": 0.002849,
+   "nld": 0.002849,
+   "nor": 0.002849,
+   "pol": 0.002849,
+   "por": 0.002849,
+   "ron": 0.002849,
+   "rus": 0.002849,
+   "slk": 0.002849,
+   "slv": 0.002849,
+   "spa": 0.002849,
+   "swe": 0.002849,
+   "tam": 0.074074,
+   "tur": 0.024691,
+   "ukr": 0.002849,
+   "uzn": 0.024691
+  },
+  "significati": [
+   [
+    "ma-pe",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "e-mo-i-ka",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "de",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "wa-pa",
+    "639_everything",
+    "totale",
+    0.8852,
+    "totale, s=60/61"
+   ],
+   [
+    "tu",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "zo",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ze-ma",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "me-u",
+    "345_pot",
+    "recipienti",
+    0.03,
+    "etichetta (1/2)"
+   ],
+   [
+    "we-wi",
+    "204_son",
+    "parentela",
+    0.1786,
+    "N X N"
+   ],
+   [
+    "e-ne",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ]
+  ]
+ },
+ "P017": {
+  "P_art": 0.3333,
+  "classi": [
+   [
+    "te-ri",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "pa-u",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 3/6; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ka-ne",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "jo-e-re",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ],
+   [
+    "me-ra-ja-ma",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "a-ra-si-ki",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "o-re",
+    "persona",
+    {
+     "comune": 0.381,
+     "luogo": 0.0476,
+     "persona": 0.5714
+    },
+    "prima posizione 12/18; accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "ko-ro",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/4; accanto a ruolo/parentela"
+   ],
+   [
+    "ka-se",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 4/6; accanto a ruolo/parentela"
+   ],
+   [
+    "pe",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/5; accanto a ruolo/parentela"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.9315,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 1,
+    "tot": 1.5
+   },
+   "V": 0.9456,
+   "conflitto": null,
+   "formula": [
+    "su",
+    "ki-ra-ri",
+    "o-pe-qa",
+    "ti",
+    "ko",
+    "o"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "sanscrito",
+      "Indo-European",
+      11,
+      3,
+      0.899,
+      0.0528,
+      2.34,
+      [
+       "ka-ra-wa-ka",
+       "ki-ra-ri",
+       "sa-e-ra"
+      ]
+     ],
+     [
+      "nomi:kat",
+      "Kartvelian",
+      11,
+      1,
+      0.1,
+      0.0957,
+      2.87,
+      [
+       "te-ra-wi"
+      ]
+     ],
+     [
+      "NEL:ekk",
+      "Uralic",
+      11,
+      1,
+      0.121,
+      0.115,
+      2.54,
+      [
+       "te-ra-wi"
+      ]
+     ],
+     [
+      "nomi:nld",
+      "Indo-European",
+      11,
+      1,
+      0.247,
+      0.222,
+      1.54,
+      [
+       "jo-e-re"
+      ]
+     ],
+     [
+      "CDLI:sumerico",
+      "Sumerian",
+      11,
+      2,
+      1.134,
+      0.316,
+      0.87,
+      [
+       "ki-ra-ri",
+       "sa-e-ra"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "nomi:ekk",
+      "Uralic",
+      7,
+      5,
+      2.039,
+      0.0144,
+      2.64,
+      [
+       "a-ra-si-ki",
+       "ki-ra-ri",
+       "ma-ri-pu",
+       "me-ra-ja-ma",
+       "te-ra-wi"
+      ]
+     ],
+     [
+      "NEL:ckt",
+      "Chukotko-Kamchatkan",
+      7,
+      4,
+      1.836,
+      0.0686,
+      1.97,
+      [
+       "a-ra-si-ki",
+       "ka-ra-wa-ka",
+       "ki-ra-ri",
+       "to-ni-me"
+      ]
+     ],
+     [
+      "nomi:arb",
+      "Afro-Asiatic",
+      7,
+      3,
+      1.183,
+      0.0895,
+      1.91,
+      [
+       "ki-ra-ri",
+       "te-ra-wi",
+       "to-ni-me"
+      ]
+     ],
+     [
+      "nomi:cmn",
+      "Sino-Tibetan",
+      7,
+      4,
+      2.11,
+      0.113,
+      1.65,
+      [
+       "a-ra-si-ki",
+       "ki-ra-ri",
+       "ma-ri-pu",
+       "to-ni-me"
+      ]
+     ],
+     [
+      "nomi:bul",
+      "Indo-European",
+      7,
+      5,
+      3.19,
+      0.126,
+      1.55,
+      [
+       "a-ra-si-ki",
+       "ki-ra-ri",
+       "ma-ri-pu",
+       "te-ra-wi",
+       "to-ni-me"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "pu": "BOS"
+   },
+   "mancante": [
+    "wa"
+   ],
+   "parentela": [
+    "[ ]",
+    "po"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-re",
+    "[ ]-to",
+    "je",
+    "ka",
+    "ku-ni",
+    "me-to",
+    "mi",
+    "na-[ ]",
+    "na-to",
+    "o-re",
+    "pa",
+    "pe-qa",
+    "po",
+    "ra-zo",
+    "re",
+    "si",
+    "ta",
+    "te-ri",
+    "to-ni-me",
+    "to-re",
+    "wa"
+   ],
+   "tipi_doc": {
+    "etichetta": 48,
+    "merci": 96,
+    "nomi": 173,
+    "votivo": 10
+   },
+   "totale": [
+    "ko"
+   ],
+   "zA": -0.09,
+   "zN": -1.12
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.07407,
+   "Dravidian": 0.07407,
+   "Indo-European": 0.07407,
+   "Japonic": 0.07407,
+   "Kartvelian": 0.07407,
+   "Koreanic": 0.07407,
+   "Sino-Tibetan": 0.07407,
+   "Turkic": 0.07407,
+   "Uralic": 0.07407,
+   "artificiale": 0.33333
+  },
+  "lingua": {
+   "arb": 0.074074,
+   "artificiale": 0.333333,
+   "azj": 0.024691,
+   "ben": 0.002849,
+   "bul": 0.002849,
+   "ces": 0.002849,
+   "cmn": 0.074074,
+   "dan": 0.002849,
+   "deu": 0.002849,
+   "ekk": 0.024691,
+   "eng": 0.002849,
+   "fin": 0.024691,
+   "fra": 0.002849,
+   "gle": 0.002849,
+   "hin": 0.002849,
+   "hrv": 0.002849,
+   "hun": 0.024691,
+   "hye": 0.002849,
+   "isl": 0.002849,
+   "ita": 0.002849,
+   "jpn": 0.074074,
+   "kat": 0.074074,
+   "kor": 0.074074,
+   "lav": 0.002849,
+   "lit": 0.002849,
+   "nld": 0.002849,
+   "nor": 0.002849,
+   "pol": 0.002849,
+   "por": 0.002849,
+   "ron": 0.002849,
+   "rus": 0.002849,
+   "slk": 0.002849,
+   "slv": 0.002849,
+   "spa": 0.002849,
+   "swe": 0.002849,
+   "tam": 0.074074,
+   "tur": 0.024691,
+   "ukr": 0.002849,
+   "uzn": 0.024691
+  },
+  "significati": [
+   [
+    "ku-ni",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "ni",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "sa-e-ra",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "o-pe-qa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ki-ra-ri",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ],
+   [
+    "o-zo",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "to-re",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "me-to",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "ka-ra-wa-ka",
+    "886_receive",
+    "dare e ricevere",
+    0.0203,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "te-ra-wi",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P018": {
+  "P_art": 0.375,
+  "classi": [
+   [
+    "a-a",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "pu-ta-u",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "jo-a-i",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 2/4; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ri-a",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.1111,
+     "persona": 0.6667
+    },
+    "prima posizione 1/2"
+   ],
+   [
+    "i-zo-i",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 2/4; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ra-ka-o",
+    "persona",
+    {
+     "comune": 0.1176,
+     "luogo": 0.1765,
+     "persona": 0.7059
+    },
+    "prima posizione 2/4; accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "a-ze",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "ka-o",
+    "persona",
+    {
+     "comune": 0.381,
+     "luogo": 0.0476,
+     "persona": 0.5714
+    },
+    "prima posizione 17/31; accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "mi-pa",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "a-i-ju",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.8451,
+   "LR": {
+    "A": 1,
+    "C": 0.6,
+    "I": 1,
+    "N": 1.5,
+    "V": 2,
+    "tot": 1.7999999999999998
+   },
+   "V": 0.9742,
+   "conflitto": null,
+   "formula": [
+    "a-ri-de",
+    "a-pa",
+    "ma",
+    "ja-o-a"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "NEL:ukr",
+      "Indo-European",
+      20,
+      1,
+      0.071,
+      0.0689,
+      3.49,
+      [
+       "ka-sa-i"
+      ]
+     ],
+     [
+      "nomi:cmn",
+      "Sino-Tibetan",
+      20,
+      3,
+      1.281,
+      0.132,
+      1.58,
+      [
+       "ja-o-a",
+       "ra-i-si",
+       "ra-ka-o"
+      ]
+     ],
+     [
+      "NEL:hrv",
+      "Indo-European",
+      20,
+      1,
+      0.144,
+      0.134,
+      2.27,
+      [
+       "su-u-si"
+      ]
+     ],
+     [
+      "nomi:jpn",
+      "Japonic",
+      20,
+      1,
+      0.147,
+      0.137,
+      2.24,
+      [
+       "ka-sa-i"
+      ]
+     ],
+     [
+      "NEL:kor",
+      "Koreanic",
+      20,
+      1,
+      0.244,
+      0.218,
+      1.54,
+      [
+       "su-jo-i"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:evn",
+      "Tungusic",
+      1,
+      1,
+      0.231,
+      0.231,
+      1.83,
+      [
+       "i-de-tu-de"
+      ]
+     ],
+     [
+      "NEL:nld",
+      "Indo-European",
+      1,
+      1,
+      0.255,
+      0.255,
+      1.71,
+      [
+       "i-de-tu-de"
+      ]
+     ],
+     [
+      "NEL:lav",
+      "Indo-European",
+      1,
+      1,
+      0.271,
+      0.271,
+      1.64,
+      [
+       "i-de-tu-de"
+      ]
+     ],
+     [
+      "NEL:kat",
+      "Kartvelian",
+      1,
+      1,
+      0.28,
+      0.28,
+      1.6,
+      [
+       "i-de-tu-de"
+      ]
+     ],
+     [
+      "NEL:bua",
+      "Mongolic-Khitan",
+      1,
+      1,
+      0.309,
+      0.309,
+      1.49,
+      [
+       "i-de-tu-de"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "i-ja": "BOS",
+    "je-i": "OLE",
+    "je-si": "GRA"
+   },
+   "mancante": [],
+   "parentela": [
+    "e-[ ]",
+    "e-si"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-o-a",
+    "[ ]-si",
+    "a-i-ju",
+    "e-[ ]",
+    "e-si",
+    "ja-[ ]-a",
+    "ja-o-[ ]",
+    "ja-o-a",
+    "ka",
+    "ka-o",
+    "ki-[ ]-wa",
+    "ko",
+    "pu",
+    "re-do",
+    "ru-de-o",
+    "sa-o",
+    "si",
+    "su-jo-i",
+    "wa"
+   ],
+   "tipi_doc": {
+    "etichetta": 43,
+    "merci": 90,
+    "nomi": 151,
+    "votivo": 14
+   },
+   "totale": [
+    "[ ]-je",
+    "u-[ ]",
+    "u-je"
+   ],
+   "zA": 1.405,
+   "zN": -2.022
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.06944,
+   "Dravidian": 0.06944,
+   "Indo-European": 0.06944,
+   "Japonic": 0.06944,
+   "Kartvelian": 0.06944,
+   "Koreanic": 0.06944,
+   "Sino-Tibetan": 0.06944,
+   "Turkic": 0.06944,
+   "Uralic": 0.06944,
+   "artificiale": 0.375
+  },
+  "lingua": {
+   "arb": 0.069444,
+   "artificiale": 0.375,
+   "azj": 0.023148,
+   "ben": 0.002671,
+   "bul": 0.002671,
+   "ces": 0.002671,
+   "cmn": 0.069444,
+   "dan": 0.002671,
+   "deu": 0.002671,
+   "ekk": 0.023148,
+   "eng": 0.002671,
+   "fin": 0.023148,
+   "fra": 0.002671,
+   "gle": 0.002671,
+   "hin": 0.002671,
+   "hrv": 0.002671,
+   "hun": 0.023148,
+   "hye": 0.002671,
+   "isl": 0.002671,
+   "ita": 0.002671,
+   "jpn": 0.069444,
+   "kat": 0.069444,
+   "kor": 0.069444,
+   "lav": 0.002671,
+   "lit": 0.002671,
+   "nld": 0.002671,
+   "nor": 0.002671,
+   "pol": 0.002671,
+   "por": 0.002671,
+   "ron": 0.002671,
+   "rus": 0.002671,
+   "slk": 0.002671,
+   "slv": 0.002671,
+   "spa": 0.002671,
+   "swe": 0.002671,
+   "tam": 0.069444,
+   "tur": 0.023148,
+   "ukr": 0.002671,
+   "uzn": 0.023148
+  },
+  "significati": [
+   [
+    "re-do",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "ja-ko",
+    "886_receive",
+    "dare e ricevere",
+    0.0536,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "ze-i",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "u-se",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ki-ru",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "a-ri-de",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "sa",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "je-si",
+    "176_grain",
+    "cibi e bevande",
+    0.14,
+    "associata a GRA (p=0.00295), s=4/10"
+   ],
+   [
+    "pi-a",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ri-si",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ]
+  ]
+ },
+ "P019": {
+  "P_art": 0.2509,
+  "classi": [
+   [
+    "nu",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "nu-ku-su",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "i-ro",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 3/5; accanto a ruolo/parentela"
+   ],
+   [
+    "ri-wo",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "nu-ra",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "se",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "u-ku",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ],
+   [
+    "u-nu",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ],
+   [
+    "a-si-wa-ku-mu",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "pa-si-ku-u-ka-si",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.8999,
+   "LR": {
+    "A": 0.67,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 1,
+    "tot": 1.0050000000000001
+   },
+   "V": 0.9225,
+   "conflitto": null,
+   "formula": [
+    "ma",
+    "ku",
+    "u-ku",
+    "u",
+    "to"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "nomi:ukr",
+      "Indo-European",
+      26,
+      1,
+      0.028,
+      0.0273,
+      5.85,
+      [
+       "po-sa-i"
+      ]
+     ],
+     [
+      "nomi:jpn",
+      "Japonic",
+      26,
+      2,
+      0.288,
+      0.0333,
+      3.21,
+      [
+       "o-si-ka",
+       "su-ku-mo"
+      ]
+     ],
+     [
+      "nomi:ron",
+      "Indo-European",
+      26,
+      2,
+      0.532,
+      0.0983,
+      2.04,
+      [
+       "pa-si-u",
+       "sa-si-a"
+      ]
+     ],
+     [
+      "CDLI:accadico",
+      "Afro-Asiatic",
+      26,
+      8,
+      5.208,
+      0.13,
+      1.38,
+      [
+       "i-si-ku",
+       "u-du-nu",
+       "mu-sa-u",
+       "ni-si-ma",
+       "nu-ku-ku",
+       "nu-ku-su"
+      ]
+     ],
+     [
+      "nomi akk:GN",
+      "Afro-Asiatic",
+      26,
+      1,
+      0.22,
+      0.199,
+      1.67,
+      [
+       "u-du-nu"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:ita",
+      "Indo-European",
+      14,
+      6,
+      2.914,
+      0.0479,
+      2.08,
+      [
+       "ki-do-wi",
+       "ni-si-ma",
+       "nu-ku-si",
+       "nu-ku-su",
+       "po-mu-si",
+       "po-mu-su"
+      ]
+     ],
+     [
+      "nomi:dan",
+      "Indo-European",
+      14,
+      4,
+      1.804,
+      0.0929,
+      1.77,
+      [
+       "ki-do-wi",
+       "nu-ku-ku",
+       "nu-ku-si",
+       "nu-ku-su"
+      ]
+     ],
+     [
+      "NEL:arb",
+      "Afro-Asiatic",
+      14,
+      5,
+      2.933,
+      0.146,
+      1.39,
+      [
+       "ki-do-wi",
+       "mu-sa-mo",
+       "nu-ku-ma",
+       "nu-ku-si",
+       "nu-ku-su"
+      ]
+     ],
+     [
+      "sanscrito",
+      "Indo-European",
+      14,
+      14,
+      13.115,
+      0.218,
+      1.59,
+      [
+       "a-si-wa-ku-mu",
+       "ki-do-wi",
+       "mu-sa-mo",
+       "ni-si-ma",
+       "nu-ku-ku",
+       "nu-ku-ma"
+      ]
+     ],
+     [
+      "nomi sum:PN",
+      "Sumerian",
+      14,
+      6,
+      4.288,
+      0.23,
+      1.03,
+      [
+       "nu-ku-ku",
+       "nu-ku-ma",
+       "nu-ku-si",
+       "nu-ku-su",
+       "su-ku-mo",
+       "to-mo-du"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "[ ]": "SUS",
+    "na": "TELA",
+    "u-si-[ ]": "VIN"
+   },
+   "mancante": [
+    "jo"
+   ],
+   "parentela": [
+    "[ ]-sa",
+    "ma-sa"
+   ],
+   "ruoli": [
+    "[ ]",
+    "[ ]-sa",
+    "ki-do-wi",
+    "ma-sa",
+    "mu",
+    "o",
+    "o-do",
+    "po-sa-i",
+    "si-[ ]",
+    "si-mi",
+    "to-mo-du"
+   ],
+   "tipi_doc": {
+    "altro": 9,
+    "etichetta": 65,
+    "merci": 172,
+    "nomi": 83,
+    "votivo": 4
+   },
+   "totale": [
+    "se"
+   ],
+   "zA": 2.066,
+   "zN": 0.54
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.08323,
+   "Dravidian": 0.08323,
+   "Indo-European": 0.08323,
+   "Japonic": 0.08323,
+   "Kartvelian": 0.08323,
+   "Koreanic": 0.08323,
+   "Sino-Tibetan": 0.08323,
+   "Turkic": 0.08323,
+   "Uralic": 0.08323,
+   "artificiale": 0.25094
+  },
+  "lingua": {
+   "arb": 0.083229,
+   "artificiale": 0.250936,
+   "azj": 0.027743,
+   "ben": 0.003201,
+   "bul": 0.003201,
+   "ces": 0.003201,
+   "cmn": 0.083229,
+   "dan": 0.003201,
+   "deu": 0.003201,
+   "ekk": 0.027743,
+   "eng": 0.003201,
+   "fin": 0.027743,
+   "fra": 0.003201,
+   "gle": 0.003201,
+   "hin": 0.003201,
+   "hrv": 0.003201,
+   "hun": 0.027743,
+   "hye": 0.003201,
+   "isl": 0.003201,
+   "ita": 0.003201,
+   "jpn": 0.083229,
+   "kat": 0.083229,
+   "kor": 0.083229,
+   "lav": 0.003201,
+   "lit": 0.003201,
+   "nld": 0.003201,
+   "nor": 0.003201,
+   "pol": 0.003201,
+   "por": 0.003201,
+   "ron": 0.003201,
+   "rus": 0.003201,
+   "slk": 0.003201,
+   "slv": 0.003201,
+   "spa": 0.003201,
+   "swe": 0.003201,
+   "tam": 0.083229,
+   "tur": 0.027743,
+   "ukr": 0.003201,
+   "uzn": 0.027743
+  },
+  "significati": [
+   [
+    "ki-do-wi",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "u-si-mi",
+    "886_receive",
+    "dare e ricevere",
+    0.04,
+    "seconda posizione nelle merci"
+   ],
+   [
+    "to-mo-du",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "so-ki",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "po-nu",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "sa-ku",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "o-si-ka",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "pu-ke",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ki-no",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "na",
+    "365_cloth",
+    "tessuti",
+    0.2625,
+    "associata a TELA (p=4.43e-09), s=12/16"
+   ]
+  ]
+ },
+ "P020": {
+  "P_art": 0.5,
+  "classi": [
+   [
+    "su-za",
+    "comune",
+    {
+     "comune": 0.4,
+     "luogo": 0.2,
+     "persona": 0.4
+    },
+    "nessun indizio"
+   ],
+   [
+    "a-ra",
+    "comune",
+    {
+     "comune": 0.4444,
+     "luogo": 0.1111,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; posizione fissa"
+   ],
+   [
+    "i-qi",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 6/10; accanto a ruolo/parentela"
+   ],
+   [
+    "e-za-za",
+    "luogo",
+    {
+     "comune": 0.2857,
+     "luogo": 0.4286,
+     "persona": 0.2857
+    },
+    "etichette/prima senza numero"
+   ],
+   [
+    "si-do",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 8/11; accanto a ruolo/parentela"
+   ],
+   [
+    "u-ki-ri",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 2/2; accanto a ruolo/parentela"
+   ],
+   [
+    "e-qi",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ],
+   [
+    "ra-de",
+    "persona",
+    {
+     "comune": 0.1333,
+     "luogo": 0.0667,
+     "persona": 0.8
+    },
+    "prima posizione 1/2; accanto a ruolo/parentela"
+   ],
+   [
+    "si-o-na-si-o",
+    "persona",
+    {
+     "comune": 0.2222,
+     "luogo": 0.3333,
+     "persona": 0.4444
+    },
+    "accanto a ruolo/parentela; etichette/prima senza numero"
+   ],
+   [
+    "e-ru",
+    "comune",
+    {
+     "comune": 0.6154,
+     "luogo": 0.0769,
+     "persona": 0.3077
+    },
+    "accanto a ruolo/parentela; comune sicura"
+   ]
+  ],
+  "diagnostica": {
+   "C": 0.8622,
+   "LR": {
+    "A": 1,
+    "C": 1,
+    "I": 1,
+    "N": 1.5,
+    "V": 2,
+    "tot": 3.0
+   },
+   "V": 0.988,
+   "conflitto": null,
+   "formula": [
+    "i-ru",
+    "si-so",
+    "su-zo",
+    "se-za"
+   ],
+   "identita": {
+    "NC": 94,
+    "candidato": null,
+    "famiglia_candidato": null,
+    "pass": {
+     "k1": [],
+     "k2": []
+    },
+    "passati": [],
+    "top_k1": [
+     [
+      "NEL:cmn",
+      "Sino-Tibetan",
+      56,
+      1,
+      0.084,
+      0.081,
+      3.16,
+      [
+       "si-si-u"
+      ]
+     ],
+     [
+      "nomi:cmn",
+      "Sino-Tibetan",
+      56,
+      4,
+      1.793,
+      0.102,
+      1.7,
+      [
+       "o-ke-se",
+       "du-o-ru",
+       "se-ku-a",
+       "si-si-u"
+      ]
+     ],
+     [
+      "NEL:pol",
+      "Indo-European",
+      56,
+      1,
+      0.117,
+      0.11,
+      2.59,
+      [
+       "u-ki-ri"
+      ]
+     ],
+     [
+      "NEL:spa",
+      "Indo-European",
+      56,
+      1,
+      0.128,
+      0.12,
+      2.44,
+      [
+       "a-so-ro"
+      ]
+     ],
+     [
+      "NEL:por",
+      "Indo-European",
+      56,
+      1,
+      0.139,
+      0.13,
+      2.31,
+      [
+       "ka-ra-ru"
+      ]
+     ]
+    ],
+    "top_k2": [
+     [
+      "NEL:kal",
+      "Eskimo-Aleut",
+      22,
+      11,
+      5.634,
+      0.00974,
+      2.69,
+      [
+       "a-su-e-se-ra",
+       "o-pa-o-ru-do",
+       "no-so-so",
+       "ri-ki-so",
+       "se-ki-ki",
+       "se-ra-se"
+      ]
+     ],
+     [
+      "nomi:slv",
+      "Indo-European",
+      22,
+      8,
+      3.462,
+      0.0128,
+      2.72,
+      [
+       "o-pa-o-ru-do",
+       "ka-ra-ru",
+       "ke-i-ra-ru-o",
+       "ri-ki-so",
+       "se-ra-se",
+       "se-ru-a-se"
+      ]
+     ],
+     [
+      "NEL:hye",
+      "Indo-European",
+      22,
+      11,
+      6.467,
+      0.0249,
+      2.25,
+      [
+       "a-su-e-se-ra",
+       "ne-si-ri",
+       "ri-ki-so",
+       "sa-e-so-ke",
+       "se-ki-ki",
+       "se-ra-se"
+      ]
+     ],
+     [
+      "nomi:hye",
+      "Indo-European",
+      22,
+      12,
+      7.901,
+      0.0402,
+      1.99,
+      [
+       "o-pa-o-ru-do",
+       "u-sa-ka-re",
+       "ka-ra-ru",
+       "ke-i-ra-ru-o",
+       "ne-si-ri",
+       "ri-ki-so"
+      ]
+     ],
+     [
+      "nomi:slk",
+      "Indo-European",
+      22,
+      8,
+      4.235,
+      0.0405,
+      2.1,
+      [
+       "a-su-e-se-ra",
+       "ka-ra-ru",
+       "ke-i-ra-ru-o",
+       "ri-ki-so",
+       "se-si-ri",
+       "si-o-na-si-o"
+      ]
+     ]
+    ]
+   },
+   "logo": {
+    "no-so-so": "GRA"
+   },
+   "mancante": [
+    "[ ]"
+   ],
+   "parentela": [
+    "[ ]-qi-zo",
+    "ri-qi-zo"
+   ],
+   "ruoli": [
+    "[ ]-e",
+    "[ ]-qi-zo",
+    "[ ]-ru",
+    "a-[ ]-ze-o",
+    "a-e-ze-o",
+    "e-[ ]",
+    "e-e",
+    "e-ru",
+    "nu-na",
+    "o-a-su",
+    "o-qi",
+    "re",
+    "ri-qi-zo",
+    "si-da"
+   ],
+   "tipi_doc": {
+    "etichetta": 64,
+    "merci": 77,
+    "nomi": 124,
+    "votivo": 7
+   },
+   "totale": [
+    "[ ]-pu",
+    "se-[ ]",
+    "se-pu"
+   ],
+   "zA": -0.13,
+   "zN": 0.843
+  },
+  "famiglia": {
+   "Afro-Asiatic": 0.05556,
+   "Dravidian": 0.05556,
+   "Indo-European": 0.05556,
+   "Japonic": 0.05556,
+   "Kartvelian": 0.05556,
+   "Koreanic": 0.05556,
+   "Sino-Tibetan": 0.05556,
+   "Turkic": 0.05556,
+   "Uralic": 0.05556,
+   "artificiale": 0.5
+  },
+  "lingua": {
+   "arb": 0.055556,
+   "artificiale": 0.5,
+   "azj": 0.018519,
+   "ben": 0.002137,
+   "bul": 0.002137,
+   "ces": 0.002137,
+   "cmn": 0.055556,
+   "dan": 0.002137,
+   "deu": 0.002137,
+   "ekk": 0.018519,
+   "eng": 0.002137,
+   "fin": 0.018519,
+   "fra": 0.002137,
+   "gle": 0.002137,
+   "hin": 0.002137,
+   "hrv": 0.002137,
+   "hun": 0.018519,
+   "hye": 0.002137,
+   "isl": 0.002137,
+   "ita": 0.002137,
+   "jpn": 0.055556,
+   "kat": 0.055556,
+   "kor": 0.055556,
+   "lav": 0.002137,
+   "lit": 0.002137,
+   "nld": 0.002137,
+   "nor": 0.002137,
+   "pol": 0.002137,
+   "por": 0.002137,
+   "ron": 0.002137,
+   "rus": 0.002137,
+   "slk": 0.002137,
+   "slv": 0.002137,
+   "spa": 0.002137,
+   "swe": 0.002137,
+   "tam": 0.055556,
+   "tur": 0.018519,
+   "ukr": 0.002137,
+   "uzn": 0.018519
+  },
+  "significati": [
+   [
+    "i-za",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ra-u",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "a-na-e",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ro",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "si-so",
+    "898_give",
+    "dare e ricevere",
+    0.15,
+    "formula, posizione di verbo"
+   ],
+   [
+    "se-qe-a-i",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "o-a-su",
+    "417_worker",
+    "ruoli e mestieri",
+    0.05,
+    "ricorrente non iniziale nelle liste di nomi"
+   ],
+   [
+    "u-si",
+    "417_worker",
+    "ruoli e mestieri",
+    0.02,
+    "nessuna evidenza"
+   ],
+   [
+    "ri-qi-zo",
+    "204_son",
+    "parentela",
+    0.2031,
+    "N X N"
+   ],
+   [
+    "no-so-so",
+    "176_grain",
+    "cibi e bevande",
+    0.2545,
+    "associata a GRA (p=5.41e-07), s=8/11"
+   ]
+  ]
+ }
+}

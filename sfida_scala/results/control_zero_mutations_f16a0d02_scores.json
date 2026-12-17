@@ -1,0 +1,1298 @@
+{
+ "aggregato": {
+  "B": 0.086284783,
+  "B0": 0.1125,
+  "B0_atteso": 0.1875,
+  "B0_ic90": [
+   0.0625,
+   0.1625
+  ],
+  "B_ic90": [
+   0.02941813305,
+   0.14987967447499997
+  ],
+  "C_log": -0.9367511480433093,
+  "C_log0": -1.0986122886681098,
+  "C_log_ic90": [
+   -0.993199695154344,
+   -0.8806195001819409
+  ],
+  "C_per_classe": {
+   "comune": [
+    40,
+    62
+   ],
+   "luogo": [
+    16,
+    80
+   ],
+   "persona": [
+    52,
+    58
+   ]
+  },
+  "C_quota": 0.54,
+  "C_quota_ic90": [
+   0.485,
+   0.595
+  ],
+  "I_lingua_giusta": 16,
+  "I_n_passa": 16,
+  "I_quota_fam_sbagliata": 0.0,
+  "I_quota_fam_sbagliata_ic90": [
+   0.0,
+   0.0
+  ],
+  "I_quota_passa": 0.8,
+  "I_quota_passa_ic90": [
+   0.65,
+   0.95
+  ],
+  "M": 0.2175,
+  "M0": 0.09,
+  "M0_campo": "merci",
+  "M_brier": 0.03619085275,
+  "M_brier0": 0.15,
+  "M_esatti": 30,
+  "M_esatti_resto": 6,
+  "M_esatti_struttura": 24,
+  "M_fiducia_eccessiva": false,
+  "M_ic90": [
+   0.1825,
+   0.2525
+  ],
+  "M_n": 200,
+  "M_somma_conf": 25.962899999999998,
+  "S_F": -1.282221745937791,
+  "S_F0": -2.3750454209211895,
+  "S_F0_ic90": [
+   -2.484906649788001,
+   -2.2651841920543783
+  ],
+  "S_F_ic90": [
+   -1.4658399333495893,
+   -1.1281164976074487
+  ],
+  "dB": -0.026215217000000002,
+  "dB_ic90": [
+   -0.0395080581,
+   -0.011447547075000014
+  ],
+  "dF": 1.0928236749833984,
+  "dF_ic90": [
+   0.86519086384124,
+   1.3026334781104396
+  ],
+  "dF_reale": 1.1037214237520412,
+  "dF_reale_ic90": [
+   0.9312520487014311,
+   1.2417005777117995
+  ],
+  "dL": 1.3543225272152888,
+  "dL_ic90": [
+   1.0551392564813546,
+   1.6255862011424826
+  ],
+  "dM": 0.1275,
+  "dM_ic90": [
+   0.0875,
+   0.165
+  ],
+  "n": 20,
+  "n_artificiali": 2,
+  "n_reali": 18,
+  "per_gruppo": {
+   "famiglia:Afro-Asiatic": {
+    "C_quota": 0.45,
+    "I_quota_passa": 1.0,
+    "M": 0.325,
+    "P_art_media": 0.0769,
+    "dB": -0.05658639,
+    "dF": 1.4493536637530138,
+    "n": 2
+   },
+   "famiglia:Indo-European": {
+    "C_quota": 0.7,
+    "I_quota_passa": 1.0,
+    "M": 0.15,
+    "P_art_media": 0.15555000000000002,
+    "dB": -0.036328395,
+    "dF": 1.3589276612609549,
+    "n": 2
+   },
+   "famiglia:Japonic": {
+    "C_quota": 0.6,
+    "I_quota_passa": 1.0,
+    "M": 0.25,
+    "P_art_media": 0.127,
+    "dB": -0.04611819,
+    "dF": 1.393427347018243,
+    "n": 2
+   },
+   "famiglia:Kartvelian": {
+    "C_quota": 0.6666666666666666,
+    "I_quota_passa": 1.0,
+    "M": 0.23333333333333334,
+    "P_art_media": 0.08156666666666666,
+    "dB": -0.05580332333333334,
+    "dF": 1.4442637841539223,
+    "n": 3
+   },
+   "famiglia:Sino-Tibetan": {
+    "C_quota": 0.36666666666666664,
+    "I_quota_passa": 0.3333333333333333,
+    "M": 0.3,
+    "P_art_media": 0.28886666666666666,
+    "dB": 0.024892593333333334,
+    "dF": 0.3568560263601171,
+    "n": 3
+   },
+   "famiglia:Turkic": {
+    "C_quota": 0.5,
+    "I_quota_passa": 1.0,
+    "M": 0.275,
+    "P_art_media": 0.23185,
+    "dB": 0.0015465249999999965,
+    "dF": 1.25678392951109,
+    "n": 2
+   },
+   "famiglia:Uralic": {
+    "C_quota": 0.525,
+    "I_quota_passa": 1.0,
+    "M": 0.1125,
+    "P_art_media": 0.116325,
+    "dB": -0.0464419725,
+    "dF": 1.4040420598462515,
+    "n": 4
+   },
+   "famiglia:artificiale": {
+    "C_quota": 0.55,
+    "I_quota_passa": 0.0,
+    "M": 0.15,
+    "P_art_media": 0.2404,
+    "dB": 0.014584319999999984,
+    "dF": -0.04001968717287929,
+    "n": 2
+   },
+   "scenario:artificiale": {
+    "C_quota": 0.55,
+    "I_quota_passa": 0.0,
+    "M": 0.15,
+    "P_art_media": 0.2404,
+    "dB": 0.014584319999999984,
+    "dF": -0.04001968717287929,
+    "n": 2
+   },
+   "scenario:reale": {
+    "C_quota": 0.5388888888888889,
+    "I_quota_passa": 0.8888888888888888,
+    "M": 0.225,
+    "P_art_media": 0.15328888888888892,
+    "dB": -0.03074849888888889,
+    "dF": 1.2186951596674296,
+    "n": 18
+   }
+  },
+  "regole": {
+   "A": "A-neg",
+   "C": "C-pos",
+   "F": "F-pos",
+   "I": "I-ok",
+   "M": "M-indeterminato",
+   "M-struttura": true
+  }
+ },
+ "per_pacchetto": {
+  "P001": {
+   "B": 0.11108889,
+   "B0": 0.0625,
+   "C_giuste": 6,
+   "C_log": -1.1350104058129578,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     4,
+     4
+    ],
+    "luogo": [
+     1,
+     4
+    ],
+    "persona": [
+     1,
+     2
+    ]
+   },
+   "I_candidato": "nomi:uzn",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.943904,
+   "M_conf": 1.328,
+   "M_esatti": 2,
+   "M_esatti_resto": 1,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 3.5,
+   "M_var": 0.48409599999999997,
+   "P_art": 0.3333,
+   "S_F": -1.3609775531361006,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.6974497897573135,
+   "S_L0": -3.58351893845611,
+   "campi_chiave": {
+    "dare e ricevere": 1,
+    "merci": 3,
+    "parentela": 1,
+    "piante": 1,
+    "ruoli e mestieri": 3,
+    "totale": 1
+   },
+   "dB": 0.048588889999999996,
+   "dF": 1.1239290966518998,
+   "dF_reale": 1.2416621335582416,
+   "dL": 1.8860691486987964,
+   "famiglia": "Turkic",
+   "lingua": "uzn",
+   "pacchetto": "P001",
+   "scenario": "reale"
+  },
+  "P002": {
+   "B": 0.005975289999999999,
+   "B0": 0.0625,
+   "C_giuste": 4,
+   "C_log": -0.9802709865673409,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     5
+    ],
+    "luogo": [
+     0,
+     2
+    ],
+    "persona": [
+     3,
+     3
+    ]
+   },
+   "I_candidato": "nomi:hun",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.031924999999999995,
+   "M_conf": 1.205,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 1.0,
+   "M_var": 0.373075,
+   "P_art": 0.0773,
+   "S_F": -1.035947396677918,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.3724111800112948,
+   "S_L0": -3.58351893845611,
+   "campi_chiave": {
+    "animali": 3,
+    "cibi e bevande": 2,
+    "dare e ricevere": 1,
+    "merci": 2,
+    "recipienti": 1,
+    "totale": 1
+   },
+   "dB": -0.05652471,
+   "dF": 1.4489592531100823,
+   "dF_reale": 1.2417283050559287,
+   "dL": 2.211107758444815,
+   "famiglia": "Uralic",
+   "lingua": "hun",
+   "pacchetto": "P002",
+   "scenario": "reale"
+  },
+  "P003": {
+   "B": 0.00591361,
+   "B0": 0.0625,
+   "C_giuste": 6,
+   "C_log": -0.9395741810225638,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     3,
+     5
+    ],
+    "luogo": [
+     3,
+     5
+    ],
+    "persona": [
+     0,
+     0
+    ]
+   },
+   "I_candidato": "nomi:kat",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.030724999999999995,
+   "M_conf": 1.2650000000000001,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 2.0,
+   "M_var": 0.43427499999999997,
+   "P_art": 0.0769,
+   "S_F": -1.0355529860349866,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.0355529860349866,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "cibi e bevande": 1,
+    "dare e ricevere": 1,
+    "merci": 1,
+    "metalli": 1,
+    "piante": 1,
+    "ruoli e mestieri": 2,
+    "tessuti": 2,
+    "totale": 1
+   },
+   "dB": -0.05658639,
+   "dF": 1.4493536637530138,
+   "dF_reale": 1.2416892992872641,
+   "dL": 1.4493536637530138,
+   "famiglia": "Kartvelian",
+   "lingua": "kat",
+   "pacchetto": "P003",
+   "scenario": "reale"
+  },
+  "P004": {
+   "B": 0.59166864,
+   "B0": 0.5625,
+   "C_giuste": 6,
+   "C_log": -0.8194286524941777,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     3,
+     4
+    ],
+    "luogo": [
+     2,
+     4
+    ],
+    "persona": [
+     1,
+     2
+    ]
+   },
+   "I_candidato": null,
+   "I_passa": 0,
+   "M_brier": 0.0488081,
+   "M_conf": 1.3162,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 1.5,
+   "M_var": 0.46739189999999997,
+   "P_art": 0.2308,
+   "S_F": -1.4663337354656492,
+   "S_F0": -1.3862943611198906,
+   "S_L": -1.4663380687939271,
+   "S_L0": -1.3862943611198906,
+   "campi_chiave": {
+    "animali": 1,
+    "cibi e bevande": 2,
+    "merci": 2,
+    "piante": 1,
+    "recipienti": 2,
+    "ruoli e mestieri": 1,
+    "totale": 1
+   },
+   "dB": 0.029168639999999968,
+   "dF": -0.08003937434575858,
+   "dL": -0.08004370767403657,
+   "famiglia": "artificiale",
+   "lingua": null,
+   "pacchetto": "P004",
+   "scenario": "artificiale"
+  },
+  "P005": {
+   "B": 0.01234321,
+   "B0": 0.0625,
+   "C_giuste": 7,
+   "C_log": -0.6732009619537631,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     2
+    ],
+    "luogo": [
+     1,
+     3
+    ],
+    "persona": [
+     5,
+     5
+    ]
+   },
+   "I_candidato": "nomi:hun",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.0399,
+   "M_conf": 1.27,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 2.0,
+   "M_var": 0.4301,
+   "P_art": 0.1111,
+   "S_F": -1.0732954806843198,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.4097677173055327,
+   "S_L0": -3.58351893845611,
+   "campi_chiave": {
+    "cibi e bevande": 1,
+    "merci": 3,
+    "recipienti": 2,
+    "ruoli e mestieri": 2,
+    "tessuti": 1,
+    "totale": 1
+   },
+   "dB": -0.05015679,
+   "dF": 1.4116111691036806,
+   "dF_reale": 1.2416996323864076,
+   "dL": 2.173751221150577,
+   "famiglia": "Uralic",
+   "lingua": "hun",
+   "pacchetto": "P005",
+   "scenario": "reale"
+  },
+  "P006": {
+   "B": 0.01234321,
+   "B0": 0.0625,
+   "C_giuste": 8,
+   "C_log": -0.6546327242530404,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     4,
+     4
+    ],
+    "luogo": [
+     1,
+     3
+    ],
+    "persona": [
+     3,
+     3
+    ]
+   },
+   "I_candidato": "nomi:ita",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.57993449,
+   "M_conf": 1.3643,
+   "M_esatti": 2,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 2,
+   "M_n": 10,
+   "M_punti": 2.0,
+   "M_var": 0.48436550999999994,
+   "P_art": 0.1111,
+   "S_F": -1.0732954806843198,
+   "S_F0": -2.4849066497880004,
+   "S_L": -2.8650549499123747,
+   "S_L0": -4.605170185988091,
+   "campi_chiave": {
+    "cibi e bevande": 1,
+    "dare e ricevere": 1,
+    "merci": 2,
+    "metalli": 2,
+    "piante": 1,
+    "recipienti": 2,
+    "totale": 1
+   },
+   "dB": -0.05015679,
+   "dF": 1.4116111691036806,
+   "dF_reale": 1.2416996323864076,
+   "dL": 1.7401152360757162,
+   "famiglia": "Indo-European",
+   "lingua": "ita",
+   "pacchetto": "P006",
+   "scenario": "reale"
+  },
+  "P007": {
+   "B": 0.01234321,
+   "B0": 0.0625,
+   "C_giuste": 5,
+   "C_log": -1.1518559961644974,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     1
+    ],
+    "luogo": [
+     1,
+     6
+    ],
+    "persona": [
+     3,
+     3
+    ]
+   },
+   "I_candidato": "nomi:jpn",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 1.1884,
+   "M_conf": 1.74,
+   "M_esatti": 3,
+   "M_esatti_resto": 1,
+   "M_esatti_struttura": 2,
+   "M_n": 10,
+   "M_punti": 3.5,
+   "M_var": 0.6516,
+   "P_art": 0.1111,
+   "S_F": -1.0732954806843198,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.0732954806843198,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "cibi e bevande": 3,
+    "dare e ricevere": 1,
+    "mancante": 1,
+    "merci": 1,
+    "ruoli e mestieri": 1,
+    "tessuti": 2,
+    "totale": 1
+   },
+   "dB": -0.05015679,
+   "dF": 1.4116111691036806,
+   "dF_reale": 1.2416996323864076,
+   "dL": 1.4116111691036806,
+   "famiglia": "Japonic",
+   "lingua": "jpn",
+   "pacchetto": "P007",
+   "scenario": "reale"
+  },
+  "P008": {
+   "B": 0.04000000000000001,
+   "B0": 0.0625,
+   "C_giuste": 3,
+   "C_log": -0.9420720282422458,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     4
+    ],
+    "luogo": [
+     0,
+     4
+    ],
+    "persona": [
+     2,
+     2
+    ]
+   },
+   "I_candidato": "NEL:cmn",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.8855031299999999,
+   "M_conf": 2.0251,
+   "M_esatti": 3,
+   "M_esatti_resto": 1,
+   "M_esatti_struttura": 2,
+   "M_n": 10,
+   "M_punti": 4.0,
+   "M_var": 0.8779968699999999,
+   "P_art": 0.2,
+   "S_F": -1.1786624963697712,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.1786559963421461,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "animali": 1,
+    "dare e ricevere": 1,
+    "mancante": 1,
+    "parentela": 1,
+    "recipienti": 1,
+    "ruoli e mestieri": 2,
+    "tessuti": 2,
+    "totale": 1
+   },
+   "dB": -0.022499999999999992,
+   "dF": 1.3062441534182292,
+   "dF_reale": 1.2417056322806581,
+   "dL": 1.3062506534458542,
+   "famiglia": "Sino-Tibetan",
+   "lingua": "cmn",
+   "pacchetto": "P008",
+   "scenario": "reale"
+  },
+  "P009": {
+   "B": 0.00591361,
+   "B0": 0.0625,
+   "C_giuste": 5,
+   "C_log": -1.0641444396814528,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     0,
+     2
+    ],
+    "luogo": [
+     1,
+     4
+    ],
+    "persona": [
+     4,
+     4
+    ]
+   },
+   "I_candidato": "nomi:arb",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.29209999999999997,
+   "M_conf": 1.79,
+   "M_esatti": 2,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 2,
+   "M_n": 10,
+   "M_punti": 3.5,
+   "M_var": 0.6979,
+   "P_art": 0.0769,
+   "S_F": -1.0355529860349866,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.0355529860349866,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "mancante": 1,
+    "merci": 4,
+    "recipienti": 1,
+    "ruoli e mestieri": 3,
+    "totale": 1
+   },
+   "dB": -0.05658639,
+   "dF": 1.4493536637530138,
+   "dF_reale": 1.2416892992872641,
+   "dL": 1.4493536637530138,
+   "famiglia": "Afro-Asiatic",
+   "lingua": "arb",
+   "pacchetto": "P009",
+   "scenario": "reale"
+  },
+  "P010": {
+   "B": 0.02042041,
+   "B0": 0.0625,
+   "C_giuste": 7,
+   "C_log": -0.7434869465170101,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     4,
+     4
+    ],
+    "luogo": [
+     0,
+     3
+    ],
+    "persona": [
+     3,
+     3
+    ]
+   },
+   "I_candidato": "nomi:jpn",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.26028436,
+   "M_conf": 0.7606,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 1.5,
+   "M_var": 0.50031564,
+   "P_art": 0.1429,
+   "S_F": -1.1096631248551947,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.1096631248551947,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "animali": 1,
+    "cibi e bevande": 1,
+    "mancante": 1,
+    "merci": 3,
+    "piante": 1,
+    "ruoli e mestieri": 1,
+    "tessuti": 2
+   },
+   "dB": -0.04207959,
+   "dF": 1.3752435249328057,
+   "dF_reale": 1.2417621335583249,
+   "dL": 1.3752435249328057,
+   "famiglia": "Japonic",
+   "lingua": "jpn",
+   "pacchetto": "P010",
+   "scenario": "reale"
+  },
+  "P011": {
+   "B": 0.00591361,
+   "B0": 0.0625,
+   "C_giuste": 7,
+   "C_log": -0.7961487517752296,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     2
+    ],
+    "luogo": [
+     0,
+     1
+    ],
+    "persona": [
+     6,
+     7
+    ]
+   },
+   "I_candidato": "nomi:kat",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.024759439999999997,
+   "M_conf": 1.2212,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 2.0,
+   "M_var": 0.39644056,
+   "P_art": 0.0769,
+   "S_F": -1.0355529860349866,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.0355529860349866,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "animali": 1,
+    "dare e ricevere": 1,
+    "merci": 2,
+    "piante": 1,
+    "recipienti": 1,
+    "ruoli e mestieri": 2,
+    "tessuti": 1,
+    "totale": 1
+   },
+   "dB": -0.05658639,
+   "dF": 1.4493536637530138,
+   "dF_reale": 1.2416892992872641,
+   "dL": 1.4493536637530138,
+   "famiglia": "Kartvelian",
+   "lingua": "kat",
+   "pacchetto": "P011",
+   "scenario": "reale"
+  },
+  "P012": {
+   "B": 0.11108889,
+   "B0": 0.0625,
+   "C_giuste": 3,
+   "C_log": -1.0685311009864926,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     4
+    ],
+    "luogo": [
+     0,
+     4
+    ],
+    "persona": [
+     2,
+     2
+    ]
+   },
+   "I_candidato": null,
+   "I_passa": 0,
+   "M_brier": 0.6237016500000001,
+   "M_conf": 1.4923,
+   "M_esatti": 2,
+   "M_esatti_resto": 1,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 3.0,
+   "M_var": 0.59639835,
+   "P_art": 0.3333,
+   "S_F": -2.6027446869569393,
+   "S_F0": -2.4849066497880004,
+   "S_L": -2.602690685444884,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "cibi e bevande": 1,
+    "merci": 2,
+    "parentela": 1,
+    "piante": 1,
+    "recipienti": 1,
+    "ruoli e mestieri": 2,
+    "tessuti": 1,
+    "totale": 1
+   },
+   "dB": 0.048588889999999996,
+   "dF": -0.11783803716893892,
+   "dF_reale": -0.00010500026259707695,
+   "dL": -0.11778403565688356,
+   "famiglia": "Sino-Tibetan",
+   "lingua": "cmn",
+   "pacchetto": "P012",
+   "scenario": "reale"
+  },
+  "P013": {
+   "B": 0.00591361,
+   "B0": 0.0625,
+   "C_giuste": 7,
+   "C_log": -0.8413568693025167,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     3,
+     3
+    ],
+    "luogo": [
+     2,
+     5
+    ],
+    "persona": [
+     2,
+     2
+    ]
+   },
+   "I_candidato": "nomi:hun",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.03332523,
+   "M_conf": 1.2611,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 1.0,
+   "M_var": 0.42777476999999997,
+   "P_art": 0.0769,
+   "S_F": -1.0355529860349866,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.372024659323682,
+   "S_L0": -3.58351893845611,
+   "campi_chiave": {
+    "animali": 3,
+    "cibi e bevande": 1,
+    "merci": 3,
+    "recipienti": 1,
+    "tessuti": 1,
+    "totale": 1
+   },
+   "dB": -0.05658639,
+   "dF": 1.4493536637530138,
+   "dF_reale": 1.2416892992872641,
+   "dL": 2.211494279132428,
+   "famiglia": "Uralic",
+   "lingua": "hun",
+   "pacchetto": "P013",
+   "scenario": "reale"
+  },
+  "P014": {
+   "B": 0.5625,
+   "B0": 0.5625,
+   "C_giuste": 5,
+   "C_log": -0.8618418952246687,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     3,
+     3
+    ],
+    "luogo": [
+     0,
+     4
+    ],
+    "persona": [
+     2,
+     3
+    ]
+   },
+   "I_candidato": null,
+   "I_passa": 0,
+   "M_brier": 0.2572,
+   "M_conf": 0.74,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 1.5,
+   "M_var": 0.4828,
+   "P_art": 0.25,
+   "S_F": -1.3862943611198906,
+   "S_F0": -1.3862943611198906,
+   "S_L": -1.3862943611198906,
+   "S_L0": -1.3862943611198906,
+   "campi_chiave": {
+    "animali": 1,
+    "cibi e bevande": 1,
+    "dare e ricevere": 2,
+    "mancante": 1,
+    "merci": 1,
+    "metalli": 1,
+    "piante": 1,
+    "ruoli e mestieri": 1,
+    "tessuti": 1
+   },
+   "dB": 0.0,
+   "dF": 0.0,
+   "dL": 0.0,
+   "famiglia": "artificiale",
+   "lingua": null,
+   "pacchetto": "P014",
+   "scenario": "artificiale"
+  },
+  "P015": {
+   "B": 0.008262809999999999,
+   "B0": 0.0625,
+   "C_giuste": 7,
+   "C_log": -0.9401620682368586,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     1
+    ],
+    "luogo": [
+     1,
+     4
+    ],
+    "persona": [
+     5,
+     5
+    ]
+   },
+   "I_candidato": "nomi:kat",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.2663,
+   "M_conf": 1.61,
+   "M_esatti": 2,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 2,
+   "M_n": 10,
+   "M_punti": 3.0,
+   "M_var": 0.5437,
+   "P_art": 0.0909,
+   "S_F": -1.0508226248322612,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.0508226248322612,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "animali": 3,
+    "cibi e bevande": 1,
+    "mancante": 1,
+    "piante": 1,
+    "recipienti": 1,
+    "ruoli e mestieri": 1,
+    "tessuti": 1,
+    "totale": 1
+   },
+   "dB": -0.054237190000000005,
+   "dF": 1.4340840249557392,
+   "dF_reale": 1.2417021323582829,
+   "dL": 1.4340840249557392,
+   "famiglia": "Kartvelian",
+   "lingua": "kat",
+   "pacchetto": "P015",
+   "scenario": "reale"
+  },
+  "P016": {
+   "B": 0.017004159999999997,
+   "B0": 0.0625,
+   "C_giuste": 4,
+   "C_log": -0.9977395366035559,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     3
+    ],
+    "luogo": [
+     0,
+     4
+    ],
+    "persona": [
+     3,
+     3
+    ]
+   },
+   "I_candidato": "nomi:tur",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.04089999999999999,
+   "M_conf": 1.29,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 2.0,
+   "M_var": 0.4491,
+   "P_art": 0.1304,
+   "S_F": -1.09526788741772,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.431743712025636,
+   "S_L0": -3.58351893845611,
+   "campi_chiave": {
+    "animali": 3,
+    "cibi e bevande": 1,
+    "metalli": 1,
+    "piante": 2,
+    "ruoli e mestieri": 2,
+    "totale": 1
+   },
+   "dB": -0.04549584,
+   "dF": 1.3896387623702804,
+   "dF_reale": 1.241678633093637,
+   "dL": 2.151775226430474,
+   "famiglia": "Turkic",
+   "lingua": "tur",
+   "pacchetto": "P016",
+   "scenario": "reale"
+  },
+  "P017": {
+   "B": 0.11108889,
+   "B0": 0.0625,
+   "C_giuste": 5,
+   "C_log": -0.9635487916255462,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     4,
+     4
+    ],
+    "luogo": [
+     1,
+     5
+    ],
+    "persona": [
+     0,
+     1
+    ]
+   },
+   "I_candidato": null,
+   "I_passa": 0,
+   "M_brier": 0.66993066,
+   "M_conf": 1.2734,
+   "M_esatti": 2,
+   "M_esatti_resto": 1,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 2.0,
+   "M_var": 0.42246933999999997,
+   "P_art": 0.3333,
+   "S_F": -2.6027446869569393,
+   "S_F0": -2.4849066497880004,
+   "S_L": -2.602690685444884,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "animali": 1,
+    "cibi e bevande": 1,
+    "merci": 2,
+    "parentela": 1,
+    "piante": 2,
+    "recipienti": 1,
+    "tessuti": 1,
+    "totale": 1
+   },
+   "dB": 0.048588889999999996,
+   "dF": -0.11783803716893892,
+   "dF_reale": -0.00010500026259707695,
+   "dL": -0.11778403565688356,
+   "famiglia": "Sino-Tibetan",
+   "lingua": "cmn",
+   "pacchetto": "P017",
+   "scenario": "reale"
+  },
+  "P018": {
+   "B": 0.04000000000000001,
+   "B0": 0.0625,
+   "C_giuste": 3,
+   "C_log": -1.2492752293076506,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     2
+    ],
+    "luogo": [
+     1,
+     7
+    ],
+    "persona": [
+     1,
+     1
+    ]
+   },
+   "I_candidato": "nomi:hun",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.07644449,
+   "M_conf": 0.6757,
+   "M_esatti": 0,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 0,
+   "M_n": 10,
+   "M_punti": 0.5,
+   "M_var": 0.59925551,
+   "P_art": 0.2,
+   "S_F": -1.1786624963697712,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.515128232963359,
+   "S_L0": -3.58351893845611,
+   "campi_chiave": {
+    "animali": 1,
+    "cibi e bevande": 1,
+    "merci": 1,
+    "metalli": 1,
+    "parentela": 1,
+    "piante": 1,
+    "recipienti": 2,
+    "ruoli e mestieri": 2
+   },
+   "dB": -0.022499999999999992,
+   "dF": 1.3062441534182292,
+   "dF_reale": 1.2417056322806581,
+   "dL": 2.068390705492751,
+   "famiglia": "Uralic",
+   "lingua": "hun",
+   "pacchetto": "P018",
+   "scenario": "reale"
+  },
+  "P019": {
+   "B": 0.00591361,
+   "B0": 0.0625,
+   "C_giuste": 4,
+   "C_log": -1.0501601415505424,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     2,
+     3
+    ],
+    "luogo": [
+     0,
+     5
+    ],
+    "persona": [
+     2,
+     2
+    ]
+   },
+   "I_candidato": "nomi:arb",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.9198999999999999,
+   "M_conf": 1.17,
+   "M_esatti": 2,
+   "M_esatti_resto": 1,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 3.0,
+   "M_var": 0.35009999999999997,
+   "P_art": 0.0769,
+   "S_F": -1.0355529860349866,
+   "S_F0": -2.4849066497880004,
+   "S_L": -1.0355529860349866,
+   "S_L0": -2.4849066497880004,
+   "campi_chiave": {
+    "animali": 1,
+    "merci": 3,
+    "metalli": 1,
+    "ruoli e mestieri": 3,
+    "tessuti": 1,
+    "totale": 1
+   },
+   "dB": -0.05658639,
+   "dF": 1.4493536637530138,
+   "dF_reale": 1.2416892992872641,
+   "dL": 1.4493536637530138,
+   "famiglia": "Afro-Asiatic",
+   "lingua": "arb",
+   "pacchetto": "P019",
+   "scenario": "reale"
+  },
+  "P020": {
+   "B": 0.04000000000000001,
+   "B0": 0.0625,
+   "C_giuste": 6,
+   "C_log": -0.8625812535440751,
+   "C_n": 10,
+   "C_per_classe": {
+    "comune": [
+     1,
+     2
+    ],
+    "luogo": [
+     1,
+     3
+    ],
+    "persona": [
+     4,
+     5
+    ]
+   },
+   "I_candidato": "nomi:dan",
+   "I_famiglia_giusta": 1,
+   "I_lingua_giusta": 1,
+   "I_passa": 1,
+   "M_brier": 0.024224999999999993,
+   "M_conf": 1.165,
+   "M_esatti": 1,
+   "M_esatti_resto": 0,
+   "M_esatti_struttura": 1,
+   "M_n": 10,
+   "M_punti": 1.0,
+   "M_var": 0.340775,
+   "P_art": 0.2,
+   "S_F": -1.1786624963697712,
+   "S_F0": -2.4849066497880004,
+   "S_L": -2.970415465570201,
+   "S_L0": -4.605170185988091,
+   "campi_chiave": {
+    "animali": 3,
+    "cibi e bevande": 1,
+    "merci": 1,
+    "metalli": 1,
+    "piante": 1,
+    "tessuti": 2,
+    "totale": 1
+   },
+   "dB": -0.022499999999999992,
+   "dF": 1.3062441534182292,
+   "dF_reale": 1.2417056322806581,
+   "dL": 1.6347547204178898,
+   "famiglia": "Indo-European",
+   "lingua": "dan",
+   "pacchetto": "P020",
+   "scenario": "reale"
+  }
+ }
+}

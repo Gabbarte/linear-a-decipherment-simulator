@@ -36,6 +36,7 @@ dose_distance_wrong/  dose-distance curve against the 24 wrong lexicons, structu
 meaning_bilingual/  bilingual of meanings: how many glossed words identify a relative in Linear B spelling (NorthEuraLex, 13 Dec 2026)
 eteocretan/  Eteocretan against Linear A in Linear B spelling: words with certain division, syllable distribution, Greek control (16 Dec 2026)
 unicity/  Shannon's unicity distance for Linear A: redundancy in Linear B spelling, key scenarios, comparison with the measured curves (17 Dec 2026)
+sfida_scala/  blind decipherment challenge at scale: generator v3, frozen decipherer and scorer, protocol for N = 50 random deformed languages (17 Dec 2026; test set not yet run)
 results/    aggregated results (JSON) of the experiments above
 data/       (not included) corpora and lexica, downloaded as described below
 ```
