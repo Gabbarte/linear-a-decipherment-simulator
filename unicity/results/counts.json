@@ -1,0 +1,53 @@
+{
+ "LB_all_mean_syll_per_word": 3.1997037960869905,
+ "LB_all_tokens": 12829,
+ "T_LA_syll_types": 48,
+ "T_LA_syllables": 2147,
+ "T_LA_tokens": 720,
+ "T_LA_type_lengths": {
+  "2": 133,
+  "3": 204,
+  "4": 104,
+  "5": 35,
+  "6": 9,
+  "7": 4,
+  "8": 1,
+  "16": 1
+ },
+ "T_LA_types": 491,
+ "T_LB_cons_classes": [
+  "",
+  "A",
+  "D",
+  "J",
+  "K",
+  "M",
+  "N",
+  "P",
+  "R",
+  "S",
+  "T",
+  "W"
+ ],
+ "T_LB_syll_types": 53,
+ "T_LB_syllables": 29832,
+ "T_LB_tokens": 8985,
+ "commits": {
+  "lineara": "9c81beb 2026-09-28 19:14:54 +0100",
+  "linearb": "84e0b00 2026-02-19 19:57:39 +0000",
+  "northeuralex": "e9a8119 2024-08-08 12:24:13 +0200"
+ },
+ "la_docs_with_words": 545,
+ "la_documents": 1718,
+ "la_fragments": 419,
+ "la_signs_all": 3956,
+ "la_signs_whole": 2800,
+ "la_word_tokens_all": 1349,
+ "la_word_tokens_whole": 930,
+ "nnn_occ_all": 272,
+ "nnn_occ_whole": 213,
+ "nnn_types_all": 76,
+ "nnn_types_whole": 67,
+ "sign_types_all": 139,
+ "sign_types_whole": 130
+}
