@@ -1,7 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-generatore_v3.py — Lineare A, sfida alla cieca in scala (F16, 17/12/2026).
+generatore_v3.py — Lineare A, sfida alla cieca in scala (F16, 17/12/2026). Versione 3.1.
+
+v3.1 (17/12 sera, dopo la revisione R2 del commit 9b947b0: NON APPROVATO 11, 14, 18, 20):
+  - rifiuta di girare con python -O (gli assert sono protezioni);
+  - la prova vera richiede --repo, con origin uguale al repository ufficiale, allineato a
+    origin/main prima di partire; N fissato nel codice (N_PROVA);
+  - ogni tentativo scrive "inizio" (push) prima di generare e "fallito" se si interrompe;
+    chiavi e stato vengono committati PRIMA del punteggio, che si calcola per ultimo:
+    chi esegue non vede punteggi prima che il blocco sia chiuso nel registro;
+  - una voce che dopo i cambi resta senza vocali fa passare al giro successivo invece di
+    fermare il blocco;
+  - controllo sintattico anche dell'esame pubblico (intestazioni fisse);
+  - nell'impegno anche le versioni di python, numpy, scipy.
 
 Da generatore-v2.py (SHA-256 6a4ec879...) con queste sole modifiche (F16a, ognuna
 con un assert):
@@ -13,20 +25,20 @@ con un assert):
   (c) in modalità prova lo stesso processo, dopo aver scritto lo zip pubblico, lancia
       decifra.py sui file pubblici, scrive le consegne e il loro hash (e, con --repo, ne
       fa il commit e il push) PRIMA di passare le chiavi a correggi.py; poi scrive chiavi,
-      punteggi e lo zip dei risultati.
+      punteggi (dalla v3.1: chiavi e stato prima del punteggio).
   (d) requisiti 1-11 della v2 invariati, salvo una conseguenza dichiarata di (a): con N
       maggiore delle 38 lingue ammesse le lingue non possono essere tutte diverse;
       l'estrazione diventa indipendente per pacchetto (dal seme del pacchetto):
       artificiale con p = 1/4, altrimenti famiglia uniforme tra le 9, poi lingua uniforme
       dentro la famiglia. È il priore usato dal decifratore.
-  (e) esecuzione a blocchi (--blocco, --n-blocco): ogni blocco estrae i suoi semi da
+  (e) esecuzione a blocchi (--n-blocco): ogni blocco estrae i suoi semi da
       os.urandom; un registro dei tentativi (con --repo, su GitHub) rifiuta di ripartire
       se la prova è già completa e annota ogni tentativo, anche fallito.
 
 Uso (sviluppo):
     python generatore_v3.py --sviluppo <esadecimale> --n 20 --uscita <cartella>
 Uso (prova, Claude o Gabriele; vedi sfida-scala.md):
-    python generatore_v3.py --prova-vera --n <N> --uscita <cartella> [--repo <clone>]
+    python generatore_v3.py --prova-vera --n 50 --uscita <cartella> --cache <cartella> --repo <clone ufficiale>
 Il resto di questo testo è quello della v2.
 
 --- testo della v2 ---
@@ -149,6 +161,17 @@ SHA_FILE = {
 SHA_SERBATOI_NOMI = 'a18784a8f69195735dc3566471e36920fcc124474277775e961c4f84a3e6e66b'
 
 import os, sys, io, re, csv, json, hashlib, random, zipfile, unicodedata, argparse, subprocess, urllib.request
+
+
+def esigi(cond, msg):
+    """Controllo che resta attivo anche con python -O (v3.1)."""
+    if not cond:
+        raise SystemExit('FERMO: ' + msg)
+
+
+esigi(not sys.flags.optimize, 'non eseguire con python -O: gli assert sono controlli della prova')
+REPO_UFFICIALE = 'github.com/Gabbarte/linear-a-decipherment-simulator'
+N_PROVA = 50                       # fissato nel protocollo (sfida-scala.md, §4)
 
 # ============================================================================
 # SILLABARIO, LOGOGRAMMI (prompt H1, passo 2-3)
@@ -1057,6 +1080,22 @@ def controlla_corpus_pubblico(testo):
             assert (RE_PAROLA.match(x) or x.isdigit() or x in LOGOGRAMMI or (x == '[...]' and i == len(t) - 1)), (x, riga)
 
 
+def controlla_esame_pubblico(testo):
+    """v3.1: l'esame contiene solo le due intestazioni fisse e righe "numero parola"."""
+    righe = testo.split('\n')
+    esigi(righe[-1] == '', 'esame senza a capo finale')
+    righe = righe[:-1]
+    esigi(len(righe) == 22, 'esame: righe %d' % len(righe))
+    esigi(righe[0] == 'PAROLE DA GLOSSARE', 'esame: intestazione 1')
+    esigi(righe[11] == 'PAROLE DA CLASSIFICARE (persona, luogo, parola comune)', 'esame: intestazione 2')
+    for i, r in enumerate(righe[1:11], 1):
+        n, w = r.split(' ', 1)
+        esigi(n == str(i) and RE_PAROLA.match(w) is not None, 'esame: ' + r)
+    for i, r in enumerate(righe[12:22], 1):
+        n, w = r.split(' ', 1)
+        esigi(n == str(i) and RE_PAROLA.match(w) is not None, 'esame: ' + r)
+
+
 def parole_intere(testo):
     """Conteggio delle forme intere (senza segni perduti) nel corpus pubblicato."""
     from collections import Counter
@@ -1154,11 +1193,19 @@ def costruisci_pacchetto(k, seme, D, lingua_id, zero=False):
             perm[s] = scelti[(i + 1) % len(scelti)]      # un ciclo: ogni segno scelto cambia
         assert sorted(perm.values()) == sorted(SILLABARIO)        # permutazione vera
         assert sum(perm[s] != s for s in SILLABARIO) == n_sc <= int(QUOTA_SCAMBI_MAX * 60)
+        vuota = False
         for x in voci:
             x['dopo_cambi'] = applica_cambi(x['ridotta'], cambi)
             x['valori_veri'] = scrivi(x['dopo_cambi'])
             x['scritta'] = '-'.join(perm[s] for s in x['valori_veri'])
-            assert x['scritta'] and all(s in SILLABARIO for s in x['scritta'].split('-'))   # nessuna voce vuota
+            if not x['scritta']:
+                vuota = True
+                continue
+            assert all(s in SILLABARIO for s in x['scritta'].split('-'))
+        if vuota:                     # v3.1: voce senza vocali dopo i cambi -> giro successivo
+            ultimo_errore = 'voce vuota dopo i cambi'
+            continue
+        assert all(x['scritta'] for x in voci)                                     # nessuna voce vuota
         # omografi: forma scritta uguale a quella di un'altra voce (lessico, persone, luoghi)
         cnt = Counter(x['scritta'] for x in voci)
         for x in voci:
@@ -1365,6 +1412,8 @@ def costruisci(D, numeri, semi, sha_generatore, zero=False):
     for nome, b in file_pubblici.items():
         if nome.endswith('_corpus.txt'):
             controlla_corpus_pubblico(b.decode('utf-8'))
+        if nome.endswith('_esame.txt'):
+            controlla_esame_pubblico(b.decode('utf-8'))
     zip_bytes = zip_deterministico(file_pubblici)
     sha_zip = sha(zip_bytes)
     comuni = {'sha256_zip': sha_zip, 'sha256_generatore': sha_generatore,
@@ -1390,7 +1439,7 @@ def leggi_zip(zip_bytes):
 # ============================================================================
 def git(repo, *args):
     r = subprocess.run(['git', '-C', repo] + list(args), capture_output=True, text=True)
-    assert r.returncode == 0, 'git %s: %s' % (' '.join(args), r.stderr[-500:])
+    esigi(r.returncode == 0, 'git %s: %s' % (' '.join(args), r.stderr[-500:]))
     return r.stdout
 
 
@@ -1409,8 +1458,8 @@ def ora():
 # ============================================================================
 # MAIN
 # ============================================================================
-SHA_DECIFRA = 'd99bcec690da3ddf45d02c33f5930226e1cd67ca05cb919d551ea3a12864f817'      # fissati al congelamento (sfida-scala.md)
-SHA_CORREGGI = 'e54f39fe12813830f3ff2b9f587ceb5dcc7b226d0eeccbd3ec569f30a737c045'
+SHA_DECIFRA = '5f9d1e55f22e0b98482a93b5c54724d351bbbf9d5c4b323165d0790cec19ce86'      # fissati al congelamento (sfida-scala.md)
+SHA_CORREGGI = 'ab9f74b4da7d94cc0cfb2d2d5e8ea6e3e31936f55bcab1bd51a948c8a42cd8b4'
 
 
 def main():
@@ -1455,89 +1504,101 @@ def main():
         print('sviluppo: %d pacchetti in %s; SHA-256 generatore %s; zip %s' % (len(numeri), cart, sha_gen, sha(zb)))
         return
 
-    # ---------------- modalità prova ----------------
+    # ---------------- modalità prova (v3.1) ----------------
+    esigi(a.repo is not None, 'la prova richiede --repo (registro durevole su GitHub)')
+    url = git(a.repo, 'remote', 'get-url', 'origin').strip()
+    url_n = url.lower().replace('https://', '').replace('http://', '').replace('git@github.com:', 'github.com/')
+    url_n = url_n[:-4] if url_n.endswith('.git') else url_n
+    if a.collaudo_prova:
+        esigi(url_n != REPO_UFFICIALE.lower() and 'linear-a-decipherment-simulator' not in url_n,
+              'il collaudo non scrive nel repository vero')
+    else:
+        esigi(url_n == REPO_UFFICIALE.lower(), 'origin non è il repository ufficiale: ' + url)
+        esigi(a.n == N_PROVA, 'N diverso da quello fissato nel protocollo (%d)' % N_PROVA)
+    git(a.repo, 'fetch', '-q', 'origin', 'main')
+    esigi(git(a.repo, 'rev-parse', 'HEAD').strip() == git(a.repo, 'rev-parse', 'origin/main').strip(),
+          'il clone non è allineato a origin/main: fare git pull prima')
     sys.path.insert(0, qui)
     for nome, atteso in (('decifra.py', SHA_DECIFRA), ('correggi.py', SHA_CORREGGI)):
         h = sha(open(os.path.join(qui, nome), 'rb').read())
-        assert atteso is not None and h == atteso, 'file non congelato o cambiato: %s %s' % (nome, h)
-    import decifra, correggi
-    cart = os.path.join(a.uscita, 'prova')
-    os.makedirs(cart, exist_ok=True)
-    reg_dir = os.path.join(a.repo, 'sfida_scala', 'prova') if a.repo else cart
+        esigi(atteso is not None and h == atteso, 'file non congelato o cambiato: %s %s' % (nome, h))
+    import decifra, correggi, numpy, scipy
+    reg_dir = os.path.join(a.repo, 'sfida_scala', 'prova')
     os.makedirs(reg_dir, exist_ok=True)
-    if a.collaudo_prova:
-        assert a.repo, '--collaudo-prova richiede un repository di collaudo'
-        url = git(a.repo, 'remote', 'get-url', 'origin')
-        assert 'linear-a-decipherment-simulator' not in url, 'il collaudo non scrive nel repository vero'
     p_stato = os.path.join(reg_dir, 'stato.json')
     p_reg = os.path.join(reg_dir, 'registro_tentativi.tsv')
     stato = json.load(open(p_stato)) if os.path.exists(p_stato) else {'n': a.n, 'fatti': 0, 'blocchi': []}
     if stato['n'] != a.n or stato['fatti'] >= stato['n']:      # tentativo rifiutato: resta nel registro
         open(p_reg, 'a').write('\t'.join([ora(), 'rifiutato', 'n %d, fatti %d su %d' % (a.n, stato['fatti'], stato['n']),
                                           sha_gen]) + '\n')
-        if a.repo:
-            commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo rifiutato')
-    assert stato['n'] == a.n, 'N diverso da quello della prova già iniziata'
-    assert stato['fatti'] < stato['n'], 'prova già completa: non si riparte'
+        commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo rifiutato')
+    esigi(stato['n'] == a.n, 'N diverso da quello della prova già iniziata')
+    esigi(stato['fatti'] < stato['n'], 'prova già completa: non si riparte')
     k0 = stato['fatti'] + 1
     nb = min(a.n_blocco or (a.n - stato['fatti']), a.n - stato['fatti'])
     blocco = len(stato['blocchi']) + 1
     tentativo = sum(1 for r in (open(p_reg) if os.path.exists(p_reg) else []) if '\tinizio\t' in r) + 1
-    riga = '\t'.join([ora(), 'blocco %d' % blocco, 'tentativo %d' % tentativo, 'P%03d-P%03d' % (k0, k0 + nb - 1), 'inizio',
-                      sha_gen, SHA_DECIFRA, SHA_CORREGGI]) + '\n'
-    open(p_reg, 'a').write(riga)
-    if a.repo:                                         # il tentativo è pubblico prima di generare
-        commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo, blocco %d (P%03d-P%03d)' % (blocco, k0, k0 + nb - 1))
-    numeri = list(range(k0, k0 + nb))
-    if a.collaudo_prova:
-        base = hashlib.sha256(b'collaudo|' + bytes.fromhex(a.collaudo_prova)).digest()
-        semi = [hashlib.sha256(base + k.to_bytes(2, 'big')).digest() for k in numeri]
-    else:
-        semi = [os.urandom(32) for _ in numeri]
-    zb, ch, _ = costruisci(D, numeri, semi, sha_gen)
-    zb2, ch2, _ = costruisci(D, numeri, semi, sha_gen)
-    assert zb == zb2 and ch == ch2, 'rigenerazione dagli stessi semi: byte diversi'
-    del semi
-    bdir = os.path.join(reg_dir, 'tentativo_%02d' % tentativo)
-    assert not os.path.exists(bdir), 'cartella del tentativo già presente'
-    os.makedirs(bdir, exist_ok=True)
-    open(os.path.join(bdir, 'pubblico.zip'), 'wb').write(zb)
-    # decifrazione: solo dai file pubblici riletti dallo zip; le chiavi restano in memoria
-    pub = leggi_zip(zb)
-    stato_dec = decifra.prepara(CARTELLA_CACHE)
-    consegne = {}
-    for k in numeri:
-        sig = 'P%03d' % k
-        consegne[sig] = decifra.decifra(stato_dec, pub[sig + '_corpus.txt'].decode('utf-8'),
-                                        pub[sig + '_esame.txt'].decode('utf-8'))
-    cb = canonico(consegne)
-    open(os.path.join(bdir, 'consegne.json'), 'wb').write(cb)
-    hashes = {'sha256_generatore': sha_gen, 'sha256_decifra': SHA_DECIFRA, 'sha256_correggi': SHA_CORREGGI,
-              'sha256_zip': sha(zb), 'sha256_consegne': sha(cb),
-              'sha256_chiavi': {s: sha(b) for s, b in ch.items()}}
-    open(os.path.join(bdir, 'impegni.json'), 'w').write(json.dumps(hashes, indent=1, sort_keys=True))
-    if a.repo:                                         # consegne e impegni pubblici PRIMA del punteggio
-        commit_e_push(a.repo, [bdir], 'sfida_scala: consegne del blocco %d, prima del punteggio' % blocco)
-    # punteggio con le chiavi in memoria
-    punti = {}
-    for sig in consegne:
-        punti[sig] = correggi.punteggia(consegne[sig], json.loads(ch[sig].decode('utf-8')))
-    open(os.path.join(bdir, 'punteggi.json'), 'w').write(json.dumps(punti, indent=1, sort_keys=True, ensure_ascii=False))
-    kdir = os.path.join(bdir, 'chiavi')
-    os.makedirs(kdir, exist_ok=True)
-    for sig, b in ch.items():
-        open(os.path.join(kdir, sig + '.json'), 'wb').write(b)
-    stato['fatti'] += nb
-    stato['blocchi'].append({'blocco': blocco, 'tentativo': tentativo, 'cartella': os.path.basename(bdir),
-                             'pacchetti': 'P%03d-P%03d' % (k0, k0 + nb - 1),
-                             'sha256_consegne': sha(cb), 'sha256_zip': sha(zb)})
-    open(p_stato, 'w').write(json.dumps(stato, indent=1, sort_keys=True))
-    open(p_reg, 'a').write('\t'.join([ora(), 'blocco %d' % blocco, 'tentativo %d' % tentativo, 'P%03d-P%03d' % (k0, k0 + nb - 1), 'completato',
-                                      sha(cb)]) + '\n')
-    if a.repo:
-        commit_e_push(a.repo, [bdir, p_stato, p_reg], 'sfida_scala: chiavi e punteggi del blocco %d' % blocco)
-    print('blocco %d: P%03d-P%03d; consegne %s; fatti %d su %d' % (blocco, k0, k0 + nb - 1, sha(cb), stato['fatti'], stato['n']))
-
+    etichetta = ['blocco %d' % blocco, 'tentativo %d' % tentativo, 'P%03d-P%03d' % (k0, k0 + nb - 1)]
+    open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['inizio', sha_gen, SHA_DECIFRA, SHA_CORREGGI]) + '\n')
+    commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo %d, blocco %d (P%03d-P%03d)' % (tentativo, blocco, k0, k0 + nb - 1))
+    fase = 'generazione'
+    try:
+        numeri = list(range(k0, k0 + nb))
+        if a.collaudo_prova:
+            base = hashlib.sha256(b'collaudo|' + bytes.fromhex(a.collaudo_prova)).digest()
+            semi = [hashlib.sha256(base + k.to_bytes(2, 'big')).digest() for k in numeri]
+        else:
+            semi = [os.urandom(32) for _ in numeri]
+        zb, ch, _ = costruisci(D, numeri, semi, sha_gen)
+        zb2, ch2, _ = costruisci(D, numeri, semi, sha_gen)
+        esigi(zb == zb2 and ch == ch2, 'rigenerazione dagli stessi semi: byte diversi')
+        del semi
+        bdir = os.path.join(reg_dir, 'tentativo_%02d' % tentativo)
+        esigi(not os.path.exists(bdir), 'cartella del tentativo già presente')
+        os.makedirs(bdir)
+        open(os.path.join(bdir, 'pubblico.zip'), 'wb').write(zb)
+        fase = 'decifrazione'
+        pub = leggi_zip(zb)                    # il decifratore vede solo i file pubblici
+        stato_dec = decifra.prepara(CARTELLA_CACHE)
+        consegne = {}
+        for k in numeri:
+            sig = 'P%03d' % k
+            consegne[sig] = decifra.decifra(stato_dec, pub[sig + '_corpus.txt'].decode('utf-8'),
+                                            pub[sig + '_esame.txt'].decode('utf-8'))
+        cb = canonico(consegne)
+        open(os.path.join(bdir, 'consegne.json'), 'wb').write(cb)
+        impegni = {'sha256_generatore': sha_gen, 'sha256_decifra': SHA_DECIFRA, 'sha256_correggi': SHA_CORREGGI,
+                   'sha256_zip': sha(zb), 'sha256_consegne': sha(cb),
+                   'sha256_chiavi': {s_: sha(b) for s_, b in ch.items()},
+                   'versioni': {'python': sys.version.split()[0], 'numpy': numpy.__version__, 'scipy': scipy.__version__}}
+        open(os.path.join(bdir, 'impegni.json'), 'w').write(json.dumps(impegni, indent=1, sort_keys=True))
+        fase = 'commit delle consegne'
+        commit_e_push(a.repo, [bdir], 'sfida_scala: consegne del tentativo %d, prima delle chiavi' % tentativo)
+        fase = 'chiavi e stato'
+        kdir = os.path.join(bdir, 'chiavi')
+        os.makedirs(kdir)
+        for sig, b in ch.items():
+            open(os.path.join(kdir, sig + '.json'), 'wb').write(b)
+        stato['fatti'] += nb
+        stato['blocchi'].append({'blocco': blocco, 'tentativo': tentativo, 'cartella': os.path.basename(bdir),
+                                 'pacchetti': 'P%03d-P%03d' % (k0, k0 + nb - 1),
+                                 'sha256_consegne': sha(cb), 'sha256_zip': sha(zb)})
+        open(p_stato, 'w').write(json.dumps(stato, indent=1, sort_keys=True))
+        open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['completato', sha(cb)]) + '\n')
+        commit_e_push(a.repo, [bdir, p_stato, p_reg], 'sfida_scala: chiavi del tentativo %d, blocco chiuso prima del punteggio' % tentativo)
+        fase = 'punteggio'
+        punti = {sig: correggi.punteggia(consegne[sig], json.loads(ch[sig].decode('utf-8'))) for sig in consegne}
+        open(os.path.join(bdir, 'punteggi.json'), 'w').write(json.dumps(punti, indent=1, sort_keys=True, ensure_ascii=False))
+        commit_e_push(a.repo, [bdir], 'sfida_scala: punteggi del tentativo %d' % tentativo)
+    except BaseException as e:                 # il tentativo fallito resta nel registro
+        open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['fallito', fase, type(e).__name__]) + '\n')
+        try:
+            commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo %d fallito (%s)' % (tentativo, fase))
+        except BaseException:
+            pass
+        raise
+    print('tentativo %d, blocco %d: P%03d-P%03d; consegne %s; fatti %d su %d'
+          % (tentativo, blocco, k0, k0 + nb - 1, sha(cb), stato['fatti'], stato['n']))
 
 if __name__ == '__main__':
     main()

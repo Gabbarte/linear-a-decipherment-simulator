@@ -9,20 +9,27 @@ ident, estimate, fam), con le modifiche D1 della v2 e quelle registrate in sfida
       poi 9 famiglie uniformi, lingua uniforme dentro la famiglia);
   (b) pannello del test di identità = le 38 lingue NorthEuraLex del generatore + i lessici
       del punto 103 recuperabili (9 lingue NEL in più, sanscrito Monier-Williams, accadico e
-      sumerico CDLI, 6 lessici di nomi CDLI); Bonferroni sul numero effettivo;
+      sumerico CDLI, 6 lessici di nomi CDLI) + i lessici di nomi delle 38 lingue (registro
+      16:43): 94 lessici; Bonferroni sul numero effettivo;
   (c) formula votiva come sequenza fissa, riconosciuta anche con segni perduti.
 Input: i soli file pubblici di un pacchetto (corpus, esame). Nessun parametro viene dalle
 chiavi: questo file non apre chiavi, non conosce i semi e non legge la cartella delle chiavi.
 Output: la consegna nel formato del §8.3 di sfida-dieci.md (concetti come ID NorthEuraLex).
 
 Uso da riga di comando (sviluppo): python decifra.py <cartella_pacchetti> <uscita.json> [cache]
+
+v3.1 (dopo la revisione R2): il pannello non si legge più da un pickle in cache; si
+ricostruisce a ogni esecuzione dalle fonti fissate e la sua impronta (SHA-256 del contenuto
+canonico) deve essere SHA_PANNELLO; le voci scartate dalla grafia si contano e sono parte
+dell'impronta; rifiuta python -O.
 """
-import os, sys, re, io, csv, json, math, pickle, hashlib, collections, urllib.request
+import os, sys, re, io, csv, json, math, hashlib, collections, urllib.request
 import numpy as np
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, QUI)
 import generatore_v3 as G          # solo funzioni pubbliche di grafia e la tabella dei concetti
+G.esigi(not sys.flags.optimize, 'non eseguire con python -O')
 
 SEME = 123
 N_FINTE = 30000
@@ -89,20 +96,23 @@ def translit_a_ridotta(s):
     return out
 
 
-def chiave_da_ridotta(rid):
+SCARTATE = collections.Counter()
+
+
+def chiave_da_ridotta(rid, lessico='?'):
     if not rid or not any(t in G.VOCALI for t in rid):
+        SCARTATE[lessico, 'senza vocali'] += 1
         return None
     try:
         return skey_sillabe(G.scrivi(rid))
     except AssertionError:
+        SCARTATE[lessico, 'grafia'] += 1
         return None
 
 
 # ---------------------------------------------------------------- pannello
 def costruisci_pannello(cache):
-    p_cache = os.path.join(cache, 'pannello_f16_v2.pkl')
-    if os.path.exists(p_cache):
-        return pickle.load(open(p_cache, 'rb'))
+    SCARTATE.clear()
     forms = G.leggi_csv(scarica(NEL + 'forms.csv', 'nel_forms.csv', cache))
     langs = {r['ID']: r for r in G.leggi_csv(scarica(NEL + 'languages.csv', 'nel_languages.csv', cache))}
     gen = sorted(l for l in G.NOMI_PER_LINGUA if l not in G.LINGUE_ESCLUSE)
@@ -114,7 +124,7 @@ def costruisci_pannello(cache):
             continue
         nm = 'NEL:' + lid
         fam[nm] = langs[lid]['Family']
-        k = chiave_da_ridotta(G.nel_a_ridotta(r['Segments']))
+        k = chiave_da_ridotta(G.nel_a_ridotta(r['Segments']), nm)
         if k:
             S[nm].add(k)
     # CDLI (come build.py della sfida dieci)
@@ -144,7 +154,7 @@ def costruisci_pannello(cache):
             for tok in toks:
                 w = cdli_word(tok)
                 if w:
-                    k = chiave_da_ridotta(translit_a_ridotta(w))
+                    k = chiave_da_ridotta(translit_a_ridotta(w), nm)
                     if k: S[nm].add(k)
         Lg = 'sum' if lang == 'sux' else ('akk' if lang.startswith('akk') else None)
         if Lg:
@@ -156,7 +166,7 @@ def costruisci_pannello(cache):
                 if not cat: continue
                 w = clean(tok)
                 if w:
-                    k = chiave_da_ridotta(translit_a_ridotta(w))
+                    k = chiave_da_ridotta(translit_a_ridotta(w), 'nomi %s:%s' % (Lg, cat))
                     if k: S['nomi %s:%s' % (Lg, cat)].add(k)
     del testo
     slp = {'A': 'a', 'I': 'i', 'U': 'u', 'f': 'ri', 'F': 'ri', 'x': 'li', 'E': 'ai', 'O': 'au', 'K': 'k', 'G': 'g',
@@ -164,7 +174,7 @@ def costruisci_pannello(cache):
            'R': 'n', 'T': 't', 'D': 'd', 'P': 'p', 'B': 'b', 'S': 's', 'z': 's', 'M': '', 'H': '', 'h': ''}
     mw = scarica(MW_URL, 'mw.txt', cache).decode('utf8')
     for m in re.finditer(r'<k1>([^<\s]+)', mw):
-        k = chiave_da_ridotta(translit_a_ridotta(''.join(slp.get(c, c) for c in m.group(1))))
+        k = chiave_da_ridotta(translit_a_ridotta(''.join(slp.get(c, c) for c in m.group(1))), 'sanscrito')
         if k: S['sanscrito'].add(k)
     del mw
     fam['CDLI:accadico'] = 'Afro-Asiatic'; fam['CDLI:sumerico'] = 'Sumerian'; fam['sanscrito'] = 'Indo-European'
@@ -178,7 +188,7 @@ def costruisci_pannello(cache):
         nm = 'nomi:' + lid
         fam[nm] = langs[lid]['Family']
         for x in Dg['serbatoi'][lid]['persone'] + Dg['serbatoi'][lid]['luoghi']:
-            k = chiave_da_ridotta(x['ridotta'])
+            k = chiave_da_ridotta(x['ridotta'], nm)
             if k:
                 S[nm].add(k)
     for nm in list(S):
@@ -189,8 +199,21 @@ def costruisci_pannello(cache):
         k1 = frozenset(k for k in S[nm] if len(k) >= 3)
         k2 = frozenset(s for s in (sk2(k) for k in S[nm]) if len(s) >= 3)
         pann[nm] = (fam[nm], k1, k2)
-    pickle.dump(pann, open(p_cache, 'wb'))
     return pann
+
+
+def impronta_pannello(pann):
+    """SHA-256 del contenuto canonico del pannello e delle voci scartate (v3.1)."""
+    h = hashlib.sha256()
+    for nm in sorted(pann):
+        fam, k1, k2 = pann[nm]
+        h.update(json.dumps([nm, fam, sorted('-'.join(c + v for c, v in k) for k in k1),
+                             sorted('-'.join(k) for k in k2)], ensure_ascii=True).encode())
+    h.update(json.dumps(sorted([list(k) + [n] for k, n in SCARTATE.items()]), ensure_ascii=True).encode())
+    return h.hexdigest()
+
+
+SHA_PANNELLO = 'e388129d73584957cb9cfba9aee191cb83499905de14435ed47dfbfbfbad9663'     # fissato al congelamento della v3.1
 
 
 # ---------------------------------------------------------------- stato del decifratore
@@ -211,8 +234,11 @@ def prepara(cache):
             continue
         ins.setdefault(langs[l]['Family'], []).append(l)
     assert sorted(ins) == FAMIGLIE_GEN and sum(len(v) for v in ins.values()) == 38, ins
-    assert len(pann) == 94, len(pann)
-    return {'pannello': pann, 'insieme': ins, 'nomi_lingue': {l: langs[l]['Name'] for v in ins.values() for l in v}}
+    G.esigi(len(pann) == 94, 'pannello: %d lessici' % len(pann))
+    imp = impronta_pannello(pann)
+    G.esigi(SHA_PANNELLO is None or imp == SHA_PANNELLO, 'pannello diverso da quello fissato: ' + imp)
+    return {'pannello': pann, 'insieme': ins, 'impronta_pannello': imp, 'scartate': sum(SCARTATE.values()),
+            'nomi_lingue': {l: langs[l]['Name'] for v in ins.values() for l in v}}
 
 
 # ---------------------------------------------------------------- parser

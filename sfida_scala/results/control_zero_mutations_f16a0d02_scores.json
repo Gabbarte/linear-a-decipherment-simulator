@@ -62,6 +62,11 @@
    0.2525
   ],
   "M_n": 200,
+  "M_quota_resto": 0.03,
+  "M_quota_resto_ic90": [
+   0.015,
+   0.045
+  ],
   "M_somma_conf": 25.962899999999998,
   "S_F": -1.282221745937791,
   "S_F0": -2.3750454209211895,
@@ -199,8 +204,9 @@
    "F": "F-pos",
    "I": "I-ok",
    "M": "M-indeterminato",
-   "M-struttura": true
-  }
+   "M-struttura": "indeterminato"
+  },
+  "tentativi_falliti": []
  },
  "per_pacchetto": {
   "P001": {

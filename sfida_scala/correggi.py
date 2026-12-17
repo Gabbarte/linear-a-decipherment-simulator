@@ -3,8 +3,9 @@
 """
 correggi.py — Lineare A, sfida alla cieca in scala (F16a, 17/12/2026).
 
-Correttore congelato. Punteggi del §5 di sfida-dieci.md (S_F, Δ_F, Δ_F|reale, Brier di
-P(artificiale) contro il priore realizzato, classificazioni, significati con M0, calibrazione,
+Correttore congelato (v3.1). Punteggi del §5 di sfida-dieci.md (S_F, Δ_F, Δ_F|reale, Brier di
+P(artificiale) contro il Brier del priore nominale 0,25 calcolato sugli stessi pacchetti, cioè
+sugli scenari realizzati (atteso 0,1875), classificazioni, significati con M0, calibrazione,
 lingua) con intervalli bootstrap al 90% (10.000 ricampionamenti dei pacchetti, seme 123);
 in più, fissati in sfida-scala.md: gli stessi punteggi separati per scenario e per famiglia,
 la quota di pacchetti in cui il test di identità fa passare un candidato e, tra questi, la
@@ -14,9 +15,17 @@ Il correttore legge consegne e chiavi; non modifica le consegne (le riceve, ne c
 SHA-256 canonico prima e dopo il punteggio e controlla che non cambi).
 
 Uso (sviluppo): python correggi.py <consegne.json> <cartella_con_le_chiavi> <uscita.json>
+Uso (prova):    python correggi.py --prova <repo>/sfida_scala/prova <uscita.json>
+
+v3.1 (dopo la revisione R2): tutte le regole usano gli intervalli (anche I e "≤ 3% dal
+resto"); l'aggregazione della prova controlla che ogni "inizio" del registro abbia un
+"completato" o un "fallito" e riporta i tentativi falliti; rifiuta python -O.
 """
 import sys, os, json, math, hashlib, collections
 import numpy as np
+
+if sys.flags.optimize:
+    raise SystemExit('FERMO: non eseguire con python -O')
 
 SEME_BOOT = 123
 N_BOOT = 10000
@@ -149,6 +158,8 @@ def aggrega(punti):
     res['dM'] = res['M'] - res['M0']; res['dM_ic90'] = ic(M - M0); res['M_ic90'] = ic(M)
     res['M_esatti'] = int(arr('M_esatti').sum()); res['M_n'] = int(mn.sum())
     res['M_esatti_struttura'] = int(arr('M_esatti_struttura').sum()); res['M_esatti_resto'] = int(arr('M_esatti_resto').sum())
+    mr = arr('M_esatti_resto')
+    res['M_quota_resto'] = float(mr.sum() / mn.sum()); res['M_quota_resto_ic90'] = ic(mr[idx].sum(1) / mn[idx].sum(1))
     res['M_brier'] = float(arr('M_brier').sum() / mn.sum()); res['M_brier0'] = float(arr('M_esatti').sum() / mn.sum())
     sc, sv = float(arr('M_conf').sum()), float(arr('M_var').sum())
     res['M_somma_conf'] = sc; res['M_fiducia_eccessiva'] = bool(sc - res['M_esatti'] > 2 * math.sqrt(sv))
@@ -200,12 +211,17 @@ def regole(r):
     if lo >= 0.10: o['M'] = 'M-pos'
     elif hi < 0.10: o['M'] = 'M-neg'
     else: o['M'] = 'M-indeterminato'
-    o['M-struttura'] = r['M_esatti_resto'] <= 0.03 * r['M_n']
+    lo, hi = r['M_quota_resto_ic90']
+    o['M-struttura'] = 'sì' if hi <= 0.03 else ('no' if lo > 0.03 else 'indeterminato')
     if r.get('I_n_passa', 0) >= 5:
-        o['I'] = 'I-falsi' if r['I_quota_fam_sbagliata'] > 0.2 else 'I-ok'
+        lo, hi = r['I_quota_fam_sbagliata_ic90']
+        o['I'] = 'I-falsi' if lo > 0.2 else ('I-ok' if hi <= 0.2 else 'I-indeterminato')
     else:
         o['I'] = 'I-pochi'
     return o
+
+
+FALLITI = []
 
 
 def aggrega_prova(reg_dir):
@@ -213,6 +229,17 @@ def aggrega_prova(reg_dir):
     ricontrolla gli impegni (SHA-256 delle consegne e delle chiavi) e aggrega."""
     stato = json.load(open(os.path.join(reg_dir, 'stato.json')))
     assert stato['fatti'] == stato['n'], 'prova non completa: %d su %d' % (stato['fatti'], stato['n'])
+    # registro: ogni "inizio" deve avere un "completato" o un "fallito"
+    esiti = collections.defaultdict(list)
+    for riga in open(os.path.join(reg_dir, 'registro_tentativi.tsv')):
+        c = riga.rstrip('\n').split('\t')
+        if len(c) >= 5 and c[2].startswith('tentativo'):
+            esiti[c[2]].append(c[4])
+    senza_esito = [t for t, e in esiti.items() if 'inizio' in e and not ('completato' in e or 'fallito' in e)]
+    assert not senza_esito, 'tentativi senza esito nel registro: %s' % senza_esito
+    completati = {'tentativo %d' % b['tentativo'] for b in stato['blocchi']}
+    assert all('completato' in esiti[t] for t in completati)
+    FALLITI[:] = sorted(t for t, e in esiti.items() if 'fallito' in e)
     punti = {}
     for b in stato['blocchi']:
         d = os.path.join(reg_dir, b['cartella'])
@@ -242,8 +269,10 @@ if __name__ == '__main__':
                 if os.path.exists(p):
                     punti[s] = punteggia(cons[s], json.load(open(p))); break
     agg = aggrega(punti)
+    agg['tentativi_falliti'] = list(FALLITI)
     json.dump({'per_pacchetto': punti, 'aggregato': agg}, open(usc, 'w'), indent=1, ensure_ascii=False, sort_keys=True)
     for k in ('n', 'n_reali', 'dF', 'dF_ic90', 'dF_reale', 'dF_reale_ic90', 'dL', 'B', 'B0', 'dB', 'dB_ic90', 'C_quota', 'C_quota_ic90',
               'M', 'M0', 'M0_campo', 'dM', 'dM_ic90', 'M_esatti', 'M_esatti_struttura', 'M_esatti_resto', 'M_brier', 'M_brier0',
-              'M_fiducia_eccessiva', 'I_quota_passa', 'I_n_passa', 'I_quota_fam_sbagliata', 'regole'):
+              'M_fiducia_eccessiva', 'M_quota_resto_ic90', 'I_quota_passa', 'I_n_passa', 'I_quota_fam_sbagliata',
+              'tentativi_falliti', 'regole'):
         print(k, agg.get(k))
