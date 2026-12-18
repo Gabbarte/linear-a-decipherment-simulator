@@ -1,7 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-generatore_v3.py — Lineare A, sfida alla cieca in scala (F16, 17/12/2026). Versione 3.1.
+generatore_v3.py — Lineare A, sfida alla cieca in scala (F16, 17/12/2026). Versione 3.2.
+
+v3.2 (18/12, dopo la seconda revisione R2 del commit 9c91bf6: NON APPROVATO 14; difetti 1-11):
+  - gli hash dei tre file stanno in congelamento.json (niente più hash incrociati); il
+    generatore controlla anche sé stesso; correggi.py rideriva ogni blocco dai semi;
+  - "inizio" scritto e inviato dentro il blocco protetto; un "inizio" rimasto senza esito
+    (macchina spenta, push fallito) viene chiuso come "interrotto" all'avvio successivo;
+    commit locali non inviati vengono inviati prima di ripartire;
+  - modalità (prova o collaudo) scritta in stato, registro e impegni;
+  - --n-blocco validato; errori di push del "fallito" stampati, non taciuti;
+  - semi abbinati alle chiavi per sigla, non per ordine dei dizionari;
+  - minimo di 2 segni scambiati registrato nella chiave;
+  - controllo del LEGGIMI anche contro parole inglesi comuni;
+  - installazione di faker/unidecode ricontrollata in un processo nuovo.
 
 v3.1 (17/12 sera, dopo la revisione R2 del commit 9b947b0: NON APPROVATO 11, 14, 18, 20):
   - rifiuta di girare con python -O (gli assert sono protezioni);
@@ -690,7 +703,15 @@ def assicura_pacchetti():
         for m in list(sys.modules):
             if m.startswith(('faker', 'unidecode')):
                 del sys.modules[m]
-    assert versione('faker') == FAKER_VERSIONE and versione('unidecode') == UNIDECODE_VERSIONE
+        import importlib
+        importlib.invalidate_caches()
+        r = subprocess.run([sys.executable, '-c', 'import importlib.metadata as m; '
+                            'print(m.version("faker"), m.version("unidecode"))'], capture_output=True, text=True)
+        esigi(r.returncode == 0 and r.stdout.split() == [FAKER_VERSIONE, UNIDECODE_VERSIONE],
+              'installazione di faker/unidecode non riuscita: ' + (r.stdout + r.stderr)[-300:])
+        return
+    esigi(versione('faker') == FAKER_VERSIONE and versione('unidecode') == UNIDECODE_VERSIONE,
+          'versioni di faker/unidecode diverse da quelle fissate')
 
 
 def leggi_csv(b):
@@ -1133,6 +1154,14 @@ BOS bue, TELA tessuto, VAS vaso.
 """
 
 
+INGLESE_COMUNE = set('''the and for are but not you all any can had her was one our out day get has him his how
+man new now old see two way who boy did its let put say she too use that with have this will your from they know
+want been good much some time very when come here just like long make many over such take than them well were
+what word which their there would other about could these first water after where right think three years
+language languages family families real artificial change changes sound sounds sign signs key keys word words
+name names place places person people common meaning meanings english translation gloss glosses'''.split())
+
+
 def controlla_leggimi(D):
     vietate = set()
     for p in D['parametri'].values():
@@ -1142,6 +1171,7 @@ def controlla_leggimi(D):
     for c in CAMPI:
         vietate |= {w for w in c.split() if len(w) >= 3}
     vietate |= {'reale', 'artificiale', 'lingua', 'lingue', 'famiglia', 'scenario', 'cambi'}
+    vietate |= INGLESE_COMUNE              # v3.2: anche parole inglesi comuni (difetto 9)
     # parole italiane comuni che coincidono con glosse inglesi a 3+ lettere vengono segnalate:
     parole = {w.lower() for w in re.findall(r'[A-Za-zàèéìòù]+', LEGGIMI) if len(w) >= 3}
     parole -= {x.lower() for x in LOGOGRAMMI}
@@ -1183,10 +1213,11 @@ def costruisci_pacchetto(k, seme, D, lingua_id, zero=False):
         rp = rng_da(seme, et('permutazione'))
         q = rp.uniform(0.0, QUOTA_SCAMBI_MAX)
         n_sc = int(round(q * len(SILLABARIO)))
-        if n_sc == 1:
+        n_sc_sorteggiato = n_sc
+        if n_sc == 1:                 # minimo 2 (una permutazione di un segno solo non esiste)
             n_sc = 2
         if zero:                      # (b) solo sviluppo: controllo di funzionamento
-            cambi, q, n_sc = [], 0.0, 0
+            cambi, q, n_sc, n_sc_sorteggiato = [], 0.0, 0, 0
         scelti = rp.sample(SILLABARIO, n_sc) if n_sc else []
         perm = {s: s for s in SILLABARIO}
         for i, s in enumerate(scelti):
@@ -1341,6 +1372,7 @@ def costruisci_pacchetto(k, seme, D, lingua_id, zero=False):
         'grafia': 'consonanti finali omesse; s m n r davanti a occlusiva omesse, altrimenti vocale d\'eco; '
                   'h e occlusiva glottidale non scritte; l=r; sorde, sonore e aspirate confuse tranne d',
         'quota_scambi_estratta': q, 'segni_scambiati': n_sc,
+        'segni_scambiati_sorteggiati': n_sc_sorteggiato,
         'permutazione': {s: perm[s] for s in SILLABARIO if perm[s] != s},
         'formula_votiva': [x['scritta'] for x in formula],
         'formula_concetti': [x['concetto'] for x in formula],
@@ -1421,9 +1453,11 @@ def costruisci(D, numeri, semi, sha_generatore, zero=False):
               'hash_serbatoi_nomi': D['hash_serbatoi'], 'python': sys.version.split()[0],
               'p_artificiale': P_ARTIFICIALE}
     chiavi_b = {}
-    for (sig, ch), seme in zip(chiavi.items(), semi):
-        ch = dict(ch, **comuni)
-        ch['seme_pacchetto'] = seme.hex()
+    seme_di = {'P%03d' % k: s for k, s in zip(numeri, semi)}      # v3.2: abbinamento per sigla
+    esigi(sorted(seme_di) == sorted(chiavi), 'sigle e semi non corrispondono')
+    for sig in sorted(chiavi):
+        ch = dict(chiavi[sig], **comuni)
+        ch['seme_pacchetto'] = seme_di[sig].hex()
         assert ch['sha256_zip'] == sha_zip and ch['sha256_generatore'] == sha_generatore
         chiavi_b[sig] = canonico(ch)
     return zip_bytes, chiavi_b, file_pubblici
@@ -1458,8 +1492,34 @@ def ora():
 # ============================================================================
 # MAIN
 # ============================================================================
-SHA_DECIFRA = '5f9d1e55f22e0b98482a93b5c54724d351bbbf9d5c4b323165d0790cec19ce86'      # fissati al congelamento (sfida-scala.md)
-SHA_CORREGGI = 'ab9f74b4da7d94cc0cfb2d2d5e8ea6e3e31936f55bcab1bd51a948c8a42cd8b4'
+FILE_CONGELATI = ('generatore_v3.py', 'decifra.py', 'correggi.py')
+
+
+def controlla_congelamento(qui):
+    """v3.2: gli SHA-256 dei tre file stanno in congelamento.json (lo SHA-256 di questo file è
+    pubblicato in sfida-scala.md e nel README). Restituisce gli hash e quello di congelamento.json."""
+    p = os.path.join(qui, 'congelamento.json')
+    esigi(os.path.exists(p), 'manca congelamento.json')
+    b = open(p, 'rb').read()
+    cong = json.loads(b)
+    for nome in FILE_CONGELATI:
+        h = sha(open(os.path.join(qui, nome), 'rb').read())
+        esigi(cong.get(nome) == h, 'file non congelato o cambiato: %s %s' % (nome, h))
+    return cong, sha(b)
+
+
+def righe_registro(p_reg):
+    return [r.rstrip('\n').split('\t') for r in open(p_reg)] if os.path.exists(p_reg) else []
+
+
+def senza_esito(righe):
+    """tentativi con "inizio" e nessun esito (completato, fallito, interrotto)."""
+    es = {}
+    for c in righe:
+        if len(c) >= 6 and c[3].startswith('tentativo'):
+            es.setdefault(c[3], []).append(c[5])
+    return sorted((t for t, e in es.items() if 'inizio' in e and not {'completato', 'fallito', 'interrotto'} & set(e)),
+                  key=lambda t: int(t.split()[1]))
 
 
 def main():
@@ -1504,45 +1564,72 @@ def main():
         print('sviluppo: %d pacchetti in %s; SHA-256 generatore %s; zip %s' % (len(numeri), cart, sha_gen, sha(zb)))
         return
 
-    # ---------------- modalità prova (v3.1) ----------------
+    # ---------------- modalità prova (v3.2) ----------------
     esigi(a.repo is not None, 'la prova richiede --repo (registro durevole su GitHub)')
+    modalita = 'collaudo' if a.collaudo_prova else 'prova'
     url = git(a.repo, 'remote', 'get-url', 'origin').strip()
     url_n = url.lower().replace('https://', '').replace('http://', '').replace('git@github.com:', 'github.com/')
+    url_n = url_n.split('@')[-1] if '@' in url_n else url_n          # token nell'URL
     url_n = url_n[:-4] if url_n.endswith('.git') else url_n
     if a.collaudo_prova:
         esigi(url_n != REPO_UFFICIALE.lower() and 'linear-a-decipherment-simulator' not in url_n,
               'il collaudo non scrive nel repository vero')
     else:
-        esigi(url_n == REPO_UFFICIALE.lower(), 'origin non è il repository ufficiale: ' + url)
+        esigi(url_n == REPO_UFFICIALE.lower(), 'origin non è il repository ufficiale: ' + url_n)
         esigi(a.n == N_PROVA, 'N diverso da quello fissato nel protocollo (%d)' % N_PROVA)
-    git(a.repo, 'fetch', '-q', 'origin', 'main')
-    esigi(git(a.repo, 'rev-parse', 'HEAD').strip() == git(a.repo, 'rev-parse', 'origin/main').strip(),
-          'il clone non è allineato a origin/main: fare git pull prima')
-    sys.path.insert(0, qui)
-    for nome, atteso in (('decifra.py', SHA_DECIFRA), ('correggi.py', SHA_CORREGGI)):
-        h = sha(open(os.path.join(qui, nome), 'rb').read())
-        esigi(atteso is not None and h == atteso, 'file non congelato o cambiato: %s %s' % (nome, h))
-    import decifra, correggi, numpy, scipy
+    cong, sha_cong = controlla_congelamento(qui)                  # v3.2: anche il generatore stesso
+    esigi(cong['generatore_v3.py'] == sha_gen, 'generatore diverso da congelamento.json')
     reg_dir = os.path.join(a.repo, 'sfida_scala', 'prova')
     os.makedirs(reg_dir, exist_ok=True)
     p_stato = os.path.join(reg_dir, 'stato.json')
     p_reg = os.path.join(reg_dir, 'registro_tentativi.tsv')
-    stato = json.load(open(p_stato)) if os.path.exists(p_stato) else {'n': a.n, 'fatti': 0, 'blocchi': []}
-    if stato['n'] != a.n or stato['fatti'] >= stato['n']:      # tentativo rifiutato: resta nel registro
-        open(p_reg, 'a').write('\t'.join([ora(), 'rifiutato', 'n %d, fatti %d su %d' % (a.n, stato['fatti'], stato['n']),
-                                          sha_gen]) + '\n')
+    # allineamento: righe del registro non inviate (push fallito l'ultima volta) si inviano ora
+    git(a.repo, 'fetch', '-q', 'origin', 'main')
+    sporchi = git(a.repo, 'status', '--porcelain', '--', os.path.relpath(reg_dir, a.repo)).strip()
+    if sporchi:                # resti di un tentativo interrotto: si pubblicano così come sono,
+        if os.path.exists(p_stato) and git(a.repo, 'ls-files', '--', p_stato).strip():
+            git(a.repo, 'checkout', '--', p_stato)       # salvo lo stato: vale solo quello già inviato
+        elif os.path.exists(p_stato):
+            os.remove(p_stato)
+        git(a.repo, 'add', '--', reg_dir)
+        git(a.repo, 'commit', '-q', '-m', 'sfida_scala: file di un tentativo precedente non inviati:\n' + sporchi)
+    head = git(a.repo, 'rev-parse', 'HEAD').strip(); orig = git(a.repo, 'rev-parse', 'origin/main').strip()
+    if head != orig:
+        esigi(subprocess.run(['git', '-C', a.repo, 'merge-base', '--is-ancestor', orig, head]).returncode == 0,
+              'il clone non è allineato a origin/main: fare git pull prima')
+        git(a.repo, '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD:main')
+    sys.path.insert(0, qui)
+    import decifra, correggi, numpy, scipy
+    righe = righe_registro(p_reg)
+    aperti = senza_esito(righe)
+    if aperti:                                     # v3.2: tentativi interrotti senza esito
+        for tnt in aperti:
+            open(p_reg, 'a').write('\t'.join([ora(), modalita, '-', tnt, '-', 'interrotto',
+                                               'nessun esito registrato; chiuso all\'avvio successivo']) + '\n')
+        commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativi interrotti chiusi (%s)' % ', '.join(aperti))
+        righe = righe_registro(p_reg)
+    stato = json.load(open(p_stato)) if os.path.exists(p_stato) else {'n': a.n, 'fatti': 0, 'blocchi': [], 'modalita': modalita}
+    if stato['n'] != a.n or stato['fatti'] >= stato['n'] or stato.get('modalita') != modalita:
+        open(p_reg, 'a').write('\t'.join([ora(), modalita, 'rifiutato', 'n %d, fatti %d su %d, modalità dello stato %s'
+                                           % (a.n, stato['fatti'], stato['n'], stato.get('modalita')), sha_gen]) + '\n')
         commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo rifiutato')
+    esigi(stato.get('modalita') == modalita, 'modalità diversa da quella della prova già iniziata')
     esigi(stato['n'] == a.n, 'N diverso da quello della prova già iniziata')
     esigi(stato['fatti'] < stato['n'], 'prova già completa: non si riparte')
+    esigi(a.n_blocco is None or 1 <= a.n_blocco <= a.n, '--n-blocco deve stare tra 1 e N')
     k0 = stato['fatti'] + 1
     nb = min(a.n_blocco or (a.n - stato['fatti']), a.n - stato['fatti'])
+    esigi(nb >= 1, 'blocco vuoto')
     blocco = len(stato['blocchi']) + 1
-    tentativo = sum(1 for r in (open(p_reg) if os.path.exists(p_reg) else []) if '\tinizio\t' in r) + 1
-    etichetta = ['blocco %d' % blocco, 'tentativo %d' % tentativo, 'P%03d-P%03d' % (k0, k0 + nb - 1)]
-    open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['inizio', sha_gen, SHA_DECIFRA, SHA_CORREGGI]) + '\n')
-    commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo %d, blocco %d (P%03d-P%03d)' % (tentativo, blocco, k0, k0 + nb - 1))
-    fase = 'generazione'
+    tentativo = sum(1 for c in righe if len(c) >= 6 and c[5] == 'inizio') + 1
+    etichetta = [modalita, 'blocco %d' % blocco, 'tentativo %d' % tentativo, 'P%03d-P%03d' % (k0, k0 + nb - 1)]
+    fase = 'inizio'
+    cb = None
     try:
+        open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['inizio', sha_gen, cong['decifra.py'],
+                                                               cong['correggi.py'], sha_cong]) + '\n')
+        commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo %d, blocco %d (P%03d-P%03d)' % (tentativo, blocco, k0, k0 + nb - 1))
+        fase = 'generazione'
         numeri = list(range(k0, k0 + nb))
         if a.collaudo_prova:
             base = hashlib.sha256(b'collaudo|' + bytes.fromhex(a.collaudo_prova)).digest()
@@ -1567,7 +1654,9 @@ def main():
                                             pub[sig + '_esame.txt'].decode('utf-8'))
         cb = canonico(consegne)
         open(os.path.join(bdir, 'consegne.json'), 'wb').write(cb)
-        impegni = {'sha256_generatore': sha_gen, 'sha256_decifra': SHA_DECIFRA, 'sha256_correggi': SHA_CORREGGI,
+        impegni = {'modalita': modalita, 'sha256_generatore': sha_gen, 'sha256_decifra': cong['decifra.py'],
+                   'sha256_correggi': cong['correggi.py'], 'sha256_congelamento': sha_cong,
+                   'impronta_pannello': stato_dec['impronta_pannello'],
                    'sha256_zip': sha(zb), 'sha256_consegne': sha(cb),
                    'sha256_chiavi': {s_: sha(b) for s_, b in ch.items()},
                    'versioni': {'python': sys.version.split()[0], 'numpy': numpy.__version__, 'scipy': scipy.__version__}}
@@ -1594,8 +1683,9 @@ def main():
         open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['fallito', fase, type(e).__name__]) + '\n')
         try:
             commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo %d fallito (%s)' % (tentativo, fase))
-        except BaseException:
-            pass
+        except BaseException as e2:            # v3.2: non taciuto; la riga si invia all'avvio successivo
+            print('ATTENZIONE: riga "fallito" scritta ma non inviata (%s: %s); il prossimo avvio la invia'
+                  % (type(e2).__name__, e2), file=sys.stderr)
         raise
     print('tentativo %d, blocco %d: P%03d-P%03d; consegne %s; fatti %d su %d'
           % (tentativo, blocco, k0, k0 + nb - 1, sha(cb), stato['fatti'], stato['n']))

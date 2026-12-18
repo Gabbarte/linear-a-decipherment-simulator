@@ -22,6 +22,8 @@ v3.1 (dopo la revisione R2): il pannello non si legge più da un pickle in cache
 ricostruisce a ogni esecuzione dalle fonti fissate e la sua impronta (SHA-256 del contenuto
 canonico) deve essere SHA_PANNELLO; le voci scartate dalla grafia si contano e sono parte
 dell'impronta; rifiuta python -O.
+v3.2 (seconda revisione R2): anche i caratteri che la traslitterazione scarta (CDLI, sanscrito)
+si contano e sono parte dell'impronta del pannello.
 """
 import os, sys, re, io, csv, json, math, hashlib, collections, urllib.request
 import numpy as np
@@ -93,10 +95,12 @@ def translit_a_ridotta(s):
         if ch == '§': out.append('sh')
         elif ch == 'ñ': out.append('ng')
         elif ch in _TR: out.append(_TR[ch])
+        else: CARATTERI_SCARTATI[ch] += 1          # v3.2: contati, entrano nell'impronta
     return out
 
 
 SCARTATE = collections.Counter()
+CARATTERI_SCARTATI = collections.Counter()
 
 
 def chiave_da_ridotta(rid, lessico='?'):
@@ -112,7 +116,7 @@ def chiave_da_ridotta(rid, lessico='?'):
 
 # ---------------------------------------------------------------- pannello
 def costruisci_pannello(cache):
-    SCARTATE.clear()
+    SCARTATE.clear(); CARATTERI_SCARTATI.clear()
     forms = G.leggi_csv(scarica(NEL + 'forms.csv', 'nel_forms.csv', cache))
     langs = {r['ID']: r for r in G.leggi_csv(scarica(NEL + 'languages.csv', 'nel_languages.csv', cache))}
     gen = sorted(l for l in G.NOMI_PER_LINGUA if l not in G.LINGUE_ESCLUSE)
@@ -210,10 +214,11 @@ def impronta_pannello(pann):
         h.update(json.dumps([nm, fam, sorted('-'.join(c + v for c, v in k) for k in k1),
                              sorted('-'.join(k) for k in k2)], ensure_ascii=True).encode())
     h.update(json.dumps(sorted([list(k) + [n] for k, n in SCARTATE.items()]), ensure_ascii=True).encode())
+    h.update(json.dumps(sorted([[c, n] for c, n in CARATTERI_SCARTATI.items()]), ensure_ascii=True).encode())
     return h.hexdigest()
 
 
-SHA_PANNELLO = 'e388129d73584957cb9cfba9aee191cb83499905de14435ed47dfbfbfbad9663'     # fissato al congelamento della v3.1
+SHA_PANNELLO = 'e9bb47b066ce2052bc43a3804c631745edae22e93e2fb6e7949e3c57fbe51bac'     # fissato al congelamento della v3.2
 
 
 # ---------------------------------------------------------------- stato del decifratore
@@ -238,6 +243,7 @@ def prepara(cache):
     imp = impronta_pannello(pann)
     G.esigi(SHA_PANNELLO is None or imp == SHA_PANNELLO, 'pannello diverso da quello fissato: ' + imp)
     return {'pannello': pann, 'insieme': ins, 'impronta_pannello': imp, 'scartate': sum(SCARTATE.values()),
+            'caratteri_scartati': sum(CARATTERI_SCARTATI.values()),
             'nomi_lingue': {l: langs[l]['Name'] for v in ins.values() for l in v}}
 
 

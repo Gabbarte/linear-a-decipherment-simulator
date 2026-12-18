@@ -20,6 +20,18 @@ Uso (prova):    python correggi.py --prova <repo>/sfida_scala/prova <uscita.json
 v3.1 (dopo la revisione R2): tutte le regole usano gli intervalli (anche I e "≤ 3% dal
 resto"); l'aggregazione della prova controlla che ogni "inizio" del registro abbia un
 "completato" o un "fallito" e riporta i tentativi falliti; rifiuta python -O.
+
+v3.2 (seconda revisione R2): l'aggregazione della prova (1) controlla i tre file contro
+congelamento.json; (2) RIDERIVA ogni blocco: rigenera lo zip pubblico e le chiavi dai semi
+scritti nelle chiavi con il generatore congelato e rifà le consegne con il decifratore
+congelato, byte per byte; (3) controlla la coerenza tra registro e stato (ogni "completato"
+ha il suo blocco e viceversa, pacchetti P001-PN contigui, nessun tentativo ripetuto) e, se il
+repository è disponibile, che registro e stato siano cresciuti solo per aggiunta in tutta la
+storia git; (4) accetta solo blocchi della modalità richiesta (prova o collaudo); (5) conta i
+tentativi "interrotto" insieme ai falliti. Riporta in più la quota di famiglie sbagliate tra i
+soli pacchetti reali in cui passa un candidato (la regola I resta quella fissata, che conta
+un passaggio in un pacchetto artificiale come sbagliato).
+Uso (prova): python correggi.py --prova <repo>/sfida_scala/prova <uscita.json> <cache> [--collaudo]
 """
 import sys, os, json, math, hashlib, collections
 import numpy as np
@@ -173,6 +185,10 @@ def aggrega(punti):
         num = sb[idx].sum(1); den = ip[idx].sum(1); ok = den > 0
         res['I_quota_fam_sbagliata'] = float(sb.sum() / npass); res['I_quota_fam_sbagliata_ic90'] = ic(num[ok] / den[ok])
         res['I_lingua_giusta'] = int(np.nan_to_num(arr('I_lingua_giusta')).sum())
+        ipr = ip * real
+        if ipr.sum():
+            res['I_n_passa_reali'] = int(ipr.sum())
+            res['I_quota_fam_sbagliata_reali'] = float(((1 - fg) * ipr).sum() / ipr.sum())
     # per scenario e per famiglia (senza intervalli)
     grp = collections.defaultdict(list)
     for p in P:
@@ -224,41 +240,122 @@ def regole(r):
 FALLITI = []
 
 
-def aggrega_prova(reg_dir):
-    """Prova a blocchi: riunisce i punteggi dei tentativi completati elencati in stato.json,
-    ricontrolla gli impegni (SHA-256 delle consegne e delle chiavi) e aggrega."""
+def _storia(repo, rel):
+    """versioni di un file in tutta la storia git (dalla più vecchia)."""
+    import subprocess
+    r = subprocess.run(['git', '-C', repo, 'log', '--reverse', '--format=%H', '--', rel], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    out = []
+    for h in r.stdout.split():
+        s = subprocess.run(['git', '-C', repo, 'show', '%s:%s' % (h, rel)], capture_output=True)
+        out.append((h, s.stdout if s.returncode == 0 else None))
+    return out
+
+
+def controlla_storia(reg_dir):
+    """v3.2: registro e stato crescono solo per aggiunta in tutta la storia git del repository."""
+    import subprocess
+    repo = subprocess.run(['git', '-C', reg_dir, 'rev-parse', '--show-toplevel'], capture_output=True, text=True)
+    if repo.returncode != 0:
+        return 'storia git non disponibile'
+    repo = repo.stdout.strip()
+    rel = lambda f: os.path.relpath(os.path.join(reg_dir, f), repo)
+    prec = b''
+    for h, b in _storia(repo, rel('registro_tentativi.tsv')):
+        assert b is not None and b.startswith(prec), 'registro riscritto o cancellato al commit %s' % h
+        prec = b
+    assert open(os.path.join(reg_dir, 'registro_tentativi.tsv'), 'rb').read() == prec, 'registro diverso dall\'ultimo commit'
+    prec = []
+    for h, b in _storia(repo, rel('stato.json')):
+        assert b is not None, 'stato cancellato al commit %s' % h
+        bl = json.loads(b)['blocchi']
+        assert bl[:len(prec)] == prec, 'blocchi tolti o cambiati nello stato al commit %s' % h
+        prec = bl
+    assert json.load(open(os.path.join(reg_dir, 'stato.json')))['blocchi'] == prec, 'stato diverso dall\'ultimo commit'
+    return 'storia git controllata'
+
+
+def aggrega_prova(reg_dir, cache, modalita='prova'):
+    """Prova a blocchi (v3.2): controlli del congelamento, del registro, dello stato e della
+    storia; rigenerazione di zip, chiavi e consegne; poi punteggi."""
+    qui = os.path.dirname(os.path.abspath(__file__))
+    sys.path.insert(0, qui)
+    import generatore_v3 as G
+    cong, sha_cong = G.controlla_congelamento(qui)
     stato = json.load(open(os.path.join(reg_dir, 'stato.json')))
+    assert stato.get('modalita') == modalita, 'modalità dello stato: %s' % stato.get('modalita')
     assert stato['fatti'] == stato['n'], 'prova non completa: %d su %d' % (stato['fatti'], stato['n'])
-    # registro: ogni "inizio" deve avere un "completato" o un "fallito"
+    righe = G.righe_registro(os.path.join(reg_dir, 'registro_tentativi.tsv'))
     esiti = collections.defaultdict(list)
-    for riga in open(os.path.join(reg_dir, 'registro_tentativi.tsv')):
-        c = riga.rstrip('\n').split('\t')
-        if len(c) >= 5 and c[2].startswith('tentativo'):
-            esiti[c[2]].append(c[4])
-    senza_esito = [t for t, e in esiti.items() if 'inizio' in e and not ('completato' in e or 'fallito' in e)]
-    assert not senza_esito, 'tentativi senza esito nel registro: %s' % senza_esito
-    completati = {'tentativo %d' % b['tentativo'] for b in stato['blocchi']}
-    assert all('completato' in esiti[t] for t in completati)
-    FALLITI[:] = sorted(t for t, e in esiti.items() if 'fallito' in e)
+    for c in righe:
+        if len(c) >= 6 and c[3].startswith('tentativo'):
+            assert c[1] == modalita, 'riga del registro di un\'altra modalità: %s' % c
+            esiti[c[3]].append(c[5])
+    assert not G.senza_esito(righe), 'tentativi senza esito nel registro: %s' % G.senza_esito(righe)
+    for t, e in esiti.items():
+        assert e.count('inizio') == 1, 'tentativo ripetuto nel registro: %s' % t
+    completati = sorted(t for t, e in esiti.items() if 'completato' in e)
+    blocchi = {'tentativo %d' % b['tentativo']: b for b in stato['blocchi']}
+    assert len(blocchi) == len(stato['blocchi']) and sorted(blocchi) == completati, \
+        'registro e stato non coincidono: completati %s, blocchi %s' % (completati, sorted(blocchi))
+    sha_compl = {c[3]: c[6] for c in righe if len(c) >= 7 and c[5] == 'completato'}
+    attesi = 1
+    for b in stato['blocchi']:
+        assert sha_compl['tentativo %d' % b['tentativo']] == b['sha256_consegne']
+        a_, z_ = [int(x[1:]) for x in b['pacchetti'].split('-')]
+        assert a_ == attesi and z_ >= a_, 'pacchetti non contigui: %s' % b['pacchetti']
+        attesi = z_ + 1
+    assert attesi == stato['n'] + 1
+    FALLITI[:] = sorted((t for t, e in esiti.items() if {'fallito', 'interrotto'} & set(e) and 'completato' not in e),
+                        key=lambda t: int(t.split()[1]))
+    STORIA[:] = [controlla_storia(reg_dir)]
+    G.CARTELLA_CACHE = cache
+    D = G.carica_dati()
+    import decifra
+    stato_dec = decifra.prepara(cache)
     punti = {}
     for b in stato['blocchi']:
         d = os.path.join(reg_dir, b['cartella'])
         imp = json.load(open(os.path.join(d, 'impegni.json')))
+        assert imp.get('modalita') == modalita
+        assert imp['sha256_generatore'] == cong['generatore_v3.py'] and imp['sha256_decifra'] == cong['decifra.py'] \
+            and imp['sha256_correggi'] == cong['correggi.py'] and imp['sha256_congelamento'] == sha_cong, \
+            'blocco prodotto con file diversi da quelli congelati: ' + b['cartella']
+        assert imp['impronta_pannello'] == stato_dec['impronta_pannello']
+        zb = open(os.path.join(d, 'pubblico.zip'), 'rb').read()
         cb = open(os.path.join(d, 'consegne.json'), 'rb').read()
+        assert hashlib.sha256(zb).hexdigest() == imp['sha256_zip'] == b['sha256_zip']
         assert hashlib.sha256(cb).hexdigest() == imp['sha256_consegne'] == b['sha256_consegne']
         cons = json.loads(cb)
+        chiavi = {}
         for s in sorted(cons):
             kb = open(os.path.join(d, 'chiavi', s + '.json'), 'rb').read()
             assert hashlib.sha256(kb).hexdigest() == imp['sha256_chiavi'][s], 'chiave diversa dall\'impegno: ' + s
             assert s not in punti
-            punti[s] = punteggia(cons[s], json.loads(kb))
+            chiavi[s] = kb
+        # rigenerazione (difetto 5): stessi semi -> stesso zip e stesse chiavi; stesso zip -> stesse consegne
+        numeri = [int(s[1:]) for s in sorted(chiavi)]
+        semi = [bytes.fromhex(json.loads(chiavi[s])['seme_pacchetto']) for s in sorted(chiavi)]
+        zb2, ch2, _ = G.costruisci(D, numeri, semi, cong['generatore_v3.py'])
+        assert zb2 == zb, 'zip non rigenerabile dai semi: ' + b['cartella']
+        assert all(ch2[s] == chiavi[s] for s in chiavi), 'chiavi non rigenerabili dai semi: ' + b['cartella']
+        pub = G.leggi_zip(zb)
+        cons2 = {s: decifra.decifra(stato_dec, pub[s + '_corpus.txt'].decode('utf-8'), pub[s + '_esame.txt'].decode('utf-8'))
+                 for s in sorted(chiavi)}
+        assert canonico(cons2) == cb, 'consegne non rigenerabili dallo zip: ' + b['cartella']
+        for s in sorted(cons):
+            punti[s] = punteggia(cons[s], json.loads(chiavi[s]))
     assert len(punti) == stato['n']
     return punti
 
 
+STORIA = []
+
+
 if __name__ == '__main__':
     if sys.argv[1] == '--prova':
-        punti = aggrega_prova(sys.argv[2]); usc = sys.argv[3]
+        punti = aggrega_prova(sys.argv[2], sys.argv[4], 'collaudo' if '--collaudo' in sys.argv[5:] else 'prova')
+        usc = sys.argv[3]
     else:
         cons = json.load(open(sys.argv[1]))
         cart = sys.argv[2]; usc = sys.argv[3]
@@ -270,6 +367,7 @@ if __name__ == '__main__':
                     punti[s] = punteggia(cons[s], json.load(open(p))); break
     agg = aggrega(punti)
     agg['tentativi_falliti'] = list(FALLITI)
+    agg['storia'] = list(STORIA)
     json.dump({'per_pacchetto': punti, 'aggregato': agg}, open(usc, 'w'), indent=1, ensure_ascii=False, sort_keys=True)
     for k in ('n', 'n_reali', 'dF', 'dF_ic90', 'dF_reale', 'dF_reale_ic90', 'dL', 'B', 'B0', 'dB', 'dB_ic90', 'C_quota', 'C_quota_ic90',
               'M', 'M0', 'M0_campo', 'dM', 'dM_ic90', 'M_esatti', 'M_esatti_struttura', 'M_esatti_resto', 'M_brier', 'M_brier0',
