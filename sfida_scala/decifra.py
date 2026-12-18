@@ -24,6 +24,11 @@ canonico) deve essere SHA_PANNELLO; le voci scartate dalla grafia si contano e s
 dell'impronta; rifiuta python -O.
 v3.2 (seconda revisione R2): anche i caratteri che la traslitterazione scarta (CDLI, sanscrito)
 si contano e sono parte dell'impronta del pannello.
+v3.3 (terza revisione R2): nell'impronta anche i token CDLI scartati e le voci più corte di 3
+sillabe (k1) o di 3 consonanti (k2). L'impronta copre l'intero contenuto del pannello, quindi
+fissa anche i lessici di nomi derivati da Faker (i cui serbatoi il generatore controlla con
+SHA_SERBATOI_NOMI); le fonti scaricate restano in cache solo come file, ognuno controllato da
+SHA-256 a ogni lettura.
 """
 import os, sys, re, io, csv, json, math, hashlib, collections, urllib.request
 import numpy as np
@@ -160,6 +165,8 @@ def costruisci_pannello(cache):
                 if w:
                     k = chiave_da_ridotta(translit_a_ridotta(w), nm)
                     if k: S[nm].add(k)
+                else:
+                    SCARTATE[nm, 'token non parola'] += 1      # v3.3: contati
         Lg = 'sum' if lang == 'sux' else ('akk' if lang.startswith('akk') else None)
         if Lg:
             for tok in toks:
@@ -172,6 +179,8 @@ def costruisci_pannello(cache):
                 if w:
                     k = chiave_da_ridotta(translit_a_ridotta(w), 'nomi %s:%s' % (Lg, cat))
                     if k: S['nomi %s:%s' % (Lg, cat)].add(k)
+                else:
+                    SCARTATE['nomi %s:%s' % (Lg, cat), 'token non parola'] += 1
     del testo
     slp = {'A': 'a', 'I': 'i', 'U': 'u', 'f': 'ri', 'F': 'ri', 'x': 'li', 'E': 'ai', 'O': 'au', 'K': 'k', 'G': 'g',
            'N': 'n', 'c': 's', 'C': 's', 'j': 's', 'J': 's', 'Y': 'n', 'w': 't', 'W': 't', 'q': 'd', 'Q': 'd',
@@ -202,6 +211,8 @@ def costruisci_pannello(cache):
     for nm in sorted(S):
         k1 = frozenset(k for k in S[nm] if len(k) >= 3)
         k2 = frozenset(s for s in (sk2(k) for k in S[nm]) if len(s) >= 3)
+        SCARTATE[nm, 'chiave k1 sotto 3 sillabe'] += sum(1 for k in S[nm] if len(k) < 3)      # v3.3
+        SCARTATE[nm, 'scheletro k2 sotto 3 consonanti'] += sum(1 for k in S[nm] if len(sk2(k)) < 3)
         pann[nm] = (fam[nm], k1, k2)
     return pann
 
@@ -218,7 +229,7 @@ def impronta_pannello(pann):
     return h.hexdigest()
 
 
-SHA_PANNELLO = 'e9bb47b066ce2052bc43a3804c631745edae22e93e2fb6e7949e3c57fbe51bac'     # fissato al congelamento della v3.2
+SHA_PANNELLO = 'f4f062c9d55af6ba50ac0fffbbeb64434c54e377bda503b6f1b33dc92da75372'     # fissato al congelamento della v3.3
 
 
 # ---------------------------------------------------------------- stato del decifratore

@@ -16,6 +16,18 @@ v3.2 (18/12, dopo la seconda revisione R2 del commit 9c91bf6: NON APPROVATO 14; 
   - controllo del LEGGIMI anche contro parole inglesi comuni;
   - installazione di faker/unidecode ricontrollata in un processo nuovo.
 
+v3.3 (18/12, dopo la terza revisione R2 del commit 0744d90: NON APPROVATO 14, 18, 20):
+  - un clone avanti rispetto a origin/main si accetta solo se i commit in più toccano soltanto
+    sfida_scala/prova/ (resti di un tentativo); altrimenti si rifiuta;
+  - un tentativo interrotto dopo che le consegne sono state inviate e le chiavi scritte e
+    coerenti con gli impegni NON si butta: all'avvio successivo viene completato (stato e
+    riga "completato (ripreso)"), così chi esegue non può vedere le chiavi e poi rifare il
+    blocco; solo un tentativo senza chiavi complete diventa "interrotto";
+  - negli impegni anche la versione di zlib; il correttore rifiuta di rigenerare con versioni
+    diverse;
+  - installazione: dopo pip il percorso dei pacchetti utente si aggiunge a sys.path e
+    l'import si prova nello stesso processo.
+
 v3.1 (17/12 sera, dopo la revisione R2 del commit 9b947b0: NON APPROVATO 11, 14, 18, 20):
   - rifiuta di girare con python -O (gli assert sono protezioni);
   - la prova vera richiede --repo, con origin uguale al repository ufficiale, allineato a
@@ -703,8 +715,15 @@ def assicura_pacchetti():
         for m in list(sys.modules):
             if m.startswith(('faker', 'unidecode')):
                 del sys.modules[m]
-        import importlib
+        import importlib, site
+        for d in [site.getusersitepackages()] + list(site.getsitepackages()):
+            if os.path.isdir(d) and d not in sys.path:
+                sys.path.append(d)
         importlib.invalidate_caches()
+        try:
+            import faker, unidecode      # noqa: F401  (v3.3: import nello stesso processo)
+        except ImportError as e:
+            esigi(False, 'pacchetti installati ma non importabili in questo processo: %s; rilanciare il comando' % e)
         r = subprocess.run([sys.executable, '-c', 'import importlib.metadata as m; '
                             'print(m.version("faker"), m.version("unidecode"))'], capture_output=True, text=True)
         esigi(r.returncode == 0 and r.stdout.split() == [FAKER_VERSIONE, UNIDECODE_VERSIONE],
@@ -1508,6 +1527,27 @@ def controlla_congelamento(qui):
     return cong, sha(b)
 
 
+def versioni_ambiente():
+    import numpy, scipy, zlib
+    return {'python': sys.version.split()[0], 'numpy': numpy.__version__, 'scipy': scipy.__version__,
+            'zlib': zlib.ZLIB_RUNTIME_VERSION}
+
+
+def blocco_completo(bdir):
+    """v3.3: il tentativo ha consegne, impegni e tutte le chiavi coerenti con gli impegni?"""
+    try:
+        imp = json.load(open(os.path.join(bdir, 'impegni.json')))
+        cb = open(os.path.join(bdir, 'consegne.json'), 'rb').read()
+        if sha(cb) != imp['sha256_consegne']:
+            return None
+        for s_, h in imp['sha256_chiavi'].items():
+            if sha(open(os.path.join(bdir, 'chiavi', s_ + '.json'), 'rb').read()) != h:
+                return None
+        return imp
+    except (OSError, ValueError, KeyError):
+        return None
+
+
 def righe_registro(p_reg):
     return [r.rstrip('\n').split('\t') for r in open(p_reg)] if os.path.exists(p_reg) else []
 
@@ -1597,18 +1637,49 @@ def main():
     if head != orig:
         esigi(subprocess.run(['git', '-C', a.repo, 'merge-base', '--is-ancestor', orig, head]).returncode == 0,
               'il clone non è allineato a origin/main: fare git pull prima')
+        rel_prova = os.path.relpath(reg_dir, a.repo).replace(os.sep, '/') + '/'
+        extra = [f for f in git(a.repo, 'diff', '--name-only', orig, head).split() if f]
+        esigi(all(f.startswith(rel_prova) for f in extra),
+              'il clone ha commit locali fuori da sfida_scala/prova: ' + ', '.join(extra[:5]))
         git(a.repo, '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD:main')
     sys.path.insert(0, qui)
     import decifra, correggi, numpy, scipy
     righe = righe_registro(p_reg)
-    aperti = senza_esito(righe)
-    if aperti:                                     # v3.2: tentativi interrotti senza esito
-        for tnt in aperti:
+    stato = json.load(open(p_stato)) if os.path.exists(p_stato) else {'n': a.n, 'fatti': 0, 'blocchi': [], 'modalita': modalita}
+    # v3.3: un tentativo con consegne inviate e chiavi complete conta (completato, ripreso);
+    # gli altri tentativi senza esito diventano "interrotto"
+    inizi = {c[3]: c for c in righe if len(c) >= 6 and c[5] == 'inizio'}
+    compl = {c[3] for c in righe if len(c) >= 6 and c[5] == 'completato'}
+    in_stato = {'tentativo %d' % b['tentativo'] for b in stato['blocchi']}
+    ripresi, interrotti = [], []
+    for tnt in sorted(inizi, key=lambda t: int(t.split()[1])):
+        if tnt in in_stato:
+            continue
+        n_t = int(tnt.split()[1])
+        bdir_t = os.path.join(reg_dir, 'tentativo_%02d' % n_t)
+        imp_t = blocco_completo(bdir_t)
+        es_t = {c[5] for c in righe if len(c) >= 6 and c[3] == tnt}
+        if imp_t is not None and imp_t.get('modalita') == modalita:
+            a_, z_ = [int(x[1:]) for x in inizi[tnt][4].split('-')]
+            esigi(a_ == stato['fatti'] + 1, 'tentativo ripreso non contiguo: ' + tnt)
+            stato['fatti'] += z_ - a_ + 1
+            stato['blocchi'].append({'blocco': len(stato['blocchi']) + 1, 'tentativo': n_t, 'cartella': os.path.basename(bdir_t),
+                                     'pacchetti': inizi[tnt][4], 'sha256_consegne': imp_t['sha256_consegne'],
+                                     'sha256_zip': imp_t['sha256_zip']})
+            if tnt not in compl:
+                open(p_reg, 'a').write('\t'.join([ora()] + inizi[tnt][1:5] + ['completato', imp_t['sha256_consegne'],
+                                                                             'ripreso all\'avvio successivo']) + '\n')
+            ripresi.append(tnt)
+        elif not {'completato', 'fallito', 'interrotto'} & es_t:
             open(p_reg, 'a').write('\t'.join([ora(), modalita, '-', tnt, '-', 'interrotto',
                                                'nessun esito registrato; chiuso all\'avvio successivo']) + '\n')
-        commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativi interrotti chiusi (%s)' % ', '.join(aperti))
+            interrotti.append(tnt)
+    if ripresi or interrotti:
+        if ripresi:
+            open(p_stato, 'w').write(json.dumps(stato, indent=1, sort_keys=True))
+        commit_e_push(a.repo, [p_reg] + ([p_stato] if ripresi else []),
+                      'sfida_scala: tentativi ripresi %s, interrotti %s' % (ripresi, interrotti))
         righe = righe_registro(p_reg)
-    stato = json.load(open(p_stato)) if os.path.exists(p_stato) else {'n': a.n, 'fatti': 0, 'blocchi': [], 'modalita': modalita}
     if stato['n'] != a.n or stato['fatti'] >= stato['n'] or stato.get('modalita') != modalita:
         open(p_reg, 'a').write('\t'.join([ora(), modalita, 'rifiutato', 'n %d, fatti %d su %d, modalità dello stato %s'
                                            % (a.n, stato['fatti'], stato['n'], stato.get('modalita')), sha_gen]) + '\n')
@@ -1659,7 +1730,7 @@ def main():
                    'impronta_pannello': stato_dec['impronta_pannello'],
                    'sha256_zip': sha(zb), 'sha256_consegne': sha(cb),
                    'sha256_chiavi': {s_: sha(b) for s_, b in ch.items()},
-                   'versioni': {'python': sys.version.split()[0], 'numpy': numpy.__version__, 'scipy': scipy.__version__}}
+                   'versioni': versioni_ambiente()}
         open(os.path.join(bdir, 'impegni.json'), 'w').write(json.dumps(impegni, indent=1, sort_keys=True))
         fase = 'commit delle consegne'
         commit_e_push(a.repo, [bdir], 'sfida_scala: consegne del tentativo %d, prima delle chiavi' % tentativo)

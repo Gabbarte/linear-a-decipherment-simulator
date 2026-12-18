@@ -6,10 +6,12 @@ N languages drawn at random (natural ones from NorthEuraLex, or invented ones wi
 
 | file | SHA-256 |
 |---|---|
-| `generatore_v3.py` | `8f8fd499a791dfc00889802be37a86ea002e93915abd3fbff5f26e6ee954ce8a` |
-| `decifra.py` | `763e1c1e828a5ce2c781058fa59e29ceaa69fc0caab5a0e24268db416e80503a` |
-| `correggi.py` | `3476353b2a93a9a2026931d610264c81ef462ee3917fd7bfccfc014264fe1822` |
-| `congelamento.json` | `e5fe754cd84226f1e54f8f1edcb3664cebec29c284b773ad2da96f3cc52763f9` |
+| `generatore_v3.py` | `18ba3afaf4e310cf9dee685a6079ff5b2f35a54497d1740a5874f1cbcd77ba36` |
+| `decifra.py` | `a830445db523d650d5eba92f7423aba62c9bca5820323b8119d1a3877bdf8117` |
+| `correggi.py` | `13363399a058594e05ccd546d5a7ce34ddddb550b8ef3719caf16a112dacc820` |
+| `congelamento.json` | `c253c0a5bab48001b4e6b73e8b1038b8dd50238cd8dbe4088ba8224307d4bd16` |
+
+**Version 3.3** (18/12/2026, after a third review of 3.2): a clone ahead of `origin/main` is accepted only if the extra commits touch `sfida_scala/prova/` alone; an attempt interrupted after its deliveries were pushed and its keys written (and matching the commitments) is completed at the next start ("completato, ripreso") instead of being discarded, so whoever runs the test cannot see keys and then redo the block; the aggregator requires the git history for a real test and refuses to re-derive with python/numpy/scipy/zlib versions different from the commitments; discarded CDLI tokens and keys shorter than 3 syllables/consonants are counted in the panel fingerprint (now `f4f062c9…`); packages installed by pip are imported in the same process. Development outputs unchanged.
 
 **Version 3.2** (18/12/2026) after a second external review of 3.1 (commit 9c91bf6: requirement 14 and further defects): the three hashes live in `congelamento.json` (the generator also checks itself); the "inizio" line is written inside the protected block, and an "inizio" left without outcome (machine switched off, failed push) is closed as "interrotto" at the next start, after pushing any leftover files of that attempt; mode (test or rehearsal) is recorded in state, log and commitments, and the aggregator accepts only the requested mode; `--n-blocco` is validated; seeds are paired with keys by packet label; the minimum of 2 swapped signs is recorded in the key; characters dropped by the CDLI/Sanskrit transliteration are counted in the panel fingerprint (now `e9bb47b0…`); the aggregator **re-derives every block** (regenerates the public zip and the keys from the seeds with the frozen generator, re-runs the frozen decipherer, compares byte for byte), checks that log and state agree, and checks in the git history that both only grew by appending. Development outputs: same zip, byte-identical deliveries, same rule outcomes. Residual risk, declared: the aggregator proves that every block is what the frozen code produces from the recorded seeds, not that the seeds came from `os.urandom`; a force-push on GitHub is not visible from a clone and is checked by the reviewer on GitHub.
 

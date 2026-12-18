@@ -32,6 +32,14 @@ tentativi "interrotto" insieme ai falliti. Riporta in più la quota di famiglie 
 soli pacchetti reali in cui passa un candidato (la regola I resta quella fissata, che conta
 un passaggio in un pacchetto artificiale come sbagliato).
 Uso (prova): python correggi.py --prova <repo>/sfida_scala/prova <uscita.json> <cache> [--collaudo]
+
+v3.3 (terza revisione R2): il controllo della storia git è obbligatorio per la prova (una copia
+senza .git è rifiutata); prima di rigenerare un blocco si controlla che python, numpy, scipy e
+zlib siano quelli degli impegni; i tentativi "completato (ripreso)" contano come completati.
+Note sui punteggi riportati senza regola: M_brier0 è il Brier di chi dà confidenza 0 a ogni
+glossa, cioè mean((0 - esatto)^2) = quota di glosse esatte (per questo coincide con
+un'accuratezza); M_fiducia_eccessiva usa l'approssimazione normale fissata nel §5.4 del
+protocollo (somma delle confidenze contro esatti, soglia 2·sqrt(Σc(1−c))).
 """
 import sys, os, json, math, hashlib, collections
 import numpy as np
@@ -172,6 +180,7 @@ def aggrega(punti):
     res['M_esatti_struttura'] = int(arr('M_esatti_struttura').sum()); res['M_esatti_resto'] = int(arr('M_esatti_resto').sum())
     mr = arr('M_esatti_resto')
     res['M_quota_resto'] = float(mr.sum() / mn.sum()); res['M_quota_resto_ic90'] = ic(mr[idx].sum(1) / mn[idx].sum(1))
+    # M_brier0: Brier delle confidenze tutte a 0 = mean((0 - e)^2) = quota di esatti (§5.4)
     res['M_brier'] = float(arr('M_brier').sum() / mn.sum()); res['M_brier0'] = float(arr('M_esatti').sum() / mn.sum())
     sc, sv = float(arr('M_conf').sum()), float(arr('M_var').sum())
     res['M_somma_conf'] = sc; res['M_fiducia_eccessiva'] = bool(sc - res['M_esatti'] > 2 * math.sqrt(sv))
@@ -309,6 +318,8 @@ def aggrega_prova(reg_dir, cache, modalita='prova'):
     FALLITI[:] = sorted((t for t, e in esiti.items() if {'fallito', 'interrotto'} & set(e) and 'completato' not in e),
                         key=lambda t: int(t.split()[1]))
     STORIA[:] = [controlla_storia(reg_dir)]
+    assert modalita == 'collaudo' or STORIA[0] == 'storia git controllata', \
+        'la prova si aggrega solo da un clone git del repository (storia obbligatoria)'
     G.CARTELLA_CACHE = cache
     D = G.carica_dati()
     import decifra
@@ -318,6 +329,9 @@ def aggrega_prova(reg_dir, cache, modalita='prova'):
         d = os.path.join(reg_dir, b['cartella'])
         imp = json.load(open(os.path.join(d, 'impegni.json')))
         assert imp.get('modalita') == modalita
+        assert imp['versioni'] == G.versioni_ambiente(), \
+            'ambiente diverso da quello della prova (%s contro %s): rigenerare con le stesse versioni' % (
+                imp['versioni'], G.versioni_ambiente())
         assert imp['sha256_generatore'] == cong['generatore_v3.py'] and imp['sha256_decifra'] == cong['decifra.py'] \
             and imp['sha256_correggi'] == cong['correggi.py'] and imp['sha256_congelamento'] == sha_cong, \
             'blocco prodotto con file diversi da quelli congelati: ' + b['cartella']
