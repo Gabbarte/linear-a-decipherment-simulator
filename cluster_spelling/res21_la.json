@@ -1,0 +1,335 @@
+{
+ "max_z": 1.0733834503783708,
+ "p_family": 0.957042957042957,
+ "fake_maxz_median": 2.3136033104093086,
+ "fake_maxz_95": 3.805359380731741,
+ "top": [
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "regr",
+    "fill_a"
+   ],
+   10,
+   7.149,
+   1.0733834503783708,
+   0.18981018981018982,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "prog",
+    "fill_a"
+   ],
+   10,
+   7.15,
+   1.0724977216874871,
+   0.18981018981018982,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "fill_a",
+    "fill_a"
+   ],
+   10,
+   7.172,
+   1.0638485469472534,
+   0.19080919080919082,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "regr",
+    "regr"
+   ],
+   10,
+   7.241,
+   1.0448270081432538,
+   0.18981018981018982,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "prog",
+    "regr"
+   ],
+   10,
+   7.242,
+   1.0441101821482222,
+   0.19080919080919082,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "fill_a",
+    "regr"
+   ],
+   10,
+   7.264,
+   1.0355687216737268,
+   0.19080919080919082,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "omit",
+    "fill_a"
+   ],
+   10,
+   7.264,
+   1.023184234487557,
+   0.19880119880119881,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "fill_i",
+    "fill_a"
+   ],
+   10,
+   7.268,
+   1.017437550416098,
+   0.1978021978021978,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "omit",
+    "regr"
+   ],
+   10,
+   7.356,
+   0.9941490844572665,
+   0.20279720279720279,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   [
+    "fill_i",
+    "fill_i",
+    "regr"
+   ],
+   10,
+   7.36,
+   0.988382846052096,
+   0.19880119880119881,
+   [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ra-tu-me",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "pa-i-to"
+   ]
+  ]
+ ],
+ "davis_central": [
+  [
+   "LA all 3+",
+   "LGPN I (islands, Crete)",
+   10,
+   13.341,
+   0.8601398601398601,
+   [
+    "a-ka-ta",
+    "a-ri-pa",
+    "a-ro-te",
+    "a-ta-na",
+    "a-ta-re",
+    "da-ma-te",
+    "ka-i-ro",
+    "ku-su-ni",
+    "pi-ta-ra",
+    "ru-ma-ta"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "LGPN VA (coastal Asia Minor)",
+   10,
+   9.438,
+   0.48151848151848153,
+   [
+    "a-ka-ta",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "da-ma-te",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "ma-ka-ri-te",
+    "pa-i-to"
+   ]
+  ],
+  [
+   "LA all 3+",
+   "Zgusta (Anatolian)",
+   2,
+   5.515,
+   0.977022977022977,
+   [
+    "a-pa-di",
+    "ka-i-ka"
+   ]
+  ],
+  [
+   "LA persons 3+",
+   "LGPN I (islands, Crete)",
+   1,
+   2.268,
+   0.8921078921078921,
+   [
+    "ru-ma-ta"
+   ]
+  ],
+  [
+   "LA persons 3+",
+   "LGPN VA (coastal Asia Minor)",
+   0,
+   1.654,
+   1.0,
+   []
+  ],
+  [
+   "LA persons 3+",
+   "Zgusta (Anatolian)",
+   0,
+   0.942,
+   1.0,
+   []
+  ]
+ ]
+}

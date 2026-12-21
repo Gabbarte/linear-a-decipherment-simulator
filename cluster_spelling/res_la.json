@@ -1,0 +1,229 @@
+{
+ "LA all 3+": {
+  "LGPN I (islands, Crete) / echo": {
+   "n": 477,
+   "obs": 10,
+   "null": 13.17,
+   "p": 0.85311,
+   "hits": [
+    "a-ka-ta",
+    "a-ri-pa",
+    "a-ro-te",
+    "a-ta-na",
+    "a-ta-re",
+    "da-ma-te",
+    "ka-i-ro",
+    "ku-su-ni",
+    "pi-ta-ra",
+    "ru-ma-ta"
+   ]
+  },
+  "LGPN I (islands, Crete) / last": {
+   "n": 477,
+   "obs": 11,
+   "null": 14.6,
+   "p": 0.86811,
+   "hits": [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ri-pa",
+    "a-ro-te",
+    "a-ru-ra",
+    "a-ta-na",
+    "a-ta-re",
+    "da-ma-te",
+    "ka-i-ro",
+    "pi-ta-ra",
+    "ru-ma-ta"
+   ]
+  },
+  "LGPN I (islands, Crete) / first": {
+   "n": 477,
+   "obs": 15,
+   "null": 14.98,
+   "p": 0.54215,
+   "hits": [
+    "a-ka-ta",
+    "a-ma-ra-ne",
+    "a-mi-ta",
+    "a-ri-pa",
+    "a-ri-su",
+    "a-ro-te",
+    "a-ru-ra",
+    "a-ta-na",
+    "a-ta-re",
+    "ka-i-ro",
+    "ma-ru-a",
+    "pa-ra-ne",
+    "ru-ma-ta",
+    "sa-ma-ro",
+    "sa-ma-ti"
+   ]
+  },
+  "LGPN VA (coastal Asia Minor) / echo": {
+   "n": 477,
+   "obs": 10,
+   "null": 9.42,
+   "p": 0.46895,
+   "hits": [
+    "a-ka-ta",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "da-ma-te",
+    "ka-re-to",
+    "ki-ki-na",
+    "ki-ri-si",
+    "ma-ka-ri-te",
+    "pa-i-to"
+   ]
+  },
+  "LGPN VA (coastal Asia Minor) / last": {
+   "n": 477,
+   "obs": 12,
+   "null": 10.7,
+   "p": 0.38646,
+   "hits": [
+    "a-ka-ta",
+    "a-ki-ro",
+    "a-ri-pa",
+    "a-ta-re",
+    "da-ke-ra",
+    "da-ma-te",
+    "ka-i-ro",
+    "ka-re-to",
+    "ki-ki-na",
+    "ma-ka-ri-te",
+    "pa-i-to",
+    "ro-si-ra"
+   ]
+  },
+  "LGPN VA (coastal Asia Minor) / first": {
+   "n": 477,
+   "obs": 13,
+   "null": 10.24,
+   "p": 0.22608,
+   "hits": [
+    "a-ka-ta",
+    "a-mi-ta",
+    "a-ri-pa",
+    "a-ru-ra",
+    "a-ta-re",
+    "da-ke-ra",
+    "ka-re-to",
+    "ki-ki-na",
+    "ma-ru-a",
+    "pa-i-to",
+    "pa-ta-ne",
+    "sa-ma-ti",
+    "si-ki-ne"
+   ]
+  },
+  "Zgusta (Anatolian) / echo": {
+   "n": 477,
+   "obs": 2,
+   "null": 5.25,
+   "p": 0.9717,
+   "hits": [
+    "a-pa-di",
+    "ka-i-ka"
+   ]
+  },
+  "Zgusta (Anatolian) / last": {
+   "n": 477,
+   "obs": 2,
+   "null": 5.45,
+   "p": 0.9758,
+   "hits": [
+    "a-pa-di",
+    "ka-i-ka"
+   ]
+  },
+  "Zgusta (Anatolian) / first": {
+   "n": 477,
+   "obs": 3,
+   "null": 5.23,
+   "p": 0.89671,
+   "hits": [
+    "a-pa-di",
+    "ka-i-ka",
+    "sa-ro-ke"
+   ]
+  }
+ },
+ "LA persons 3+": {
+  "LGPN I (islands, Crete) / echo": {
+   "n": 70,
+   "obs": 1,
+   "null": 2.29,
+   "p": 0.90331,
+   "hits": [
+    "ru-ma-ta"
+   ]
+  },
+  "LGPN I (islands, Crete) / last": {
+   "n": 70,
+   "obs": 1,
+   "null": 2.54,
+   "p": 0.92811,
+   "hits": [
+    "ru-ma-ta"
+   ]
+  },
+  "LGPN I (islands, Crete) / first": {
+   "n": 70,
+   "obs": 3,
+   "null": 2.61,
+   "p": 0.48945,
+   "hits": [
+    "pa-ra-ne",
+    "ru-ma-ta",
+    "sa-ma-ro"
+   ]
+  },
+  "LGPN VA (coastal Asia Minor) / echo": {
+   "n": 70,
+   "obs": 0,
+   "null": 1.66,
+   "p": 1.0,
+   "hits": []
+  },
+  "LGPN VA (coastal Asia Minor) / last": {
+   "n": 70,
+   "obs": 0,
+   "null": 1.87,
+   "p": 1.0,
+   "hits": []
+  },
+  "LGPN VA (coastal Asia Minor) / first": {
+   "n": 70,
+   "obs": 1,
+   "null": 1.8,
+   "p": 0.84252,
+   "hits": [
+    "pa-ta-ne"
+   ]
+  },
+  "Zgusta (Anatolian) / echo": {
+   "n": 70,
+   "obs": 0,
+   "null": 0.9,
+   "p": 1.0,
+   "hits": []
+  },
+  "Zgusta (Anatolian) / last": {
+   "n": 70,
+   "obs": 0,
+   "null": 0.93,
+   "p": 1.0,
+   "hits": []
+  },
+  "Zgusta (Anatolian) / first": {
+   "n": 70,
+   "obs": 0,
+   "null": 0.92,
+   "p": 1.0,
+   "hits": []
+  }
+ }
+}
