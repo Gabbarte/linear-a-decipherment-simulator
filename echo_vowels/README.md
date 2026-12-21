@@ -2,6 +2,8 @@
 
 Author: Gabriele Goi. Date: 20 December 2026.
 
+Note: Goi, G. (2026). *Same-vowel adjacent syllables in Linear A: a permutation test*. Zenodo. https://doi.org/10.5281/zenodo.25480353
+
 Place this folder next to `src/` of github.com/Gabbarte/linear-a-decipherment-simulator (it imports `corpora.py` and `conv.py`).
 Data, as in `src/config.py`: `data/lineara.xyz/` (mwenge/lineara.xyz, commit 9c81beba), then run `src/build_la_corpus.py`;
 `data/ext/linearb.xyz/` (mwenge/linearb.xyz, commit 84e0b00e); NorthEuraLex CLDF (lexibank/northeuralex, commit e9a8119f) in a local folder (set its path in run2.py, run5.py and run6.py; default /home/claude/nel).
