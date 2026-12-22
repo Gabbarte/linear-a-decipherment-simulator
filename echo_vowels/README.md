@@ -1,6 +1,6 @@
 # Same-vowel adjacent syllables in Linear A: a permutation test (code and results)
 
-Author: Gabriele Goi. Date: 20 December 2026.
+Author: Gabriele Goi. Date: 20 December 2026; version 2, 22 December 2026.
 
 Note: Goi, G. (2026). *Same-vowel adjacent syllables in Linear A: a permutation test*. Zenodo. https://doi.org/10.5281/zenodo.25480353
 
@@ -14,5 +14,10 @@ Run with PYTHONHASHSEED=0 (the scripts relaunch themselves if it is not set), in
 - run3.py: Linear A, main analysis and sensitivities -> res_step3.json
 - run4.py: power, 1,000 Linear B subsamples of 494 types -> res_step4.json
 - run5.py, run6.py: exploratory checks added after the results (no-echo baselines; harmony power) -> res_step5/6_exploratory.json
+- run7.py (added in version 2, exploratory, not pre-registered): stress tests on Linear B subsamples of the size of Linear A
+  (A_x: a share x of the CV values gets another vowel; B_x: only a share x of the words keep their vowels; C_1: three vowels),
+  bootstrap interval for R1 of Linear A, three-vowel variant (after Tsirkas 2026, section 6.3) -> res_step7_v2.json (about 2 minutes on 2 cores)
+
+Version 2 also cites Tsirkas (2026, section 6.3), missed in version 1. run1.py-run6.py and their results are unchanged.
 
 The Knossos ivory sceptre (KN Zg 57-58) is excluded and never printed.
