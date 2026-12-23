@@ -4,6 +4,8 @@ N languages drawn at random (natural ones from NorthEuraLex, or invented ones wi
 
 ## Frozen files: version 3.4 (23 December 2026) — approved by the external review, test not yet run
 
+**Preregistration deposited on Zenodo on 23 December 2026: [10.5281/zenodo.25568727](https://doi.org/10.5281/zenodo.25568727).** Announced draw: drand quicknet, round 35217412, 28 December 2026, 11:00:00 UTC (`annuncio.json`). Protocol, decision rules and predictions in English: `PROTOCOL.md`. This is the only announcement for this test; the deposited copy is the reference.
+
 | file | SHA-256 |
 |---|---|
 | `generatore_v3.py` | `3fbc9176c1a8b7c7d9b646977755183935bde2b189cbd60c74bbc6609f035fa5` |
