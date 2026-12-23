@@ -3,7 +3,7 @@
 """
 correggi.py — Lineare A, sfida alla cieca in scala (F16a, 17/12/2026).
 
-Correttore congelato (v3.1). Punteggi del §5 di sfida-dieci.md (S_F, Δ_F, Δ_F|reale, Brier di
+Correttore congelato (v3.4). Punteggi del §5 di sfida-dieci.md (S_F, Δ_F, Δ_F|reale, Brier di
 P(artificiale) contro il Brier del priore nominale 0,25 calcolato sugli stessi pacchetti, cioè
 sugli scenari realizzati (atteso 0,1875), classificazioni, significati con M0, calibrazione,
 lingua) con intervalli bootstrap al 90% (10.000 ricampionamenti dei pacchetti, seme 123);
@@ -15,27 +15,13 @@ Il correttore legge consegne e chiavi; non modifica le consegne (le riceve, ne c
 SHA-256 canonico prima e dopo il punteggio e controlla che non cambi).
 
 Uso (sviluppo): python correggi.py <consegne.json> <cartella_con_le_chiavi> <uscita.json>
-Uso (prova):    python correggi.py --prova <repo>/sfida_scala/prova <uscita.json>
+Uso (prova):    python correggi.py --prova <cartella della prova> <uscita.json> <cache> [--collaudo]
 
-v3.1 (dopo la revisione R2): tutte le regole usano gli intervalli (anche I e "≤ 3% dal
-resto"); l'aggregazione della prova controlla che ogni "inizio" del registro abbia un
-"completato" o un "fallito" e riporta i tentativi falliti; rifiuta python -O.
-
-v3.2 (seconda revisione R2): l'aggregazione della prova (1) controlla i tre file contro
-congelamento.json; (2) RIDERIVA ogni blocco: rigenera lo zip pubblico e le chiavi dai semi
-scritti nelle chiavi con il generatore congelato e rifà le consegne con il decifratore
-congelato, byte per byte; (3) controlla la coerenza tra registro e stato (ogni "completato"
-ha il suo blocco e viceversa, pacchetti P001-PN contigui, nessun tentativo ripetuto) e, se il
-repository è disponibile, che registro e stato siano cresciuti solo per aggiunta in tutta la
-storia git; (4) accetta solo blocchi della modalità richiesta (prova o collaudo); (5) conta i
-tentativi "interrotto" insieme ai falliti. Riporta in più la quota di famiglie sbagliate tra i
-soli pacchetti reali in cui passa un candidato (la regola I resta quella fissata, che conta
-un passaggio in un pacchetto artificiale come sbagliato).
-Uso (prova): python correggi.py --prova <repo>/sfida_scala/prova <uscita.json> <cache> [--collaudo]
-
-v3.3 (terza revisione R2): il controllo della storia git è obbligatorio per la prova (una copia
-senza .git è rifiutata); prima di rigenerare un blocco si controlla che python, numpy, scipy e
-zlib siano quelli degli impegni; i tentativi "completato (ripreso)" contano come completati.
+v3.4 (quarta revisione): in modalità --prova niente registro né storia git. Il correttore parte
+da annuncio.json ed estrazione.json, controlla la firma drand, ricava i semi dal numero
+estratto e RIFÀ zip, chiavi e consegne con i file congelati, confrontandoli byte per byte con
+quelli della cartella. Punteggi, aggregazione e regole (punteggia, aggrega, regole) sono quelli
+della v3.3, senza modifiche. Rifiuta python -O.
 Note sui punteggi riportati senza regola: M_brier0 è il Brier di chi dà confidenza 0 a ogni
 glossa, cioè mean((0 - esatto)^2) = quota di glosse esatte (per questo coincide con
 un'accuratezza); M_fiducia_eccessiva usa l'approssimazione normale fissata nel §5.4 del
@@ -246,129 +232,44 @@ def regole(r):
     return o
 
 
-FALLITI = []
-
-
-def _storia(repo, rel):
-    """versioni di un file in tutta la storia git (dalla più vecchia)."""
-    import subprocess
-    r = subprocess.run(['git', '-C', repo, 'log', '--reverse', '--format=%H', '--', rel], capture_output=True, text=True)
-    assert r.returncode == 0, r.stderr
-    out = []
-    for h in r.stdout.split():
-        s = subprocess.run(['git', '-C', repo, 'show', '%s:%s' % (h, rel)], capture_output=True)
-        out.append((h, s.stdout if s.returncode == 0 else None))
-    return out
-
-
-def controlla_storia(reg_dir):
-    """v3.2: registro e stato crescono solo per aggiunta in tutta la storia git del repository."""
-    import subprocess
-    repo = subprocess.run(['git', '-C', reg_dir, 'rev-parse', '--show-toplevel'], capture_output=True, text=True)
-    if repo.returncode != 0:
-        return 'storia git non disponibile'
-    repo = repo.stdout.strip()
-    rel = lambda f: os.path.relpath(os.path.join(reg_dir, f), repo)
-    prec = b''
-    for h, b in _storia(repo, rel('registro_tentativi.tsv')):
-        assert b is not None and b.startswith(prec), 'registro riscritto o cancellato al commit %s' % h
-        prec = b
-    assert open(os.path.join(reg_dir, 'registro_tentativi.tsv'), 'rb').read() == prec, 'registro diverso dall\'ultimo commit'
-    prec = []
-    for h, b in _storia(repo, rel('stato.json')):
-        assert b is not None, 'stato cancellato al commit %s' % h
-        bl = json.loads(b)['blocchi']
-        assert bl[:len(prec)] == prec, 'blocchi tolti o cambiati nello stato al commit %s' % h
-        prec = bl
-    assert json.load(open(os.path.join(reg_dir, 'stato.json')))['blocchi'] == prec, 'stato diverso dall\'ultimo commit'
-    return 'storia git controllata'
-
-
-def aggrega_prova(reg_dir, cache, modalita='prova'):
-    """Prova a blocchi (v3.2): controlli del congelamento, del registro, dello stato e della
-    storia; rigenerazione di zip, chiavi e consegne; poi punteggi."""
+def verifica_prova(cart, cache, modalita='prova'):
+    """Rifà la prova dall'estrazione pubblica e la confronta con la cartella; poi i punteggi."""
     qui = os.path.dirname(os.path.abspath(__file__))
     sys.path.insert(0, qui)
     import generatore_v3 as G
+    import decifra, estrazione
+    leggi = lambda *p: open(os.path.join(cart, *p), 'rb').read()
     cong, sha_cong = G.controlla_congelamento(qui)
-    stato = json.load(open(os.path.join(reg_dir, 'stato.json')))
-    assert stato.get('modalita') == modalita, 'modalità dello stato: %s' % stato.get('modalita')
-    assert stato['fatti'] == stato['n'], 'prova non completa: %d su %d' % (stato['fatti'], stato['n'])
-    righe = G.righe_registro(os.path.join(reg_dir, 'registro_tentativi.tsv'))
-    esiti = collections.defaultdict(list)
-    for c in righe:
-        if len(c) >= 6 and c[3].startswith('tentativo'):
-            assert c[1] == modalita, 'riga del registro di un\'altra modalità: %s' % c
-            esiti[c[3]].append(c[5])
-    assert not G.senza_esito(righe), 'tentativi senza esito nel registro: %s' % G.senza_esito(righe)
-    for t, e in esiti.items():
-        assert e.count('inizio') == 1, 'tentativo ripetuto nel registro: %s' % t
-    completati = sorted(t for t, e in esiti.items() if 'completato' in e)
-    blocchi = {'tentativo %d' % b['tentativo']: b for b in stato['blocchi']}
-    assert len(blocchi) == len(stato['blocchi']) and sorted(blocchi) == completati, \
-        'registro e stato non coincidono: completati %s, blocchi %s' % (completati, sorted(blocchi))
-    sha_compl = {c[3]: c[6] for c in righe if len(c) >= 7 and c[5] == 'completato'}
-    attesi = 1
-    for b in stato['blocchi']:
-        assert sha_compl['tentativo %d' % b['tentativo']] == b['sha256_consegne']
-        a_, z_ = [int(x[1:]) for x in b['pacchetti'].split('-')]
-        assert a_ == attesi and z_ >= a_, 'pacchetti non contigui: %s' % b['pacchetti']
-        attesi = z_ + 1
-    assert attesi == stato['n'] + 1
-    FALLITI[:] = sorted((t for t, e in esiti.items() if {'fallito', 'interrotto'} & set(e) and 'completato' not in e),
-                        key=lambda t: int(t.split()[1]))
-    STORIA[:] = [controlla_storia(reg_dir)]
-    assert modalita == 'collaudo' or STORIA[0] == 'storia git controllata', \
-        'la prova si aggrega solo da un clone git del repository (storia obbligatoria)'
+    ann = estrazione.leggi_annuncio(os.path.join(cart, 'annuncio.json'), sha_cong)
+    G.esigi(ann['modalita'] == modalita, 'modalità dell\'annuncio: ' + ann['modalita'])
+    numero = estrazione.leggi_estrazione(os.path.join(cart, 'estrazione.json'), ann)
+    imp = json.loads(leggi('impegni.json'))
+    G.esigi(imp['sha256_congelamento'] == sha_cong, 'prova fatta con file diversi da quelli congelati')
+    G.esigi(imp['versioni'] == G.versioni_ambiente(), 'ambiente diverso da quello della prova (%s contro %s): rifare con '
+            'le stesse versioni' % (imp['versioni'], G.versioni_ambiente()))
+    numeri = list(range(1, ann['n'] + 1)); sigle = ['P%03d' % k for k in numeri]
+    G.esigi(sorted(os.listdir(os.path.join(cart, 'chiavi'))) == [s + '.json' for s in sigle], 'chiavi mancanti o in più')
     G.CARTELLA_CACHE = cache
-    D = G.carica_dati()
-    import decifra
+    zb, ch, _ = G.costruisci(G.carica_dati(), numeri, estrazione.semi(numero, ann['n']), cong['generatore_v3.py'])
+    G.esigi(leggi('pubblico.zip') == zb, 'zip diverso da quello che esce dall\'estrazione')
+    for s in sigle:
+        G.esigi(leggi('chiavi', s + '.json') == ch[s], 'chiave diversa da quella che esce dall\'estrazione: ' + s)
     stato_dec = decifra.prepara(cache)
-    punti = {}
-    for b in stato['blocchi']:
-        d = os.path.join(reg_dir, b['cartella'])
-        imp = json.load(open(os.path.join(d, 'impegni.json')))
-        assert imp.get('modalita') == modalita
-        assert imp['versioni'] == G.versioni_ambiente(), \
-            'ambiente diverso da quello della prova (%s contro %s): rigenerare con le stesse versioni' % (
-                imp['versioni'], G.versioni_ambiente())
-        assert imp['sha256_generatore'] == cong['generatore_v3.py'] and imp['sha256_decifra'] == cong['decifra.py'] \
-            and imp['sha256_correggi'] == cong['correggi.py'] and imp['sha256_congelamento'] == sha_cong, \
-            'blocco prodotto con file diversi da quelli congelati: ' + b['cartella']
-        assert imp['impronta_pannello'] == stato_dec['impronta_pannello']
-        zb = open(os.path.join(d, 'pubblico.zip'), 'rb').read()
-        cb = open(os.path.join(d, 'consegne.json'), 'rb').read()
-        assert hashlib.sha256(zb).hexdigest() == imp['sha256_zip'] == b['sha256_zip']
-        assert hashlib.sha256(cb).hexdigest() == imp['sha256_consegne'] == b['sha256_consegne']
-        cons = json.loads(cb)
-        chiavi = {}
-        for s in sorted(cons):
-            kb = open(os.path.join(d, 'chiavi', s + '.json'), 'rb').read()
-            assert hashlib.sha256(kb).hexdigest() == imp['sha256_chiavi'][s], 'chiave diversa dall\'impegno: ' + s
-            assert s not in punti
-            chiavi[s] = kb
-        # rigenerazione (difetto 5): stessi semi -> stesso zip e stesse chiavi; stesso zip -> stesse consegne
-        numeri = [int(s[1:]) for s in sorted(chiavi)]
-        semi = [bytes.fromhex(json.loads(chiavi[s])['seme_pacchetto']) for s in sorted(chiavi)]
-        zb2, ch2, _ = G.costruisci(D, numeri, semi, cong['generatore_v3.py'])
-        assert zb2 == zb, 'zip non rigenerabile dai semi: ' + b['cartella']
-        assert all(ch2[s] == chiavi[s] for s in chiavi), 'chiavi non rigenerabili dai semi: ' + b['cartella']
-        pub = G.leggi_zip(zb)
-        cons2 = {s: decifra.decifra(stato_dec, pub[s + '_corpus.txt'].decode('utf-8'), pub[s + '_esame.txt'].decode('utf-8'))
-                 for s in sorted(chiavi)}
-        assert canonico(cons2) == cb, 'consegne non rigenerabili dallo zip: ' + b['cartella']
-        for s in sorted(cons):
-            punti[s] = punteggia(cons[s], json.loads(chiavi[s]))
-    assert len(punti) == stato['n']
-    return punti
-
-
-STORIA = []
+    pub = G.leggi_zip(zb)
+    cons = {s: decifra.decifra(stato_dec, pub[s + '_corpus.txt'].decode('utf-8'), pub[s + '_esame.txt'].decode('utf-8'))
+            for s in sigle}
+    G.esigi(leggi('consegne.json') == canonico(cons), 'consegne diverse da quelle del decifratore congelato')
+    attesi = {'sha256_congelamento': sha_cong, 'impronta_pannello': stato_dec['impronta_pannello'], 'sha256_zip': G.sha(zb),
+              'sha256_consegne': G.sha(canonico(cons)), 'sha256_chiavi': {s: G.sha(ch[s]) for s in sigle},
+              'versioni': G.versioni_ambiente()}
+    G.esigi(imp == attesi, 'impegni.json non corrisponde ai file')
+    return {s: punteggia(cons[s], json.loads(ch[s])) for s in sigle}, ann
 
 
 if __name__ == '__main__':
+    ann = None
     if sys.argv[1] == '--prova':
-        punti = aggrega_prova(sys.argv[2], sys.argv[4], 'collaudo' if '--collaudo' in sys.argv[5:] else 'prova')
+        punti, ann = verifica_prova(sys.argv[2], sys.argv[4], 'collaudo' if '--collaudo' in sys.argv[5:] else 'prova')
         usc = sys.argv[3]
     else:
         cons = json.load(open(sys.argv[1]))
@@ -380,11 +281,13 @@ if __name__ == '__main__':
                 if os.path.exists(p):
                     punti[s] = punteggia(cons[s], json.load(open(p))); break
     agg = aggrega(punti)
-    agg['tentativi_falliti'] = list(FALLITI)
-    agg['storia'] = list(STORIA)
+    if ann:
+        agg['annuncio'] = ann
+        print('DA CONTROLLARE FUORI DAL CODICE: annuncio.json pubblicato prima del %s, e nessun altro annuncio per questa prova'
+              % ann['ora_turno_utc'])
     json.dump({'per_pacchetto': punti, 'aggregato': agg}, open(usc, 'w'), indent=1, ensure_ascii=False, sort_keys=True)
     for k in ('n', 'n_reali', 'dF', 'dF_ic90', 'dF_reale', 'dF_reale_ic90', 'dL', 'B', 'B0', 'dB', 'dB_ic90', 'C_quota', 'C_quota_ic90',
               'M', 'M0', 'M0_campo', 'dM', 'dM_ic90', 'M_esatti', 'M_esatti_struttura', 'M_esatti_resto', 'M_brier', 'M_brier0',
               'M_fiducia_eccessiva', 'M_quota_resto_ic90', 'I_quota_passa', 'I_n_passa', 'I_quota_fam_sbagliata',
-              'tentativi_falliti', 'regole'):
+              'regole'):
         print(k, agg.get(k))

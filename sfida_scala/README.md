@@ -2,14 +2,19 @@
 
 N languages drawn at random (natural ones from NorthEuraLex, or invented ones with probability 1/4), deformed by 3-7 regular sound changes and 0-30% reassigned signs, written like Linear A (Linear B-type syllabary, defective spelling) in corpora of Linear A size, without a bilingual. A frozen decipherer, built only from this project's corpus-internal tools, has to say: family, language, natural or invented, the class of 10 words (personal name, place name, common word) and the meaning of 10 words. A frozen scorer compares the answers with the keys. Question: do the tools beat the prior, and by how much? Protocol, decision rules and predictions (in Italian): `claude/lineare-a/sfida-scala.md` in the project; summary below.
 
-## Frozen files: version 3.1 (17 December 2026, evening)
+## Frozen files: version 3.4 (23 December 2026) — under review, test not yet run
 
 | file | SHA-256 |
 |---|---|
-| `generatore_v3.py` | `18ba3afaf4e310cf9dee685a6079ff5b2f35a54497d1740a5874f1cbcd77ba36` |
+| `generatore_v3.py` | `3fbc9176c1a8b7c7d9b646977755183935bde2b189cbd60c74bbc6609f035fa5` |
 | `decifra.py` | `a830445db523d650d5eba92f7423aba62c9bca5820323b8119d1a3877bdf8117` |
-| `correggi.py` | `13363399a058594e05ccd546d5a7ce34ddddb550b8ef3719caf16a112dacc820` |
-| `congelamento.json` | `c253c0a5bab48001b4e6b73e8b1038b8dd50238cd8dbe4088ba8224307d4bd16` |
+| `correggi.py` | `76566f479fbf318d80a6cbc38d49fb8a76bd7f1b54a3cea783d0bd3211e5c1e8` |
+| `estrazione.py` | `b1286ec225e0b33016b440413e9a90e138ec78734896cc2e44859e1c90a49eaf` |
+| `congelamento.json` | `2652daad7be11244f50089d0a30770fc86185eddbd66ffeed9dcf129a17fa784` |
+
+**Version 3.4** (23/12/2026, after a fourth review of 3.3 split into three independent chats). The reviewer of the scorer found, and we reproduced, a way to rerun the 3.3 test without a trace: redirect only the push URL of the clone, look at the scores, discard the clone, start again, publish the run one likes. **Version 3.3 must not be used for the test.** The remedy is not a better log. The packet seeds no longer come from the machine that runs the test but from a future public random number: round R of the drand "quicknet" beacon (League of Entropy), with R announced and deposited together with the frozen files before it is drawn. Rerunning gives the same packets, so there is nothing to select, and anyone can redo the test. New file `estrazione.py` (announcement, download, offline check of the beacon's BLS signature, seeds). Log, state, blocks, commits and pushes are gone from the generator; `correggi.py --prova` redoes zip, keys and deliveries from the beacon and compares them byte for byte. Packet construction, `decifra.py`, scoring and decision rules are unchanged (same development zip `8be35484…`, identical deliveries).
+
+Not checkable by the code, to be checked from outside: that `annuncio.json` was public before the time of round R, and that no other announcement was made for this test. Rule fixed now: if the frozen code stops on the announced round before writing any output, the error is published and a second round is announced; 300 packets built for this check gave no failure. Declared limits from the review: the vowel-uniformity measure can exceed 1 (rare vowels enter the entropy but not its normaliser; no decision rule changes on 80 development packets; the renormalised version will be reported next to the main result); words longer than 8 syllables use the 8-syllable rate; a panel language that is not among the generator's 38 moves the family but not the language; keys and deliveries depend on the Python, NumPy, SciPy and zlib versions recorded in `impegni.json`.
 
 **Version 3.3** (18/12/2026, after a third review of 3.2): a clone ahead of `origin/main` is accepted only if the extra commits touch `sfida_scala/prova/` alone; an attempt interrupted after its deliveries were pushed and its keys written (and matching the commitments) is completed at the next start ("completato, ripreso") instead of being discarded, so whoever runs the test cannot see keys and then redo the block; the aggregator requires the git history for a real test and refuses to re-derive with python/numpy/scipy/zlib versions different from the commitments; discarded CDLI tokens and keys shorter than 3 syllables/consonants are counted in the panel fingerprint (now `f4f062c9…`); packages installed by pip are imported in the same process. Development outputs unchanged.
 
@@ -17,7 +22,7 @@ N languages drawn at random (natural ones from NorthEuraLex, or invented ones wi
 
 Version 3.0 (commit 9b947b0) was rejected by the external review (requirements 11, 14, 18, 20). Version 3.1 fixes: refusal to run under `python -O`; the test run requires `--repo` with `origin` equal to this repository and in sync with `origin/main`, and N fixed in the code (50); every attempt logs "inizio" before generating and "fallito" if it stops; keys and state are committed before any score is computed; the identity panel is rebuilt at every run and checked against a fixed fingerprint (SHA-256 `e388129d…`), no pickle cache; syntax check of the public exam file; all decision rules use the 90% intervals. Development deliveries are byte-identical to 3.0. `generatore_v3.py` checks the hashes of the other two before a test run. After the freeze the code is not changed: any error found later is declared, not silently fixed.
 
-- `generatore_v3.py`: generator v2 (point 124 of the project, SHA-256 `6a4ec879…`) with N as a parameter, a development mode (seeds on the command line, keys written next to the packets) and a test mode (seeds from `os.urandom`; decipher, commit the deliveries and their hashes, then score with the keys held in memory). Languages are drawn independently per packet: invented with p = 1/4, otherwise one of 9 families uniformly, then one of its languages uniformly (38 languages).
+- `generatore_v3.py`: generator v2 (point 124 of the project, SHA-256 `6a4ec879…`) with N as a parameter, a development mode (seeds on the command line, keys written next to the packets) and a test mode (seeds from the announced drand round). Languages are drawn independently per packet: invented with p = 1/4, otherwise one of 9 families uniformly, then one of its languages uniformly (38 languages).
 - `decifra.py`: the decipherer of the ten-packet challenge (December 2026) with the changes declared in the protocol: prior = the generator's distribution; identity panel of 94 lexicons (38 generator languages, their personal and place names from the same public sources as the generator, 9 more NorthEuraLex languages, Monier-Williams Sanskrit, CDLI Akkadian and Sumerian words and names), Bonferroni over 94; votive formula as a fixed sequence that tolerates lost signs. It never opens a key.
 - `correggi.py`: log score on family and language against the prior, Brier score of P(invented) against the prior, share of correct word classes, semantic points against the best constant field (M0), calibration, identity-test pass rate and share of wrong families among passes; 90% bootstrap intervals (10,000 resamples of packets, seed 123); decision rules on the intervals.
 
@@ -33,7 +38,11 @@ Seeds `f16a0d01` (20 packets) and `f16a0d02` (20 packets with zero sound changes
 ## Running
 Development: `python generatore_v3.py --sviluppo <hex> --n 20 --uscita <dir> --cache <dir>`, then `python decifra.py <dir>/pacchetti out.json <cache>` and `python correggi.py out.json <dir>/pacchetti scores.json`.
 
-Test (once): `PYTHONHASHSEED=0 python generatore_v3.py --prova-vera --n 50 --uscita <dir> --cache <dir> --repo <up-to-date clone of this repository with push rights>`. Before generating anything it appends a line to `sfida_scala/prova/registro_tentativi.tsv` and pushes it; it refuses to run if the test is already complete (and logs the refusal); it pushes the public zip, the deliveries and their hashes before scoring; then it pushes keys and scores. Aggregate with `python correggi.py --prova sfida_scala/prova results.json <cache dir>` (re-derives every block: about 3 minutes for N = 50). `--repo` is mandatory: on Colab or a home computer the clone needs push rights (a GitHub token).
+Test:
+1. `python estrazione.py --annuncia 2027-01-08T12:00:00Z annuncio.json` (example time), then deposit `annuncio.json` and the frozen files in public before that time;
+2. after it: `python estrazione.py --scarica annuncio.json estrazione.json`;
+3. `PYTHONHASHSEED=0 python generatore_v3.py --prova annuncio.json --estrazione estrazione.json --uscita prova --cache cache`;
+4. `python correggi.py --prova prova results.json cache`.
 
 ## Limits
 The decipherer knows the generator's code, its exact spelling rules and a panel that contains the true language and its name pools, so the test measures an upper bound of what these tools can do on Linear A: a negative result holds a fortiori, a positive one does not transfer. N = 50 follows the precision rule for the family score; per-family breakdowns have no intervals and few packets each.

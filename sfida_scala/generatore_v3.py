@@ -1,74 +1,43 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-generatore_v3.py — Lineare A, sfida alla cieca in scala (F16, 17/12/2026). Versione 3.2.
+generatore_v3.py — Lineare A, sfida alla cieca in scala (F16). Versione 3.4 (23/12/2026).
 
-v3.2 (18/12, dopo la seconda revisione R2 del commit 9c91bf6: NON APPROVATO 14; difetti 1-11):
-  - gli hash dei tre file stanno in congelamento.json (niente più hash incrociati); il
-    generatore controlla anche sé stesso; correggi.py rideriva ogni blocco dai semi;
-  - "inizio" scritto e inviato dentro il blocco protetto; un "inizio" rimasto senza esito
-    (macchina spenta, push fallito) viene chiuso come "interrotto" all'avvio successivo;
-    commit locali non inviati vengono inviati prima di ripartire;
-  - modalità (prova o collaudo) scritta in stato, registro e impegni;
-  - --n-blocco validato; errori di push del "fallito" stampati, non taciuti;
-  - semi abbinati alle chiavi per sigla, non per ordine dei dizionari;
-  - minimo di 2 segni scambiati registrato nella chiave;
-  - controllo del LEGGIMI anche contro parole inglesi comuni;
-  - installazione di faker/unidecode ricontrollata in un processo nuovo.
-
-v3.3 (18/12, dopo la terza revisione R2 del commit 0744d90: NON APPROVATO 14, 18, 20):
-  - un clone avanti rispetto a origin/main si accetta solo se i commit in più toccano soltanto
-    sfida_scala/prova/ (resti di un tentativo); altrimenti si rifiuta;
-  - un tentativo interrotto dopo che le consegne sono state inviate e le chiavi scritte e
-    coerenti con gli impegni NON si butta: all'avvio successivo viene completato (stato e
-    riga "completato (ripreso)"), così chi esegue non può vedere le chiavi e poi rifare il
-    blocco; solo un tentativo senza chiavi complete diventa "interrotto";
-  - negli impegni anche la versione di zlib; il correttore rifiuta di rigenerare con versioni
-    diverse;
-  - installazione: dopo pip il percorso dei pacchetti utente si aggiunge a sys.path e
-    l'import si prova nello stesso processo.
-
-v3.1 (17/12 sera, dopo la revisione R2 del commit 9b947b0: NON APPROVATO 11, 14, 18, 20):
-  - rifiuta di girare con python -O (gli assert sono protezioni);
-  - la prova vera richiede --repo, con origin uguale al repository ufficiale, allineato a
-    origin/main prima di partire; N fissato nel codice (N_PROVA);
-  - ogni tentativo scrive "inizio" (push) prima di generare e "fallito" se si interrompe;
-    chiavi e stato vengono committati PRIMA del punteggio, che si calcola per ultimo:
-    chi esegue non vede punteggi prima che il blocco sia chiuso nel registro;
-  - una voce che dopo i cambi resta senza vocali fa passare al giro successivo invece di
-    fermare il blocco;
-  - controllo sintattico anche dell'esame pubblico (intestazioni fisse);
-  - nell'impegno anche le versioni di python, numpy, scipy.
+v3.4 (dopo la quarta revisione, che ha trovato nella v3.3 un modo di rilanciare la prova senza
+traccia dirottando il push): cambia SOLO la modalità prova.
+  - i semi non vengono più da os.urandom ma da un numero casuale pubblico futuro (drand), con
+    il turno annunciato prima insieme ai file congelati: vedi estrazione.py. Rilanciare dà
+    gli stessi pacchetti, quindi non serve più un registro dei tentativi;
+  - tolti registro, stato, blocchi, commit e push (il programma non usa più git): scrive i
+    risultati in una cartella nuova, che chi esegue pubblica dopo;
+  - i punteggi della prova li calcola solo correggi.py --prova, che rifà tutto dall'estrazione;
+  - congelamento.json fissa quattro file (in più estrazione.py).
+La costruzione dei pacchetti e la modalità sviluppo sono quelle della v3.3 (stesso zip dagli
+stessi semi). Storia delle versioni 3.0-3.3: README e cronologia del repository.
 
 Da generatore-v2.py (SHA-256 6a4ec879...) con queste sole modifiche (F16a, ognuna
 con un assert):
   (a) N pacchetti come parametro (--n); sigle P001, P002, ...
   (b) modalità sviluppo (--sviluppo SEME_HEX): semi derivati dal seme dato, chiavi
       scritte in chiaro accanto ai pacchetti; opzione --zero-mutazioni (nessun cambio
-      fonetico, nessun segno scambiato) solo in sviluppo. Modalità prova (--prova-vera):
-      semi da os.urandom, chiavi solo in memoria fino al commit delle consegne, mai stampate.
-  (c) in modalità prova lo stesso processo, dopo aver scritto lo zip pubblico, lancia
-      decifra.py sui file pubblici, scrive le consegne e il loro hash (e, con --repo, ne
-      fa il commit e il push) PRIMA di passare le chiavi a correggi.py; poi scrive chiavi,
-      punteggi (dalla v3.1: chiavi e stato prima del punteggio).
+      fonetico, nessun segno scambiato) solo in sviluppo. Modalità prova: vedi v3.4.
+  (c) in modalità prova lo stesso processo, dopo aver scritto lo zip pubblico, decifra i soli
+      file pubblici riletti dallo zip e scrive consegne, chiavi e impegni.
   (d) requisiti 1-11 della v2 invariati, salvo una conseguenza dichiarata di (a): con N
       maggiore delle 38 lingue ammesse le lingue non possono essere tutte diverse;
       l'estrazione diventa indipendente per pacchetto (dal seme del pacchetto):
       artificiale con p = 1/4, altrimenti famiglia uniforme tra le 9, poi lingua uniforme
       dentro la famiglia. È il priore usato dal decifratore.
-  (e) esecuzione a blocchi (--n-blocco): ogni blocco estrae i suoi semi da
-      os.urandom; un registro dei tentativi (con --repo, su GitHub) rifiuta di ripartire
-      se la prova è già completa e annota ogni tentativo, anche fallito.
 
 Uso (sviluppo):
     python generatore_v3.py --sviluppo <esadecimale> --n 20 --uscita <cartella>
-Uso (prova, Claude o Gabriele; vedi sfida-scala.md):
-    python generatore_v3.py --prova-vera --n 50 --uscita <cartella> --cache <cartella> --repo <clone ufficiale>
+Uso (prova):
+    python generatore_v3.py --prova annuncio.json --estrazione estrazione.json --uscita <cartella nuova> --cache <cartella>
 Il resto di questo testo è quello della v2.
 
 --- testo della v2 ---
 Scritto da Claude, da rileggere (ChatGPT, prompt R1) ed eseguire una volta sola
-(Gabriele, Google Colab). Il segreto sta nei semi (os.urandom), non nel codice.
+(Gabriele, Google Colab). Il segreto sta nei semi, non nel codice.
 
 FONTI (tutte scaricate senza chiavi API, fissate a un commit o a una versione e
 verificate con SHA-256):
@@ -195,8 +164,6 @@ def esigi(cond, msg):
 
 
 esigi(not sys.flags.optimize, 'non eseguire con python -O: gli assert sono controlli della prova')
-REPO_UFFICIALE = 'github.com/Gabbarte/linear-a-decipherment-simulator'
-N_PROVA = 50                       # fissato nel protocollo (sfida-scala.md, §4)
 
 # ============================================================================
 # SILLABARIO, LOGOGRAMMI (prompt H1, passo 2-3)
@@ -1488,35 +1455,14 @@ def leggi_zip(zip_bytes):
 
 
 # ============================================================================
-# REGISTRO E GIT (modalità prova con --repo)
-# ============================================================================
-def git(repo, *args):
-    r = subprocess.run(['git', '-C', repo] + list(args), capture_output=True, text=True)
-    esigi(r.returncode == 0, 'git %s: %s' % (' '.join(args), r.stderr[-500:]))
-    return r.stdout
-
-
-def commit_e_push(repo, percorsi, messaggio):
-    git(repo, 'add', '--', *percorsi)
-    git(repo, 'commit', '-q', '-m', messaggio)
-    git(repo, '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD:main')
-    return git(repo, 'rev-parse', 'HEAD').strip()
-
-
-def ora():
-    import datetime
-    return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-
-
-# ============================================================================
 # MAIN
 # ============================================================================
-FILE_CONGELATI = ('generatore_v3.py', 'decifra.py', 'correggi.py')
+FILE_CONGELATI = ('generatore_v3.py', 'decifra.py', 'correggi.py', 'estrazione.py')
 
 
 def controlla_congelamento(qui):
-    """v3.2: gli SHA-256 dei tre file stanno in congelamento.json (lo SHA-256 di questo file è
-    pubblicato in sfida-scala.md e nel README). Restituisce gli hash e quello di congelamento.json."""
+    """gli SHA-256 dei quattro file stanno in congelamento.json; lo SHA-256 di congelamento.json sta
+    in annuncio.json, pubblicato prima dell'estrazione. Restituisce gli hash e quello di congelamento.json."""
     p = os.path.join(qui, 'congelamento.json')
     esigi(os.path.exists(p), 'manca congelamento.json')
     b = open(p, 'rb').read()
@@ -1533,61 +1479,28 @@ def versioni_ambiente():
             'zlib': zlib.ZLIB_RUNTIME_VERSION}
 
 
-def blocco_completo(bdir):
-    """v3.3: il tentativo ha consegne, impegni e tutte le chiavi coerenti con gli impegni?"""
-    try:
-        imp = json.load(open(os.path.join(bdir, 'impegni.json')))
-        cb = open(os.path.join(bdir, 'consegne.json'), 'rb').read()
-        if sha(cb) != imp['sha256_consegne']:
-            return None
-        for s_, h in imp['sha256_chiavi'].items():
-            if sha(open(os.path.join(bdir, 'chiavi', s_ + '.json'), 'rb').read()) != h:
-                return None
-        return imp
-    except (OSError, ValueError, KeyError):
-        return None
-
-
-def righe_registro(p_reg):
-    return [r.rstrip('\n').split('\t') for r in open(p_reg)] if os.path.exists(p_reg) else []
-
-
-def senza_esito(righe):
-    """tentativi con "inizio" e nessun esito (completato, fallito, interrotto)."""
-    es = {}
-    for c in righe:
-        if len(c) >= 6 and c[3].startswith('tentativo'):
-            es.setdefault(c[3], []).append(c[5])
-    return sorted((t for t, e in es.items() if 'inizio' in e and not {'completato', 'fallito', 'interrotto'} & set(e)),
-                  key=lambda t: int(t.split()[1]))
-
-
 def main():
     global CARTELLA_CACHE
     ap = argparse.ArgumentParser()
-    ap.add_argument('--n', type=int, required=True, help='numero totale di pacchetti della prova')
+    ap.add_argument('--n', type=int, help='numero di pacchetti (solo sviluppo; nella prova è nell\'annuncio)')
     ap.add_argument('--uscita', required=True)
     ap.add_argument('--cache', help='cartella dei file scaricati')
     ap.add_argument('--sviluppo', help='seme di sviluppo esadecimale (chiavi in chiaro)')
     ap.add_argument('--zero-mutazioni', action='store_true', help='solo sviluppo: niente cambi né scambi')
-    ap.add_argument('--prova-vera', action='store_true', help='semi da os.urandom, decifra e corregge')
-    ap.add_argument('--n-blocco', type=int, help='pacchetti in questo blocco (prova); default: tutti i restanti')
-    ap.add_argument('--repo', help='clone del repository: registro, commit e push (prova)')
-    ap.add_argument('--collaudo-prova', help='solo collaudo del percorso di prova: semi da questo seme, '
-                    'repository di collaudo (mai quello vero)')
+    ap.add_argument('--prova', metavar='ANNUNCIO', help='annuncio.json (vedi estrazione.py)')
+    ap.add_argument('--estrazione', help='estrazione.json del turno annunciato')
     a = ap.parse_args()
     if a.cache:
         CARTELLA_CACHE = a.cache
-    assert N_MIN <= a.n <= N_MAX
-    assert (bool(a.sviluppo) + bool(a.prova_vera) + bool(a.collaudo_prova)) == 1, \
-        'scegliere --sviluppo, --prova-vera oppure --collaudo-prova'
-    assert not (a.zero_mutazioni and not a.sviluppo), '--zero-mutazioni solo in sviluppo'
+    esigi(bool(a.sviluppo) + bool(a.prova) == 1, 'scegliere --sviluppo oppure --prova')
+    esigi(not (a.zero_mutazioni and not a.sviluppo), '--zero-mutazioni solo in sviluppo')
     qui = os.path.dirname(os.path.abspath(__file__))
     with open(os.path.abspath(__file__), 'rb') as f:
         sha_gen = sha(f.read())
-    D = carica_dati()
 
     if a.sviluppo:
+        esigi(a.n is not None and N_MIN <= a.n <= N_MAX, '--n mancante o fuori limiti')
+        D = carica_dati()
         base = hashlib.sha256(b'sviluppo|' + bytes.fromhex(a.sviluppo)).digest()
         numeri = list(range(1, a.n + 1))
         semi = [hashlib.sha256(base + k.to_bytes(2, 'big')).digest() for k in numeri]
@@ -1604,162 +1517,40 @@ def main():
         print('sviluppo: %d pacchetti in %s; SHA-256 generatore %s; zip %s' % (len(numeri), cart, sha_gen, sha(zb)))
         return
 
-    # ---------------- modalità prova (v3.2) ----------------
-    esigi(a.repo is not None, 'la prova richiede --repo (registro durevole su GitHub)')
-    modalita = 'collaudo' if a.collaudo_prova else 'prova'
-    url = git(a.repo, 'remote', 'get-url', 'origin').strip()
-    url_n = url.lower().replace('https://', '').replace('http://', '').replace('git@github.com:', 'github.com/')
-    url_n = url_n.split('@')[-1] if '@' in url_n else url_n          # token nell'URL
-    url_n = url_n[:-4] if url_n.endswith('.git') else url_n
-    if a.collaudo_prova:
-        esigi(url_n != REPO_UFFICIALE.lower() and 'linear-a-decipherment-simulator' not in url_n,
-              'il collaudo non scrive nel repository vero')
-    else:
-        esigi(url_n == REPO_UFFICIALE.lower(), 'origin non è il repository ufficiale: ' + url_n)
-        esigi(a.n == N_PROVA, 'N diverso da quello fissato nel protocollo (%d)' % N_PROVA)
-    cong, sha_cong = controlla_congelamento(qui)                  # v3.2: anche il generatore stesso
+    # ---------------- modalità prova (v3.4) ----------------
+    esigi(a.n is None, 'nella prova N sta nell\'annuncio: togliere --n')
+    esigi(a.estrazione is not None, 'la prova richiede --estrazione')
+    esigi(not os.path.exists(a.uscita), 'la cartella di uscita esiste già: ' + a.uscita)
+    cong, sha_cong = controlla_congelamento(qui)
     esigi(cong['generatore_v3.py'] == sha_gen, 'generatore diverso da congelamento.json')
-    reg_dir = os.path.join(a.repo, 'sfida_scala', 'prova')
-    os.makedirs(reg_dir, exist_ok=True)
-    p_stato = os.path.join(reg_dir, 'stato.json')
-    p_reg = os.path.join(reg_dir, 'registro_tentativi.tsv')
-    # allineamento: righe del registro non inviate (push fallito l'ultima volta) si inviano ora
-    git(a.repo, 'fetch', '-q', 'origin', 'main')
-    sporchi = git(a.repo, 'status', '--porcelain', '--', os.path.relpath(reg_dir, a.repo)).strip()
-    if sporchi:                # resti di un tentativo interrotto: si pubblicano così come sono,
-        if os.path.exists(p_stato) and git(a.repo, 'ls-files', '--', p_stato).strip():
-            git(a.repo, 'checkout', '--', p_stato)       # salvo lo stato: vale solo quello già inviato
-        elif os.path.exists(p_stato):
-            os.remove(p_stato)
-        git(a.repo, 'add', '--', reg_dir)
-        git(a.repo, 'commit', '-q', '-m', 'sfida_scala: file di un tentativo precedente non inviati:\n' + sporchi)
-    head = git(a.repo, 'rev-parse', 'HEAD').strip(); orig = git(a.repo, 'rev-parse', 'origin/main').strip()
-    if head != orig:
-        esigi(subprocess.run(['git', '-C', a.repo, 'merge-base', '--is-ancestor', orig, head]).returncode == 0,
-              'il clone non è allineato a origin/main: fare git pull prima')
-        rel_prova = os.path.relpath(reg_dir, a.repo).replace(os.sep, '/') + '/'
-        extra = [f for f in git(a.repo, 'diff', '--name-only', orig, head).split() if f]
-        esigi(all(f.startswith(rel_prova) for f in extra),
-              'il clone ha commit locali fuori da sfida_scala/prova: ' + ', '.join(extra[:5]))
-        git(a.repo, '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'HEAD:main')
     sys.path.insert(0, qui)
-    import decifra, correggi, numpy, scipy
-    righe = righe_registro(p_reg)
-    stato = json.load(open(p_stato)) if os.path.exists(p_stato) else {'n': a.n, 'fatti': 0, 'blocchi': [], 'modalita': modalita}
-    # v3.3: un tentativo con consegne inviate e chiavi complete conta (completato, ripreso);
-    # gli altri tentativi senza esito diventano "interrotto"
-    inizi = {c[3]: c for c in righe if len(c) >= 6 and c[5] == 'inizio'}
-    compl = {c[3] for c in righe if len(c) >= 6 and c[5] == 'completato'}
-    in_stato = {'tentativo %d' % b['tentativo'] for b in stato['blocchi']}
-    ripresi, interrotti = [], []
-    for tnt in sorted(inizi, key=lambda t: int(t.split()[1])):
-        if tnt in in_stato:
-            continue
-        n_t = int(tnt.split()[1])
-        bdir_t = os.path.join(reg_dir, 'tentativo_%02d' % n_t)
-        imp_t = blocco_completo(bdir_t)
-        es_t = {c[5] for c in righe if len(c) >= 6 and c[3] == tnt}
-        if imp_t is not None and imp_t.get('modalita') == modalita:
-            a_, z_ = [int(x[1:]) for x in inizi[tnt][4].split('-')]
-            esigi(a_ == stato['fatti'] + 1, 'tentativo ripreso non contiguo: ' + tnt)
-            stato['fatti'] += z_ - a_ + 1
-            stato['blocchi'].append({'blocco': len(stato['blocchi']) + 1, 'tentativo': n_t, 'cartella': os.path.basename(bdir_t),
-                                     'pacchetti': inizi[tnt][4], 'sha256_consegne': imp_t['sha256_consegne'],
-                                     'sha256_zip': imp_t['sha256_zip']})
-            if tnt not in compl:
-                open(p_reg, 'a').write('\t'.join([ora()] + inizi[tnt][1:5] + ['completato', imp_t['sha256_consegne'],
-                                                                             'ripreso all\'avvio successivo']) + '\n')
-            ripresi.append(tnt)
-        elif not {'completato', 'fallito', 'interrotto'} & es_t:
-            open(p_reg, 'a').write('\t'.join([ora(), modalita, '-', tnt, '-', 'interrotto',
-                                               'nessun esito registrato; chiuso all\'avvio successivo']) + '\n')
-            interrotti.append(tnt)
-    if ripresi or interrotti:
-        if ripresi:
-            open(p_stato, 'w').write(json.dumps(stato, indent=1, sort_keys=True))
-        commit_e_push(a.repo, [p_reg] + ([p_stato] if ripresi else []),
-                      'sfida_scala: tentativi ripresi %s, interrotti %s' % (ripresi, interrotti))
-        righe = righe_registro(p_reg)
-    if stato['n'] != a.n or stato['fatti'] >= stato['n'] or stato.get('modalita') != modalita:
-        open(p_reg, 'a').write('\t'.join([ora(), modalita, 'rifiutato', 'n %d, fatti %d su %d, modalità dello stato %s'
-                                           % (a.n, stato['fatti'], stato['n'], stato.get('modalita')), sha_gen]) + '\n')
-        commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo rifiutato')
-    esigi(stato.get('modalita') == modalita, 'modalità diversa da quella della prova già iniziata')
-    esigi(stato['n'] == a.n, 'N diverso da quello della prova già iniziata')
-    esigi(stato['fatti'] < stato['n'], 'prova già completa: non si riparte')
-    esigi(a.n_blocco is None or 1 <= a.n_blocco <= a.n, '--n-blocco deve stare tra 1 e N')
-    k0 = stato['fatti'] + 1
-    nb = min(a.n_blocco or (a.n - stato['fatti']), a.n - stato['fatti'])
-    esigi(nb >= 1, 'blocco vuoto')
-    blocco = len(stato['blocchi']) + 1
-    tentativo = sum(1 for c in righe if len(c) >= 6 and c[5] == 'inizio') + 1
-    etichetta = [modalita, 'blocco %d' % blocco, 'tentativo %d' % tentativo, 'P%03d-P%03d' % (k0, k0 + nb - 1)]
-    fase = 'inizio'
-    cb = None
-    try:
-        open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['inizio', sha_gen, cong['decifra.py'],
-                                                               cong['correggi.py'], sha_cong]) + '\n')
-        commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo %d, blocco %d (P%03d-P%03d)' % (tentativo, blocco, k0, k0 + nb - 1))
-        fase = 'generazione'
-        numeri = list(range(k0, k0 + nb))
-        if a.collaudo_prova:
-            base = hashlib.sha256(b'collaudo|' + bytes.fromhex(a.collaudo_prova)).digest()
-            semi = [hashlib.sha256(base + k.to_bytes(2, 'big')).digest() for k in numeri]
-        else:
-            semi = [os.urandom(32) for _ in numeri]
-        zb, ch, _ = costruisci(D, numeri, semi, sha_gen)
-        zb2, ch2, _ = costruisci(D, numeri, semi, sha_gen)
-        esigi(zb == zb2 and ch == ch2, 'rigenerazione dagli stessi semi: byte diversi')
-        del semi
-        bdir = os.path.join(reg_dir, 'tentativo_%02d' % tentativo)
-        esigi(not os.path.exists(bdir), 'cartella del tentativo già presente')
-        os.makedirs(bdir)
-        open(os.path.join(bdir, 'pubblico.zip'), 'wb').write(zb)
-        fase = 'decifrazione'
-        pub = leggi_zip(zb)                    # il decifratore vede solo i file pubblici
-        stato_dec = decifra.prepara(CARTELLA_CACHE)
-        consegne = {}
-        for k in numeri:
-            sig = 'P%03d' % k
-            consegne[sig] = decifra.decifra(stato_dec, pub[sig + '_corpus.txt'].decode('utf-8'),
-                                            pub[sig + '_esame.txt'].decode('utf-8'))
-        cb = canonico(consegne)
-        open(os.path.join(bdir, 'consegne.json'), 'wb').write(cb)
-        impegni = {'modalita': modalita, 'sha256_generatore': sha_gen, 'sha256_decifra': cong['decifra.py'],
-                   'sha256_correggi': cong['correggi.py'], 'sha256_congelamento': sha_cong,
-                   'impronta_pannello': stato_dec['impronta_pannello'],
-                   'sha256_zip': sha(zb), 'sha256_consegne': sha(cb),
-                   'sha256_chiavi': {s_: sha(b) for s_, b in ch.items()},
-                   'versioni': versioni_ambiente()}
-        open(os.path.join(bdir, 'impegni.json'), 'w').write(json.dumps(impegni, indent=1, sort_keys=True))
-        fase = 'commit delle consegne'
-        commit_e_push(a.repo, [bdir], 'sfida_scala: consegne del tentativo %d, prima delle chiavi' % tentativo)
-        fase = 'chiavi e stato'
-        kdir = os.path.join(bdir, 'chiavi')
-        os.makedirs(kdir)
-        for sig, b in ch.items():
-            open(os.path.join(kdir, sig + '.json'), 'wb').write(b)
-        stato['fatti'] += nb
-        stato['blocchi'].append({'blocco': blocco, 'tentativo': tentativo, 'cartella': os.path.basename(bdir),
-                                 'pacchetti': 'P%03d-P%03d' % (k0, k0 + nb - 1),
-                                 'sha256_consegne': sha(cb), 'sha256_zip': sha(zb)})
-        open(p_stato, 'w').write(json.dumps(stato, indent=1, sort_keys=True))
-        open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['completato', sha(cb)]) + '\n')
-        commit_e_push(a.repo, [bdir, p_stato, p_reg], 'sfida_scala: chiavi del tentativo %d, blocco chiuso prima del punteggio' % tentativo)
-        fase = 'punteggio'
-        punti = {sig: correggi.punteggia(consegne[sig], json.loads(ch[sig].decode('utf-8'))) for sig in consegne}
-        open(os.path.join(bdir, 'punteggi.json'), 'w').write(json.dumps(punti, indent=1, sort_keys=True, ensure_ascii=False))
-        commit_e_push(a.repo, [bdir], 'sfida_scala: punteggi del tentativo %d' % tentativo)
-    except BaseException as e:                 # il tentativo fallito resta nel registro
-        open(p_reg, 'a').write('\t'.join([ora()] + etichetta + ['fallito', fase, type(e).__name__]) + '\n')
-        try:
-            commit_e_push(a.repo, [p_reg], 'sfida_scala: tentativo %d fallito (%s)' % (tentativo, fase))
-        except BaseException as e2:            # v3.2: non taciuto; la riga si invia all'avvio successivo
-            print('ATTENZIONE: riga "fallito" scritta ma non inviata (%s: %s); il prossimo avvio la invia'
-                  % (type(e2).__name__, e2), file=sys.stderr)
-        raise
-    print('tentativo %d, blocco %d: P%03d-P%03d; consegne %s; fatti %d su %d'
-          % (tentativo, blocco, k0, k0 + nb - 1, sha(cb), stato['fatti'], stato['n']))
+    import decifra, estrazione
+    annuncio = estrazione.leggi_annuncio(a.prova, sha_cong)
+    numero = estrazione.leggi_estrazione(a.estrazione, annuncio)
+    D = carica_dati()
+    numeri = list(range(1, annuncio['n'] + 1))
+    semi = estrazione.semi(numero, annuncio['n'])
+    zb, ch, _ = costruisci(D, numeri, semi, sha_gen)
+    zb2, ch2, _ = costruisci(D, numeri, semi, sha_gen)
+    esigi(zb == zb2 and ch == ch2, 'rigenerazione dagli stessi semi: byte diversi')
+    pub = leggi_zip(zb)                        # il decifratore vede solo i file pubblici
+    stato_dec = decifra.prepara(CARTELLA_CACHE)
+    consegne = {'P%03d' % k: decifra.decifra(stato_dec, pub['P%03d_corpus.txt' % k].decode('utf-8'),
+                                             pub['P%03d_esame.txt' % k].decode('utf-8')) for k in numeri}
+    cb = canonico(consegne)
+    impegni = {'sha256_congelamento': sha_cong, 'impronta_pannello': stato_dec['impronta_pannello'],
+               'sha256_zip': sha(zb), 'sha256_consegne': sha(cb),
+               'sha256_chiavi': {s_: sha(b) for s_, b in ch.items()}, 'versioni': versioni_ambiente()}
+    os.makedirs(os.path.join(a.uscita, 'chiavi'))
+    for nome, b in (('annuncio.json', open(a.prova, 'rb').read()), ('estrazione.json', open(a.estrazione, 'rb').read()),
+                    (NOME_ZIP, zb), ('consegne.json', cb),
+                    ('impegni.json', json.dumps(impegni, indent=1, sort_keys=True).encode('utf-8'))):
+        open(os.path.join(a.uscita, nome), 'wb').write(b)
+    for sig, b in ch.items():
+        open(os.path.join(a.uscita, 'chiavi', sig + '.json'), 'wb').write(b)
+    print('%s: %d pacchetti dal turno drand %d (%s) in %s; zip %s; consegne %s'
+          % (annuncio['modalita'], annuncio['n'], annuncio['turno'], annuncio['ora_turno_utc'], a.uscita, sha(zb), sha(cb)))
+
 
 if __name__ == '__main__':
     main()
