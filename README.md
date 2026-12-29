@@ -36,7 +36,7 @@ dose_distance_wrong/  dose-distance curve against the 24 wrong lexicons, structu
 meaning_bilingual/  bilingual of meanings: how many glossed words identify a relative in Linear B spelling (NorthEuraLex, 13 Dec 2026)
 eteocretan/  Eteocretan against Linear A in Linear B spelling: words with certain division, syllable distribution, Greek control (16 Dec 2026)
 unicity/  Shannon's unicity distance for Linear A: redundancy in Linear B spelling, key scenarios, comparison with the measured curves (17 Dec 2026)
-sfida_scala/  blind decipherment challenge at scale: generator v3, frozen decipherer and scorer, protocol for N = 50 random deformed languages (v3.4, 23 Dec 2026; seeds from a pre-announced public random beacon; test not yet run)
+sfida_scala/  blind decipherment challenge at scale: generator v3, frozen decipherer and scorer, protocol for N = 50 random deformed languages (v3.4, seeds from a pre-announced public random beacon); test run on 29 Dec 2026, result in sfida_scala/RESULTS.md
 results/    aggregated results (JSON) of the experiments above
 data/       (not included) corpora and lexica, downloaded as described below
 ```
@@ -72,6 +72,7 @@ python3 src/dose_sed.py          # quick test of the decipherer (~2 s)
 - Section 10 limit "Perfect bilinguals" was quantified on 13 December 2026 (`meaning_bilingual/`): with meanings, about 10 glossed words in Linear B spelling put a close relative first among 106 candidate languages (about 20 for significance); a relative in another branch needs 50-100; administrative vocabulary also makes contact languages significant, so the rank of the relative, not the threshold, is what holds.
 - Eteocretan was compared with Linear A on 16 December 2026 (`eteocretan/`): no resemblance beyond chance, but at this corpus size even Homeric Greek against Linear B is detected in only 10-26% of samples, so the result says nothing about kinship. The substring version of the test was done first by D. Bourdeau (2026).
 - Shannon's unicity distance was computed on 17 December 2026 (`unicity/`), after Barber (1974, pp. 203-208), who first applied it to a syllabic script: with measured redundancy (0.7-1.6 bits per sign) the sign-value keys need 250-1,050 signs and the corpus has 2,800 in complete words; a language without relatives, with the lexicon as part of the key, needs 5,400-12,300 (2-4 times the corpus). The measured power curves sit about a hundred times above the theoretical bound: the tests, not the information in the text, set the limit.
+- The tools that work from inside the corpus were put to a preregistered blind test on 29 December 2026 (`sfida_scala/`, preregistration https://doi.org/10.5281/zenodo.25568727): 50 synthetic archives of Linear A size, in deformed natural or invented languages, without a bilingual. The language was recognised in 5 of 33 natural-language archives (no wrong family); the gain on the family over the prior, 0.21 nats [0.09; 0.33], stays below the threshold of 0.5 fixed in advance. This is an upper bound for Linear A, because the lexicons contained the true language.
 - Simulated sound changes are regular and either uniform (each syllable changed with probability μ) or structured (whole consonant or vowel classes). Real languages change in more complex ways.
 - The simulated bilingual pairs words with the *correct* related language (Greek). A real Minoan bilingual would give meanings, and the related language would still have to be found.
 - Each cell has only 3-4 replicates, so individual figures vary by about ±0.1.
@@ -80,7 +81,8 @@ python3 src/dose_sed.py          # quick test of the decipherer (~2 s)
 ## Licences
 - Code: MIT (see `LICENSE`).
 - Aggregated results in `results/`: CC BY 4.0.
-- Data sources keep their own licences and none is redistributed here: lineara.xyz (public-domain dedication by its author), linearb.xyz (no explicit licence found), Perseus LSJ (CC BY-SA 4.0), LGPN (© LGPN, Oxford).
+- The keys of the blind test (`sfida_scala/prova/chiavi/`) quote short excerpts from their sources: words from NorthEuraLex (Dellert et al. 2020, via lexibank/northeuralex, CC BY 4.0), personal names from Faker (MIT) and popular-names-by-country-dataset (CC0), place names from countries-states-cities-database (ODbL 1.0). They keep those licences.
+- The other data sources keep their own licences and none is redistributed here: lineara.xyz (public-domain dedication by its author), linearb.xyz (no explicit licence found), Perseus LSJ (CC BY-SA 4.0), LGPN (© LGPN, Oxford).
 
 ## How to cite
 Paper: Goi, G. (2026). *What would it take to decipher Linear A? A simulation on Linear B*. Preprint, version 3. Zenodo. https://doi.org/10.5281/zenodo.25192954

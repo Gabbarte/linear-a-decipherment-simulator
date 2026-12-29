@@ -2,7 +2,11 @@
 
 N languages drawn at random (natural ones from NorthEuraLex, or invented ones with probability 1/4), deformed by 3-7 regular sound changes and 0-30% reassigned signs, written like Linear A (Linear B-type syllabary, defective spelling) in corpora of Linear A size, without a bilingual. A frozen decipherer, built only from this project's corpus-internal tools, has to say: family, language, natural or invented, the class of 10 words (personal name, place name, common word) and the meaning of 10 words. A frozen scorer compares the answers with the keys. Question: do the tools beat the prior, and by how much? Protocol, decision rules and predictions (in Italian): `claude/lineare-a/sfida-scala.md` in the project; summary below.
 
-## Frozen files: version 3.4 (23 December 2026) — approved by the external review, test not yet run
+## Result: test run on 29 December 2026
+
+Family: **negative**. The tools beat the prior by 0.21 nats [0.09; 0.33], below the threshold of 0.5 fixed in advance; they recognised the language in 5 of 33 natural-language archives, with no wrong family among the passes. Natural or invented: undetermined. Word classes (57% correct, chance 33%) and semantic fields: positive. Identity test: acceptable. All outcomes, predictions, checks and limits in **[`RESULTS.md`](RESULTS.md)**; the test itself, keys included, in `prova/`. The frozen files below were not changed.
+
+## Frozen files: version 3.4 (23 December 2026), approved by the external review before the test
 
 **Preregistration deposited on Zenodo on 23 December 2026: [10.5281/zenodo.25568727](https://doi.org/10.5281/zenodo.25568727).** Announced draw: drand quicknet, round 35217412, 28 December 2026, 11:00:00 UTC (`annuncio.json`). Protocol, decision rules and predictions in English: `PROTOCOL.md`. This is the only announcement for this test; the deposited copy is the reference.
 
@@ -16,7 +20,7 @@ N languages drawn at random (natural ones from NorthEuraLex, or invented ones wi
 
 **Version 3.4** (23/12/2026, after a fourth review of 3.3 split into three independent chats). The reviewer of the scorer found, and we reproduced, a way to rerun the 3.3 test without a trace: redirect only the push URL of the clone, look at the scores, discard the clone, start again, publish the run one likes. **Version 3.3 must not be used for the test.** The remedy is not a better log. The packet seeds no longer come from the machine that runs the test but from a future public random number: round R of the drand "quicknet" beacon (League of Entropy), with R announced and deposited together with the frozen files before it is drawn. Rerunning gives the same packets, so there is nothing to select, and anyone can redo the test. New file `estrazione.py` (announcement, download, offline check of the beacon's BLS signature, seeds). Log, state, blocks, commits and pushes are gone from the generator; `correggi.py --prova` redoes zip, keys and deliveries from the beacon and compares them byte for byte. Packet construction, `decifra.py`, scoring and decision rules are unchanged (same development zip `8be35484…`, identical deliveries).
 
-Not checkable by the code, to be checked from outside: that `annuncio.json` was public before the time of round R, and that no other announcement was made for this test. Rule fixed now: if the frozen code stops on the announced round before writing any output, the error is published and a second round is announced; 300 packets built for this check gave no failure. Declared limits from the review: the vowel-uniformity measure can exceed 1 (rare vowels enter the entropy but not its normaliser; no decision rule changes on 80 development packets; the renormalised version will be reported next to the main result); words longer than 8 syllables use the 8-syllable rate; a panel language that is not among the generator's 38 moves the family but not the language; keys and deliveries depend on the Python, NumPy, SciPy and zlib versions recorded in `impegni.json`.
+Not checkable by the code, to be checked from outside: that `annuncio.json` was public before the time of round R, and that no other announcement was made for this test. Rule fixed now: if the frozen code stops on the announced round before writing any output, the error is published and a second round is announced; 300 packets built for this check gave no failure. Declared limits from the review: the vowel-uniformity measure can exceed 1 (rare vowels enter the entropy but not its normaliser; no decision rule changes on 80 development packets, nor on the test; the renormalised version is reported next to the main result in `RESULTS.md`); words longer than 8 syllables use the 8-syllable rate; a panel language that is not among the generator's 38 moves the family but not the language; keys and deliveries depend on the Python, NumPy, SciPy and zlib versions recorded in `impegni.json`.
 
 Review of 3.4 (23/12/2026, Perplexity Computer, a model other than the author of the code): first answer "not approved", on the condition that the identity panel might be swapped after the draw (`decifra.py` had not been attached); with `decifra.py` in hand the reviewer withdrew the objection (`SHA_PANNELLO` is fixed in the frozen file) and gave the verdict "approved". Whoever verifies the test must use their own copy of the deposited files, hash them outside the program, and compare `annuncio.json` with the deposited one.
 
@@ -30,6 +34,10 @@ Version 3.0 (commit 9b947b0) was rejected by the external review (requirements 1
 - `decifra.py`: the decipherer of the ten-packet challenge (December 2026) with the changes declared in the protocol: prior = the generator's distribution; identity panel of 94 lexicons (38 generator languages, their personal and place names from the same public sources as the generator, 9 more NorthEuraLex languages, Monier-Williams Sanskrit, CDLI Akkadian and Sumerian words and names), Bonferroni over 94; votive formula as a fixed sequence that tolerates lost signs. It never opens a key.
 - `correggi.py`: log score on family and language against the prior, Brier score of P(invented) against the prior, share of correct word classes, semantic points against the best constant field (M0), calibration, identity-test pass rate and share of wrong families among passes; 90% bootstrap intervals (10,000 resamples of packets, seed 123); decision rules on the intervals.
 
+Written for the report, not frozen, used by no rule:
+- `vocali_rinormalizzate.py`: the second calculation declared in the protocol (corrected vowel measure).
+- `riscontro.py`: independent recalculation of the measures from `PROTOCOL.md`, stability of the rules, descriptive figures.
+
 ## Sources (pinned, downloadable from any machine)
 NorthEuraLex CLDF at lexibank/northeuralex e9a8119f; Faker 40.69.0, popular-names-by-country-dataset eb62e13d and countries-states-cities-database 50fb15c9 (names, as in generator v2); CDLI `cdliatf_unblocked.atf` at cdli-gh/data d66b12b0 (SHA-256 `2896ec25…`); Monier-Williams `mw.txt` at sanskrit-lexicon/csl-orig 6fc1ae96 (`e4641dc4…`). Every downloaded file is checked against a SHA-256 in the code.
 
@@ -42,7 +50,9 @@ Seeds `f16a0d01` (20 packets) and `f16a0d02` (20 packets with zero sound changes
 ## Running
 Development: `python generatore_v3.py --sviluppo <hex> --n 20 --uscita <dir> --cache <dir>`, then `python decifra.py <dir>/pacchetti out.json <cache>` and `python correggi.py out.json <dir>/pacchetti scores.json`.
 
-Test:
+Check of the published test: `PYTHONHASHSEED=0 python correggi.py --prova prova out.json cache`.
+
+How a test is run:
 1. `python estrazione.py --annuncia 2027-01-08T12:00:00Z annuncio.json` (example time), then deposit `annuncio.json` and the frozen files in public before that time;
 2. after it: `python estrazione.py --scarica annuncio.json estrazione.json`;
 3. `PYTHONHASHSEED=0 python generatore_v3.py --prova annuncio.json --estrazione estrazione.json --uscita prova --cache cache`;

@@ -1,0 +1,226 @@
+{
+ "classi_vera_per_risposta": {
+  "comune": {
+   "comune": 99,
+   "luogo": 11,
+   "persona": 42
+  },
+  "luogo": {
+   "comune": 16,
+   "luogo": 29,
+   "persona": 131
+  },
+  "persona": {
+   "comune": 14,
+   "luogo": 0,
+   "persona": 158
+  }
+ },
+ "concetti_esatti_dal_resto": {
+  "204_son | N X N": 13,
+  "417_worker | nessuna evidenza": 3,
+  "417_worker | ricorrente non iniziale nelle liste di nomi": 7
+ },
+ "estremi_300_semi": {
+  "C_quota": {
+   "hi": [
+    0.612,
+    0.616
+   ],
+   "lo": [
+    0.53,
+    0.532
+   ]
+  },
+  "M_quota_resto": {
+   "hi": [
+    0.06,
+    0.06
+   ],
+   "lo": [
+    0.032,
+    0.034
+   ]
+  },
+  "dB": {
+   "hi": [
+    -0.003993856500000016,
+    -0.001717641849999998
+   ],
+   "lo": [
+    -0.06944796331999999,
+    -0.06723945089
+   ]
+  },
+  "dF": {
+   "hi": [
+    0.32877407768213596,
+    0.3399201177657919
+   ],
+   "lo": [
+    0.09160242996997807,
+    0.0983547451760931
+   ]
+  },
+  "dF_reale": {
+   "hi": [
+    0.31930417735156125,
+    0.32868840180991993
+   ],
+   "lo": [
+    0.06898917091027705,
+    0.07305225989259886
+   ]
+  },
+  "dM": {
+   "hi": [
+    0.151,
+    0.153
+   ],
+   "lo": [
+    0.10400000000000001,
+    0.10600000000000001
+   ]
+  }
+ },
+ "guadagno_famiglia": {
+  "inventata": {
+   "media": 0.3511986095164044,
+   "n": 17,
+   "somma": 5.970376361778875
+  },
+  "passa": {
+   "media": 1.419259757857279,
+   "n": 5,
+   "somma": 7.096298789286395
+  },
+  "reale, non passa": {
+   "media": -0.08996913390577954,
+   "n": 28,
+   "somma": -2.519135749361827
+  }
+ },
+ "identita": {
+  "dF_reale_massimo_senza_passaggio": 0.00010500026259707695,
+  "famiglie_sbagliate": 0,
+  "guadagno_per_passaggio_dato_reale": 1.2417131323087833,
+  "limite_superiore_esatto_95_quota_sbagliata": 0.450719728346941,
+  "passaggi": [
+   {
+    "cambi": 3,
+    "candidato": "NEL:kor",
+    "fam": "Koreanic",
+    "lingua": "kor",
+    "quota_scambi": 0.08880704187868547,
+    "s": "P015"
+   },
+   {
+    "cambi": 3,
+    "candidato": "nomi:tam",
+    "fam": "Dravidian",
+    "lingua": "tam",
+    "quota_scambi": 0.16036493282620165,
+    "s": "P019"
+   },
+   {
+    "cambi": 6,
+    "candidato": "nomi:tam",
+    "fam": "Dravidian",
+    "lingua": "tam",
+    "quota_scambi": 0.17683967348882182,
+    "s": "P026"
+   },
+   {
+    "cambi": 3,
+    "candidato": "nomi:ekk",
+    "fam": "Uralic",
+    "lingua": "ekk",
+    "quota_scambi": 0.010119842709449666,
+    "s": "P039"
+   },
+   {
+    "cambi": 6,
+    "candidato": "nomi:jpn",
+    "fam": "Japonic",
+    "lingua": "jpn",
+    "quota_scambi": 0.11448378238929885,
+    "s": "P045"
+   }
+  ],
+  "passaggi_reali": 5,
+  "quota_di_passaggi_per_la_soglia_0.5": 0.40266949506310157,
+  "reali": 33
+ },
+ "misure_ricalcolate": {
+  "C_quota": 0.572,
+  "M_quota_resto": 0.046,
+  "dB": -0.034944779599999996,
+  "dF": 0.21095078803406886,
+  "dF_reale": 0.18813843071693487,
+  "dM": 0.132
+ },
+ "reale_o_inventata": {
+  "AUC": 0.7201426024955436,
+  "AUC_ic90": [
+   0.5950764006791172,
+   0.8359375
+  ],
+  "AUC_vocali_rinormalizzate": 0.6746880570409982,
+  "AUC_vocali_rinormalizzate_ic90": [
+   0.5436500045195697,
+   0.796875
+  ],
+  "P(>= inventate | p = 1/4)": 0.09830732478526512,
+  "inventate": 17
+ },
+ "regole_300_semi": {
+  "A": {
+   "A-indeterminato": 300
+  },
+  "C": {
+   "C-pos": 300
+  },
+  "F": {
+   "F-neg": 300
+  },
+  "M": {
+   "M-pos": 300
+  },
+  "M-struttura": {
+   "no": 300
+  }
+ },
+ "regole_senza_un_pacchetto": {
+  "A": {
+   "A-indeterminato": 50
+  },
+  "C": {
+   "C-pos": 50
+  },
+  "F": {
+   "F-neg": 50
+  },
+  "M": {
+   "M-pos": 50
+  },
+  "M-struttura": {
+   "no": 50
+  }
+ },
+ "rimescolamento": {
+  "dB_medio": 0.010830530000000007,
+  "dF_massimo": 0.17214421419589673,
+  "dF_medio": -0.042912622948726935,
+  "p_dB": 0.004649767511624419,
+  "p_dF": 4.999750012499375e-05
+ },
+ "risposte_date": {
+  "204_son": 17,
+  "345_pot": 29,
+  "417_worker": 326,
+  "639_everything": 21,
+  "886_receive": 44,
+  "898_give": 32
+ },
+ "scarto_massimo_dal_correttore": 6.938893903907228e-18
+}
